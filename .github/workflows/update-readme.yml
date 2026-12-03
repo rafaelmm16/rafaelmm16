@@ -23,7 +23,7 @@ jobs:
         with:
           node-version: 20
 
-      - name: Update README with latest GitHub projects
+      - name: Update README and GitHub stats SVGs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_USERNAME: rafaelmm16
@@ -31,12 +31,12 @@ jobs:
 
       - name: Commit and push if changed
         run: |
-          if git diff --quiet README.md; then
-            echo "Nenhuma alteração detectada no README.md."
+          if [ -z "$(git status --porcelain README.md assets/github-stats.svg assets/top-langs.svg)" ]; then
+            echo "Nenhuma alteração detectada no README.md ou nos cards SVG."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md
-          git commit -m "docs: auto-update README projects from GitHub"
+          git add README.md assets/github-stats.svg assets/top-langs.svg
+          git commit -m "docs: auto-update README projects and GitHub stats"
           git push

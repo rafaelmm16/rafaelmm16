@@ -41,7 +41,7 @@
         Repositórios Públicos
       </text>
       <text x="256" y="11.5" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#F8FAFC">
-        13
+        14
       </text>
     </g>
     <g transform="translate(24, 79)">
@@ -52,7 +52,7 @@
         Projetos Autorais
       </text>
       <text x="256" y="11.5" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#F8FAFC">
-        11
+        12
       </text>
     </g>
     <g transform="translate(24, 104)">
@@ -63,7 +63,7 @@
         Pull Requests
       </text>
       <text x="256" y="11.5" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#F8FAFC">
-        3
+        6
       </text>
     </g>
     <g transform="translate(24, 129)">
@@ -93,9 +93,9 @@
   <g transform="translate(383, 102)">
     <circle cx="0" cy="0" r="44" fill="#0F172A" fill-opacity="0.55" stroke="#1E293B" stroke-width="6" />
     <circle cx="0" cy="0" r="44" fill="none" stroke="url(#statsAccent)" stroke-width="6" stroke-linecap="round"
-      stroke-dasharray="276.46" stroke-dashoffset="47.66" transform="rotate(-90)" />
+      stroke-dasharray="276.46" stroke-dashoffset="47.74" transform="rotate(-90)" />
     <text x="0" y="-4" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#F8FAFC">
-      444
+      443
     </text>
     <text x="0" y="15" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#38BDF8" letter-spacing="1.1">
       COMMITS

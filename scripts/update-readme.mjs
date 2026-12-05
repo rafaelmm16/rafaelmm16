@@ -4,10 +4,16 @@ import path from "node:path";
 const USERNAME = process.env.GITHUB_USERNAME || "rafaelmm16";
 const TOKEN = process.env.GITHUB_TOKEN || "";
 const MAX_PROJECTS = 7;
+const MAX_ACTIVITY = 6;
 const TOP_LANGS_COUNT = 6;
+const TIME_ZONE = "America/Sao_Paulo";
 
-const START_MARKER = "<!-- PROJECTS:START -->";
-const END_MARKER = "<!-- PROJECTS:END -->";
+const PROJECTS_START_MARKER = "<!-- PROJECTS:START -->";
+const PROJECTS_END_MARKER = "<!-- PROJECTS:END -->";
+const ACTIVITY_START_MARKER = "<!-- ACTIVITY:START -->";
+const ACTIVITY_END_MARKER = "<!-- ACTIVITY:END -->";
+const LAST_UPDATED_START_MARKER = "<!-- LAST_UPDATED:START -->";
+const LAST_UPDATED_END_MARKER = "<!-- LAST_UPDATED:END -->";
 
 const IGNORED_REPOS = new Set([USERNAME.toLowerCase()]);
 
@@ -165,7 +171,38 @@ function escapeMarkdownCell(text) {
   return String(text || "")
     .replace(/\r?\n+/g, " ")
     .replace(/\|/g, "\\|")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
     .trim();
+}
+
+function truncateText(text, maxLength = 72) {
+  const clean = String(text || "").replace(/\s+/g, " ").trim();
+  if (clean.length <= maxLength) {
+    return clean;
+  }
+  return `${clean.slice(0, maxLength - 1).trimEnd()}…`;
+}
+
+function formatDateBR(dateInput) {
+  const date = dateInput instanceof Date ? dateInput : new Date(dateInput);
+  if (Number.isNaN(date.getTime())) {
+    return "";
+  }
+  return new Intl.DateTimeFormat("pt-BR", {
+    timeZone: TIME_ZONE,
+    day: "2-digit",
+    month: "2-digit",
+    year: "numeric",
+  }).format(date);
+}
+
+function getRepoShortTitle(repoName) {
+  const curated = CURATED_PROJECTS[String(repoName || "").toLowerCase()];
+  if (curated?.title) {
+    return curated.title.split(" — ")[0].trim();
+  }
+  return repoName;
 }
 
 function formatNumber(value) {
@@ -216,6 +253,301 @@ async function fetchRepos() {
   return fetchJson(
     `https://api.github.com/users/${USERNAME}/repos?per_page=100&sort=pushed`
   );
+}
+
+async function fetchRecentCommits() {
+  try {
+    const data = await fetchJson(
+      `https://api.github.com/search/commits?q=author:${encodeURIComponent(
+        USERNAME
+      )}&sort=author-date&order=desc&per_page=20`
+    );
+
+    const items = [];
+    for (const entry of data.items || []) {
+      const repo = entry.repository;
+      const repoName = repo?.name || "";
+      if (!repoName || repo?.private || IGNORED_REPOS.has(repoName.toLowerCase())) {
+        continue;
+      }
+
+      const authorLogin = (entry.author?.login || "").toLowerCase();
+      const authorName = (entry.commit?.author?.name || "").toLowerCase();
+      if (authorLogin === "github-actions[bot]" || authorName === "github-actions[bot]") {
+        continue;
+      }
+
+      const firstLine = (entry.commit?.message || "").split(/\r?\n/)[0].trim();
+      if (
+        !firstLine ||
+        /^docs:\s*(daily\s+)?auto-update/i.test(firstLine) ||
+        /^merge\s+(branch|pull request|remote-tracking)/i.test(firstLine)
+      ) {
+        continue;
+      }
+
+      const rawDate = entry.commit?.author?.date || entry.commit?.committer?.date;
+      const timestamp = new Date(rawDate).getTime();
+      if (Number.isNaN(timestamp)) {
+        continue;
+      }
+
+      const shortSha = (entry.sha || "").slice(0, 7);
+      const repoUrl = repo.html_url || `https://github.com/${repo.full_name}`;
+      const commitUrl = entry.html_url || `${repoUrl}/commit/${entry.sha}`;
+
+      items.push({
+        key: `commit:${entry.sha}`,
+        timestamp,
+        date: formatDateBR(timestamp),
+        action: "📝 Commit",
+        repoName,
+        repoUrl,
+        details: `[\`${shortSha}\`](${commitUrl}) — ${escapeMarkdownCell(
+          truncateText(firstLine, 72)
+        )}`,
+      });
+    }
+
+    return { ok: true, items };
+  } catch (err) {
+    console.warn("Aviso: falha ao buscar commits recentes:", err.message);
+    return { ok: false, items: [] };
+  }
+}
+
+async function fetchPublicEvents() {
+  try {
+    const events = await fetchJson(
+      `https://api.github.com/users/${encodeURIComponent(
+        USERNAME
+      )}/events/public?per_page=50`
+    );
+
+    const items = [];
+    const fallbackPushItems = [];
+
+    for (const event of events || []) {
+      const actorLogin = (event.actor?.login || "").toLowerCase();
+      if (actorLogin === "github-actions[bot]") {
+        continue;
+      }
+
+      const fullRepo = event.repo?.name || "";
+      const repoName = fullRepo.includes("/") ? fullRepo.split("/")[1] : fullRepo;
+      if (!repoName || IGNORED_REPOS.has(repoName.toLowerCase())) {
+        continue;
+      }
+
+      const timestamp = new Date(event.created_at).getTime();
+      if (Number.isNaN(timestamp)) {
+        continue;
+      }
+
+      const repoUrl = `https://github.com/${fullRepo}`;
+      const payload = event.payload || {};
+
+      if (event.type === "PullRequestEvent" && payload.pull_request) {
+        let pr = payload.pull_request;
+        const prNumber = payload.number || pr.number;
+        if (!prNumber) {
+          continue;
+        }
+
+        const needsPrDetails =
+          !pr.title ||
+          !pr.html_url ||
+          (payload.action === "closed" && typeof pr.merged !== "boolean");
+
+        if (needsPrDetails) {
+          try {
+            const prApiUrl =
+              pr.url || `https://api.github.com/repos/${fullRepo}/pulls/${prNumber}`;
+            pr = await fetchJson(prApiUrl);
+          } catch (err) {
+            console.warn(
+              `Aviso: falha ao detalhar PR #${prNumber} em ${fullRepo}:`,
+              err.message
+            );
+          }
+        }
+
+        let actionLabel = null;
+        if (payload.action === "opened") {
+          actionLabel = "🔀 PR aberto";
+        } else if (payload.action === "closed" && pr.merged) {
+          actionLabel = "🟣 PR mesclado";
+        }
+
+        if (actionLabel) {
+          const prUrl = pr.html_url || `${repoUrl}/pull/${prNumber}`;
+          const prTitle = pr.title || `Pull Request #${prNumber}`;
+          items.push({
+            key: `pr:${fullRepo}#${prNumber}:${actionLabel}`,
+            timestamp,
+            date: formatDateBR(timestamp),
+            action: actionLabel,
+            repoName,
+            repoUrl,
+            details: `[#${prNumber}](${prUrl}) — ${escapeMarkdownCell(
+              truncateText(prTitle, 72)
+            )}`,
+          });
+        }
+      } else if (
+        event.type === "ReleaseEvent" &&
+        payload.action === "published" &&
+        payload.release
+      ) {
+        const release = payload.release;
+        const tag = release.tag_name || release.name || "release";
+        const releaseUrl =
+          release.html_url || `${repoUrl}/releases/tag/${encodeURIComponent(tag)}`;
+        items.push({
+          key: `release:${fullRepo}:${tag}`,
+          timestamp,
+          date: formatDateBR(timestamp),
+          action: "🏷️ Release",
+          repoName,
+          repoUrl,
+          details: `[${escapeMarkdownCell(tag)}](${releaseUrl}) — ${escapeMarkdownCell(
+            truncateText(release.name || `Publicada versão ${tag}`, 72)
+          )}`,
+        });
+      } else if (
+        event.type === "CreateEvent" &&
+        payload.ref_type === "repository"
+      ) {
+        items.push({
+          key: `create-repo:${fullRepo}`,
+          timestamp,
+          date: formatDateBR(timestamp),
+          action: "✨ Novo repo",
+          repoName,
+          repoUrl,
+          details: "Repositório público criado",
+        });
+      } else if (
+        event.type === "IssuesEvent" &&
+        payload.issue &&
+        (payload.action === "opened" || payload.action === "closed")
+      ) {
+        const issue = payload.issue;
+        const actionLabel =
+          payload.action === "opened" ? "🐛 Issue aberta" : "✅ Issue fechada";
+        const issueUrl = issue.html_url || `${repoUrl}/issues/${issue.number}`;
+        const issueTitle = issue.title || `Issue #${issue.number}`;
+        items.push({
+          key: `issue:${fullRepo}#${issue.number}:${payload.action}`,
+          timestamp,
+          date: formatDateBR(timestamp),
+          action: actionLabel,
+          repoName,
+          repoUrl,
+          details: `[#${issue.number}](${issueUrl}) — ${escapeMarkdownCell(
+            truncateText(issueTitle, 72)
+          )}`,
+        });
+      } else if (event.type === "PushEvent") {
+        const branch = (payload.ref || "").replace(/^refs\/heads\//, "") || "main";
+        const commits = Array.isArray(payload.commits) ? payload.commits : [];
+        const latestCommit = commits[commits.length - 1];
+        const firstLine = (latestCommit?.message || "").split(/\r?\n/)[0].trim();
+
+        if (latestCommit && firstLine && !/^docs:\s*(daily\s+)?auto-update/i.test(firstLine)) {
+          const shortSha = (latestCommit.sha || "").slice(0, 7);
+          fallbackPushItems.push({
+            key: `commit:${latestCommit.sha}`,
+            timestamp,
+            date: formatDateBR(timestamp),
+            action: "📝 Commit",
+            repoName,
+            repoUrl,
+            details: `[\`${shortSha}\`](${repoUrl}/commit/${latestCommit.sha}) — ${escapeMarkdownCell(
+              truncateText(firstLine, 72)
+            )}`,
+          });
+        } else if (payload.head) {
+          const shortSha = payload.head.slice(0, 7);
+          fallbackPushItems.push({
+            key: `push:${payload.head}`,
+            timestamp,
+            date: formatDateBR(timestamp),
+            action: "📝 Push",
+            repoName,
+            repoUrl,
+            details: `[\`${shortSha}\`](${repoUrl}/commit/${payload.head}) — Atualização na branch \`${escapeMarkdownCell(
+              branch
+            )}\``,
+          });
+        }
+      }
+    }
+
+    return { ok: true, items, fallbackPushItems };
+  } catch (err) {
+    console.warn("Aviso: falha ao buscar eventos públicos:", err.message);
+    return { ok: false, items: [], fallbackPushItems: [] };
+  }
+}
+
+async function collectRecentActivity() {
+  const [commitsResult, eventsResult] = await Promise.all([
+    fetchRecentCommits(),
+    fetchPublicEvents(),
+  ]);
+
+  const combined = [...eventsResult.items];
+  if (commitsResult.items.length > 0) {
+    combined.push(...commitsResult.items);
+  } else if (eventsResult.fallbackPushItems.length > 0) {
+    combined.push(...eventsResult.fallbackPushItems);
+  }
+
+  combined.sort((a, b) => b.timestamp - a.timestamp);
+
+  const seen = new Set();
+  const unique = [];
+  for (const item of combined) {
+    if (seen.has(item.key)) continue;
+    seen.add(item.key);
+    unique.push(item);
+    if (unique.length >= MAX_ACTIVITY) break;
+  }
+
+  return {
+    ok: commitsResult.ok || eventsResult.ok,
+    items: unique,
+  };
+}
+
+function buildRecentActivityTable(activityItems) {
+  if (!activityItems.length) {
+    return "_Nenhuma atividade pública recente encontrada._";
+  }
+
+  const lines = [
+    "| Data | Ação | Repositório | Detalhes |",
+    "| :---: | :--- | :--- | :--- |",
+  ];
+
+  for (const item of activityItems) {
+    const repoLabel = escapeMarkdownCell(getRepoShortTitle(item.repoName));
+    lines.push(
+      `| \`${item.date}\` | ${item.action} | [**${repoLabel}**](${item.repoUrl}) | ${item.details} |`
+    );
+  }
+
+  return lines.join("\n");
+}
+
+function buildLastUpdatedFooter(date = new Date()) {
+  const formattedDate = formatDateBR(date);
+  return [
+    `<p align="center">`,
+    `  <sub>🤖 Atualizado automaticamente via GitHub Actions &bull; Última sincronização: <strong>${formattedDate}</strong></sub>`,
+    `</p>`,
+  ].join("\n");
 }
 
 async function fetchGraphQLStats() {
@@ -649,6 +981,22 @@ function buildProjectsTable(repos) {
   return lines.join("\n");
 }
 
+function replaceSection(content, startMarker, endMarker, body, eol) {
+  const startIdx = content.indexOf(startMarker);
+  const endIdx = content.lastIndexOf(endMarker);
+
+  if (startIdx === -1 || endIdx === -1 || endIdx < startIdx) {
+    throw new Error(
+      `Marcadores ${startMarker} e ${endMarker} não encontrados no README.md.`
+    );
+  }
+
+  const normalizedBody = body.replace(/\r?\n/g, eol);
+  const before = content.slice(0, startIdx + startMarker.length);
+  const after = content.slice(endIdx);
+  return `${before}${eol}${normalizedBody}${eol}${after}`;
+}
+
 function writeFileIfChanged(filePath, content) {
   const current = fs.existsSync(filePath) ? fs.readFileSync(filePath, "utf8") : "";
   if (current === content) {
@@ -665,16 +1013,11 @@ async function main() {
   const currentContent = fs.readFileSync(readmePath, "utf8");
   const eol = currentContent.includes("\r\n") ? "\r\n" : "\n";
 
-  const startIdx = currentContent.indexOf(START_MARKER);
-  const endIdx = currentContent.lastIndexOf(END_MARKER);
-
-  if (startIdx === -1 || endIdx === -1 || endIdx < startIdx) {
-    throw new Error(
-      `Marcadores ${START_MARKER} e ${END_MARKER} não encontrados no README.md.`
-    );
-  }
-
-  const [user, repos] = await Promise.all([fetchUserProfile(), fetchRepos()]);
+  const [user, repos, recentActivity] = await Promise.all([
+    fetchUserProfile(),
+    fetchRepos(),
+    collectRecentActivity(),
+  ]);
   const stats = await collectGitHubStats(user, repos);
 
   const statsSvgPath = path.join(assetsDir, "github-stats.svg");
@@ -690,10 +1033,33 @@ async function main() {
     : (console.warn("Aviso: mantendo top-langs.svg atual por dados parciais."),
       false);
 
-  const table = buildProjectsTable(repos).replace(/\n/g, eol);
-  const before = currentContent.slice(0, startIdx + START_MARKER.length);
-  const after = currentContent.slice(endIdx);
-  const nextContent = `${before}${eol}${table}${eol}${after}`;
+  let nextContent = replaceSection(
+    currentContent,
+    PROJECTS_START_MARKER,
+    PROJECTS_END_MARKER,
+    buildProjectsTable(repos),
+    eol
+  );
+
+  if (recentActivity.ok && recentActivity.items.length > 0) {
+    nextContent = replaceSection(
+      nextContent,
+      ACTIVITY_START_MARKER,
+      ACTIVITY_END_MARKER,
+      buildRecentActivityTable(recentActivity.items),
+      eol
+    );
+  } else {
+    console.warn("Aviso: mantendo bloco de atividade recente atual por dados indisponíveis.");
+  }
+
+  nextContent = replaceSection(
+    nextContent,
+    LAST_UPDATED_START_MARKER,
+    LAST_UPDATED_END_MARKER,
+    buildLastUpdatedFooter(),
+    eol
+  );
 
   const readmeUpdated = writeFileIfChanged(readmePath, nextContent);
 

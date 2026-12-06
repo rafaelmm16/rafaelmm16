@@ -102,12 +102,12 @@ Sou **Técnico em Informática** e formando em **Sistemas de Informação (FAESA
 <!-- ACTIVITY:START -->
 | Data | Ação | Repositório | Detalhes |
 | :---: | :--- | :--- | :--- |
-| `04/12/2026` | 📝 Commit | [**Nightfall-Survivors**](https://github.com/rafaelmm16/Nightfall-Survivors) | [`6437d3e`](https://github.com/rafaelmm16/Nightfall-Survivors/commit/6437d3ef89bbabd314dd931ccd87004414ac6bb4) — feat: add survival game core engine, pixi renderer, ui components, and… |
-| `04/12/2026` | 📝 Commit | [**Nightfall-Survivors**](https://github.com/rafaelmm16/Nightfall-Survivors) | [`fe11002`](https://github.com/rafaelmm16/Nightfall-Survivors/commit/fe11002e32709a4b36edfc0d28d9f7a3bb2de695) — feat: implement main menu layout and navigation tabs |
-| `04/12/2026` | 📝 Commit | [**Nightfall-Survivors**](https://github.com/rafaelmm16/Nightfall-Survivors) | [`5f9e517`](https://github.com/rafaelmm16/Nightfall-Survivors/commit/5f9e517cfee3677c1e1fe310a65cace2a0717ba5) — refactor: modularize game architecture with PixiJS, Zustand, and Tone.j… |
-| `01/12/2026` | 📝 Commit | [**Portfólio Pessoal**](https://github.com/rafaelmm16/rafaelmm16.github.io) | [`688f02d`](https://github.com/rafaelmm16/rafaelmm16.github.io/commit/688f02da75e7a56b0bdc1ccfa4072ef0f2100cca) — refactor: remove blog features and update dependencies and styling |
-| `01/12/2026` | 📝 Commit | [**InfraDesk**](https://github.com/rafaelmm16/InfraDesk) | [`e705e76`](https://github.com/rafaelmm16/InfraDesk/commit/e705e76735ba0378ff910da4cdcb3e4f4668dc93) — feat: implement authentication, RBAC, user management, and AD endpoint… |
-| `28/11/2026` | 🔀 PR aberto | [**redorescue**](https://github.com/redorescue/redorescue) | [#152](https://github.com/redorescue/redorescue/pull/152) — feat: add web interface, system services, and build script improvements |
+| `06/12/2026` | 📝 Commit | [**Nightfall-Survivors**](https://github.com/rafaelmm16/Nightfall-Survivors) | [`a59c055`](https://github.com/rafaelmm16/Nightfall-Survivors/commit/a59c055221da87896db770bba7e3a6488be4989f) — feat: initialize Nightfall Survivors game with React UI, canvas engine,… |
+| `05/12/2026` | 📝 Commit | [**Nightfall-Survivors**](https://github.com/rafaelmm16/Nightfall-Survivors) | [`8e002b0`](https://github.com/rafaelmm16/Nightfall-Survivors/commit/8e002b0332c59a35528a194a46842d62a82a5920) — feat: add initial game engine, core entities, HUD, and React UI compone… |
+| `05/12/2026` | 📝 Commit | [**Nightfall-Survivors**](https://github.com/rafaelmm16/Nightfall-Survivors) | [`25bcb10`](https://github.com/rafaelmm16/Nightfall-Survivors/commit/25bcb104ed9f6c863a2b23cdf0aa18d090ff2f84) — feat: implement core survivor game component and engine state management |
+| `05/12/2026` | 📝 Commit | [**Nightfall-Survivors**](https://github.com/rafaelmm16/Nightfall-Survivors) | [`77f07ea`](https://github.com/rafaelmm16/Nightfall-Survivors/commit/77f07ea1103e325de594569e5acfcec92b0b13db) — feat: add GitHub Actions workflow to build and release Android APK |
+| `05/12/2026` | 📝 Commit | [**Nightfall-Survivors**](https://github.com/rafaelmm16/Nightfall-Survivors) | [`09ef94a`](https://github.com/rafaelmm16/Nightfall-Survivors/commit/09ef94afe01ad93313790aa1c963df3c81d21dda) — feat: add GitHub Actions workflow for building Android APK |
+| `05/12/2026` | 📝 Commit | [**Nightfall-Survivors**](https://github.com/rafaelmm16/Nightfall-Survivors) | [`015dcf3`](https://github.com/rafaelmm16/Nightfall-Survivors/commit/015dcf378a1dba74871a1e46e1604ebcf38388fa) — feat: add Android platform configuration and CI workflows |
 <!-- ACTIVITY:END -->
 
 ---
@@ -134,6 +134,6 @@ Seja para trocar ideias sobre desenvolvimento, infraestrutura, discutir novos pr
 
 <!-- LAST_UPDATED:START -->
 <p align="center">
-  <sub>🤖 Atualizado automaticamente via GitHub Actions &bull; Última sincronização: <strong>05/12/2026</strong></sub>
+  <sub>🤖 Atualizado automaticamente via GitHub Actions &bull; Última sincronização: <strong>06/12/2026</strong></sub>
 </p>
 <!-- LAST_UPDATED:END -->

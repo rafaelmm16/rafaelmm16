@@ -5,6 +5,7 @@ const USERNAME = process.env.GITHUB_USERNAME || "rafaelmm16";
 const TOKEN = process.env.GITHUB_TOKEN || "";
 const MAX_PROJECTS = 7;
 const MAX_ACTIVITY = 6;
+const MAX_ACTIVITY_PER_REPO = 2;
 const TOP_LANGS_COUNT = 6;
 const TIME_ZONE = "America/Sao_Paulo";
 
@@ -17,31 +18,156 @@ const LAST_UPDATED_END_MARKER = "<!-- LAST_UPDATED:END -->";
 
 const IGNORED_REPOS = new Set([USERNAME.toLowerCase()]);
 
-// Cores oficiais do GitHub Linguist (com leves ajustes de contraste para fundo escuro)
+// Cores oficiais do GitHub Linguist (com variantes otimizadas para dark e light)
 const LANGUAGE_COLORS = {
-  TypeScript: "#3178C6",
-  JavaScript: "#F1E05A",
-  Python: "#3572A5",
-  C: "#7C8FA6",
-  "C++": "#F34B7D",
-  "C#": "#178600",
-  Go: "#00ADD8",
-  Java: "#E07B39",
-  HTML: "#E34C26",
-  CSS: "#A855F7",
-  SCSS: "#C6538C",
-  Shell: "#89E051",
-  PowerShell: "#38BDF8",
-  Dockerfile: "#2496ED",
-  PHP: "#777BB4",
-  Ruby: "#CC342D",
-  Rust: "#DEA584",
-  Kotlin: "#A97BFF",
-  Swift: "#F05138",
-  Dart: "#00B4AB",
-  Vue: "#41B883",
-  Svelte: "#FF3E00",
-  SQL: "#E38C00",
+  TypeScript: { dark: "#3178C6", light: "#2563EB" },
+  JavaScript: { dark: "#F1E05A", light: "#CA8A04" },
+  Python: { dark: "#3572A5", light: "#2563EB" },
+  C: { dark: "#7C8FA6", light: "#475569" },
+  "C++": { dark: "#F34B7D", light: "#DB2777" },
+  "C#": { dark: "#22C55E", light: "#15803D" },
+  Go: { dark: "#00ADD8", light: "#0891B2" },
+  Java: { dark: "#E07B39", light: "#C2410C" },
+  HTML: { dark: "#E34C26", light: "#DC2626" },
+  CSS: { dark: "#A855F7", light: "#7C3AED" },
+  SCSS: { dark: "#C6538C", light: "#BE185D" },
+  Shell: { dark: "#89E051", light: "#16A34A" },
+  PowerShell: { dark: "#38BDF8", light: "#0284C7" },
+  Dockerfile: { dark: "#2496ED", light: "#0284C7" },
+  PHP: { dark: "#777BB4", light: "#4F46E5" },
+  Ruby: { dark: "#CC342D", light: "#B91C1C" },
+  Rust: { dark: "#DEA584", light: "#B45309" },
+  Kotlin: { dark: "#A97BFF", light: "#7C3AED" },
+  Swift: { dark: "#F05138", light: "#EA580C" },
+  Dart: { dark: "#00B4AB", light: "#0D9488" },
+  Vue: { dark: "#41B883", light: "#059669" },
+  Svelte: { dark: "#FF3E00", light: "#EA580C" },
+  SQL: { dark: "#E38C00", light: "#B45309" },
+};
+
+// Paletas dos cards SVG para Dark Mode e Light Mode (alinhadas ao banner.svg)
+const SVG_THEMES = {
+  dark: {
+    bgStart: "#070B14",
+    bgMid: "#0D1322",
+    bgEnd: "#090D16",
+    accentStart: "#38BDF8",
+    accentMid: "#818CF8",
+    accentEnd: "#C084FC",
+    borderStart: "#38BDF8",
+    borderMid: "#818CF8",
+    borderEnd: "#C084FC",
+    borderOpacityStart: "0.38",
+    borderOpacityMid: "0.18",
+    borderOpacityEnd: "0.35",
+    glowPrimary: "#38BDF8",
+    glowSecondary: "#818CF8",
+    glowOpacity: "0.14",
+    title: "#38BDF8",
+    accentText: "#38BDF8",
+    textPrimary: "#F8FAFC",
+    textSecondary: "#CBD5E1",
+    textLegend: "#E2E8F0",
+    textMuted: "#94A3B8",
+    textSubtle: "#64748B",
+    divider: "#1E293B",
+    trackBg: "#1E293B",
+    ringFill: "#0F172A",
+    ringFillOpacity: "0.55",
+    iconColor: "#38BDF8",
+    flameBg: "#0D1322",
+  },
+  light: {
+    bgStart: "#F8FAFC",
+    bgMid: "#F1F5F9",
+    bgEnd: "#EEF2FF",
+    accentStart: "#0284C7",
+    accentMid: "#4F46E5",
+    accentEnd: "#9333EA",
+    borderStart: "#0284C7",
+    borderMid: "#6366F1",
+    borderEnd: "#9333EA",
+    borderOpacityStart: "0.32",
+    borderOpacityMid: "0.20",
+    borderOpacityEnd: "0.30",
+    glowPrimary: "#38BDF8",
+    glowSecondary: "#818CF8",
+    glowOpacity: "0.13",
+    title: "#0369A1",
+    accentText: "#0284C7",
+    textPrimary: "#0F172A",
+    textSecondary: "#334155",
+    textLegend: "#1E293B",
+    textMuted: "#475569",
+    textSubtle: "#64748B",
+    divider: "#CBD5E1",
+    trackBg: "#E2E8F0",
+    ringFill: "#FFFFFF",
+    ringFillOpacity: "0.85",
+    iconColor: "#0284C7",
+    flameBg: "#F1F5F9",
+  },
+};
+
+// Normalização de topics vindos do GitHub para exibição limpa
+const TOPIC_LABELS = {
+  ts: "TypeScript",
+  typescript: "TypeScript",
+  js: "JavaScript",
+  javascript: "JavaScript",
+  next: "Next.js",
+  nextjs: "Next.js",
+  "next-js": "Next.js",
+  react: "React",
+  reactjs: "React",
+  "react-native": "React Native",
+  expo: "Expo",
+  vite: "Vite",
+  css: "CSS",
+  css3: "CSS3",
+  html: "HTML",
+  html5: "HTML5",
+  tailwind: "Tailwind CSS",
+  tailwindcss: "Tailwind CSS",
+  bootstrap: "Bootstrap",
+  node: "Node.js",
+  nodejs: "Node.js",
+  express: "Express",
+  fastify: "Fastify",
+  sqlite: "SQLite",
+  mongodb: "MongoDB",
+  postgresql: "PostgreSQL",
+  postgres: "PostgreSQL",
+  typeorm: "TypeORM",
+  prisma: "Prisma",
+  python: "Python",
+  powershell: "PowerShell",
+  go: "Go",
+  golang: "Go",
+  java: "Java",
+  c: "C",
+  cpp: "C++",
+  csharp: "C#",
+  docker: "Docker",
+  kubernetes: "Kubernetes",
+  linux: "Linux",
+  android: "Android",
+  capacitor: "Capacitor",
+  pixijs: "PixiJS",
+  zustand: "Zustand",
+  vitest: "Vitest",
+  zod: "Zod",
+  websocket: "WebSocket",
+  prometheus: "Prometheus",
+  grafana: "Grafana",
+  "rest-api": "REST API",
+  api: "API",
+  tui: "TUI",
+  cli: "CLI",
+  game: "Game",
+  gamedev: "GameDev",
+  roguelite: "Roguelite",
+  canvas: "Canvas",
 };
 
 // Metadados curados para projetos conhecidos (mantém descrições e stacks ricas).
@@ -54,6 +180,13 @@ const CURATED_PROJECTS = {
     description:
       "Portfólio interativo apresentando minha trajetória profissional, formação, certificações e vitrine integrada ao GitHub.",
     technologies: ["Next.js", "TypeScript", "Tailwind CSS"],
+  },
+  "nightfall-survivors": {
+    icon: "🌙",
+    title: "Nightfall Survivors",
+    description:
+      "Jogo roguelite de sobrevivência gótica (estilo Vampire Survivors) com 12 caçadores, 6 mapas procedurais, co-op local, gamepad/APK Android e trilha multi-camada.",
+    technologies: ["Next.js", "React", "TypeScript", "PixiJS", "Zustand"],
   },
   infradesk: {
     icon: "🛠️",
@@ -197,6 +330,50 @@ function formatDateBR(dateInput) {
   }).format(date);
 }
 
+function formatDateTimeBR(dateInput) {
+  const date = dateInput instanceof Date ? dateInput : new Date(dateInput);
+  if (Number.isNaN(date.getTime())) {
+    return "";
+  }
+  const datePart = formatDateBR(date);
+  const timePart = new Intl.DateTimeFormat("pt-BR", {
+    timeZone: TIME_ZONE,
+    hour: "2-digit",
+    minute: "2-digit",
+    hour12: false,
+  }).format(date);
+  return `${datePart} às ${timePart} BRT`;
+}
+
+function formatShortIsoDateBR(isoDate, includeYear = true) {
+  if (!isoDate) return "";
+  const [y, m, d] = isoDate.split("-").map(Number);
+  if (!y || !m || !d) return "";
+  const months = [
+    "jan.",
+    "fev.",
+    "mar.",
+    "abr.",
+    "mai.",
+    "jun.",
+    "jul.",
+    "ago.",
+    "set.",
+    "out.",
+    "nov.",
+    "dez.",
+  ];
+  const monthLabel = months[m - 1] || "";
+  return includeYear ? `${d} ${monthLabel} ${y}` : `${d} ${monthLabel}`;
+}
+
+function formatDateRangeBR(startIso, endIso) {
+  if (!startIso || !endIso) return "Sem sequência ativa";
+  if (startIso === endIso) return formatShortIsoDateBR(startIso, true);
+  const sameYear = startIso.slice(0, 4) === endIso.slice(0, 4);
+  return `${formatShortIsoDateBR(startIso, !sameYear)} – ${formatShortIsoDateBR(endIso, true)}`;
+}
+
 function getRepoShortTitle(repoName) {
   const curated = CURATED_PROJECTS[String(repoName || "").toLowerCase()];
   if (curated?.title) {
@@ -213,6 +390,24 @@ function formatRepoTitle(name) {
   return name.replace(/[-_]+/g, " ");
 }
 
+function normalizeTechLabel(raw) {
+  const cleaned = String(raw || "").trim();
+  if (!cleaned) return "";
+  const key = cleaned.toLowerCase();
+  if (TOPIC_LABELS[key]) {
+    return TOPIC_LABELS[key];
+  }
+  // Preserva capitalização se já tiver maiúsculas intencionais (ex: FastAPI)
+  if (/[A-Z]/.test(cleaned)) {
+    return cleaned;
+  }
+  return cleaned
+    .split(/[-_]+/)
+    .filter(Boolean)
+    .map((part) => part.charAt(0).toUpperCase() + part.slice(1))
+    .join(" ");
+}
+
 function normalizeTechs(repo, curated) {
   if (curated?.technologies?.length) {
     return curated.technologies;
@@ -223,14 +418,23 @@ function normalizeTechs(repo, curated) {
   const raw = [repo.language, ...(repo.topics || [])].filter(Boolean);
 
   for (const item of raw) {
-    const key = item.toLowerCase();
-    if (!seen.has(key)) {
+    const label = normalizeTechLabel(item);
+    const key = label.toLowerCase();
+    if (label && !seen.has(key)) {
       seen.add(key);
-      techs.push(item);
+      techs.push(label);
     }
   }
 
   return techs.length > 0 ? techs.slice(0, 5) : ["GitHub"];
+}
+
+function getLanguageColor(langName, themeName, fallback = "#38BDF8") {
+  const entry = LANGUAGE_COLORS[langName];
+  if (entry) {
+    return entry[themeName] || entry.dark;
+  }
+  return fallback;
 }
 
 function buildLinks(repo) {
@@ -260,7 +464,7 @@ async function fetchRecentCommits() {
     const data = await fetchJson(
       `https://api.github.com/search/commits?q=author:${encodeURIComponent(
         USERNAME
-      )}&sort=author-date&order=desc&per_page=20`
+      )}&sort=author-date&order=desc&per_page=30`
     );
 
     const items = [];
@@ -506,18 +710,42 @@ async function collectRecentActivity() {
 
   combined.sort((a, b) => b.timestamp - a.timestamp);
 
+  // Remove duplicatas por chave
   const seen = new Set();
-  const unique = [];
+  const deduped = [];
   for (const item of combined) {
     if (seen.has(item.key)) continue;
     seen.add(item.key);
-    unique.push(item);
-    if (unique.length >= MAX_ACTIVITY) break;
+    deduped.push(item);
   }
+
+  // Diversifica a lista limitando a MAX_ACTIVITY_PER_REPO itens por repositório,
+  // e preenche eventuais vagas restantes caso poucos repositórios tenham atividade.
+  const selected = [];
+  const overflow = [];
+  const perRepoCount = new Map();
+
+  for (const item of deduped) {
+    const repoKey = item.repoName.toLowerCase();
+    const count = perRepoCount.get(repoKey) || 0;
+    if (count < MAX_ACTIVITY_PER_REPO && selected.length < MAX_ACTIVITY) {
+      perRepoCount.set(repoKey, count + 1);
+      selected.push(item);
+    } else {
+      overflow.push(item);
+    }
+  }
+
+  for (const item of overflow) {
+    if (selected.length >= MAX_ACTIVITY) break;
+    selected.push(item);
+  }
+
+  selected.sort((a, b) => b.timestamp - a.timestamp);
 
   return {
     ok: commitsResult.ok || eventsResult.ok,
-    items: unique,
+    items: selected,
   };
 }
 
@@ -542,10 +770,10 @@ function buildRecentActivityTable(activityItems) {
 }
 
 function buildLastUpdatedFooter(date = new Date()) {
-  const formattedDate = formatDateBR(date);
+  const formattedDateTime = formatDateTimeBR(date);
   return [
     `<p align="center">`,
-    `  <sub>🤖 Atualizado automaticamente via GitHub Actions &bull; Última sincronização: <strong>${formattedDate}</strong></sub>`,
+    `  <sub>🤖 Atualizado automaticamente via GitHub Actions &bull; Última sincronização: <strong>${formattedDateTime}</strong></sub>`,
     `</p>`,
   ].join("\n");
 }
@@ -560,6 +788,7 @@ async function fetchGraphQLStats() {
         pullRequests { totalCount }
         issues { totalCount }
         contributionsCollection {
+          contributionYears
           totalCommitContributions
           restrictedContributionsCount
         }
@@ -611,9 +840,194 @@ async function fetchRestSearchCount(endpoint) {
   }
 }
 
-async function collectGitHubStats(user, repos) {
+function computeStreakMetrics(dayCountsMap, totalContributions, createdAtIso) {
+  const sortedDays = Array.from(dayCountsMap.entries()).sort((a, b) =>
+    a[0].localeCompare(b[0])
+  );
+
+  let longestStreak = 0;
+  let longestStart = "";
+  let longestEnd = "";
+  let run = 0;
+  let runStart = "";
+
+  for (const [isoDay, count] of sortedDays) {
+    if (count > 0) {
+      if (run === 0) runStart = isoDay;
+      run += 1;
+      if (run >= longestStreak) {
+        longestStreak = run;
+        longestStart = runStart;
+        longestEnd = isoDay;
+      }
+    } else {
+      run = 0;
+    }
+  }
+
+  const todayIso = new Intl.DateTimeFormat("en-CA", {
+    timeZone: TIME_ZONE,
+  }).format(new Date());
+  const yesterdayIso = new Intl.DateTimeFormat("en-CA", {
+    timeZone: TIME_ZONE,
+  }).format(new Date(Date.now() - 86_400_000));
+
+  let currentStreak = 0;
+  let currentStart = "";
+  let currentEnd = "";
+
+  const anchor =
+    (dayCountsMap.get(todayIso) || 0) > 0
+      ? todayIso
+      : (dayCountsMap.get(yesterdayIso) || 0) > 0
+        ? yesterdayIso
+        : "";
+
+  if (anchor) {
+    currentEnd = anchor;
+    let cursor = new Date(`${anchor}T12:00:00Z`);
+    while ((dayCountsMap.get(cursor.toISOString().slice(0, 10)) || 0) > 0) {
+      currentStart = cursor.toISOString().slice(0, 10);
+      currentStreak += 1;
+      cursor = new Date(cursor.getTime() - 86_400_000);
+    }
+  }
+
+  const createdIso = createdAtIso
+    ? new Date(createdAtIso).toISOString().slice(0, 10)
+    : "2018-06-02";
+
+  return {
+    totalContributions,
+    totalRange: `${formatShortIsoDateBR(createdIso, true)} – Presente`,
+    currentStreak,
+    currentRange: formatDateRangeBR(currentStart, currentEnd),
+    longestStreak,
+    longestRange: formatDateRangeBR(longestStart, longestEnd),
+  };
+}
+
+async function collectContributionStreak(user, graphqlYears = null) {
+  const createdYear = user.created_at
+    ? new Date(user.created_at).getUTCFullYear()
+    : 2018;
+  const currentYear = new Date().getUTCFullYear();
+  const years =
+    Array.isArray(graphqlYears) && graphqlYears.length > 0
+      ? [...graphqlYears].sort((a, b) => a - b)
+      : Array.from(
+          { length: currentYear - createdYear + 1 },
+          (_, idx) => createdYear + idx
+        );
+
+  // 1) Tenta GraphQL (quando GITHUB_TOKEN está disponível no Actions)
+  if (TOKEN) {
+    try {
+      const yearFields = years
+        .map(
+          (year) => `
+        y${year}: contributionsCollection(from: "${year}-01-01T00:00:00Z", to: "${year}-12-31T23:59:59Z") {
+          contributionCalendar {
+            totalContributions
+            weeks {
+              contributionDays {
+                date
+                contributionCount
+              }
+            }
+          }
+        }`
+        )
+        .join("\n");
+
+      const query = `query ($login: String!) { user(login: $login) { ${yearFields} } }`;
+      const payload = await fetchJson("https://api.github.com/graphql", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ query, variables: { login: USERNAME } }),
+      });
+
+      if (!payload.errors?.length && payload.data?.user) {
+        let total = 0;
+        const dayCounts = new Map();
+        for (const year of years) {
+          const cal = payload.data.user[`y${year}`]?.contributionCalendar;
+          if (!cal) continue;
+          total += cal.totalContributions || 0;
+          for (const week of cal.weeks || []) {
+            for (const day of week.contributionDays || []) {
+              dayCounts.set(day.date, day.contributionCount || 0);
+            }
+          }
+        }
+
+        if (dayCounts.size > 0) {
+          return {
+            ok: true,
+            username: user.login || USERNAME,
+            ...computeStreakMetrics(dayCounts, total, user.created_at),
+          };
+        }
+      }
+    } catch (err) {
+      console.warn("Aviso: falha ao obter streak via GraphQL, usando fallback HTML:", err.message);
+    }
+  }
+
+  // 2) Fallback público via calendário HTML de contribuições do GitHub
+  try {
+    const htmlResults = await Promise.all(
+      years.map(async (year) => {
+        const res = await fetch(
+          `https://github.com/users/${encodeURIComponent(
+            USERNAME
+          )}/contributions?from=${year}-01-01&to=${year}-12-31`,
+          {
+            headers: {
+              "User-Agent": `${USERNAME}-readme-updater`,
+              Accept: "text/html",
+            },
+          }
+        );
+        if (!res.ok) {
+          throw new Error(`HTTP ${res.status} no calendário de ${year}`);
+        }
+        return res.text();
+      })
+    );
+
+    let total = 0;
+    const dayCounts = new Map();
+
+    for (const html of htmlResults) {
+      const totalMatch = html.match(/([\d,]+)\s+contributions?\s+in\s+\d{4}/i);
+      if (totalMatch) {
+        total += Number(totalMatch[1].replace(/,/g, "")) || 0;
+      }
+      for (const match of html.matchAll(
+        /data-date="(\d{4}-\d{2}-\d{2})"[^>]*data-level="(\d+)"/g
+      )) {
+        dayCounts.set(match[1], Number(match[2]) > 0 ? 1 : 0);
+      }
+    }
+
+    if (dayCounts.size === 0) {
+      return { ok: false };
+    }
+
+    return {
+      ok: true,
+      username: user.login || USERNAME,
+      ...computeStreakMetrics(dayCounts, total, user.created_at),
+    };
+  } catch (err) {
+    console.warn("Aviso: falha ao coletar streak de contribuições:", err.message);
+    return { ok: false };
+  }
+}
+
+async function collectGitHubStats(user, repos, graphqlData) {
   const ownPublicRepos = repos.filter((r) => !r.fork && !r.private);
-  const graphqlData = await fetchGraphQLStats();
 
   const totalCommitsRest = await fetchRestSearchCount(
     `https://api.github.com/search/commits?q=author:${encodeURIComponent(USERNAME)}`
@@ -641,7 +1055,7 @@ async function collectGitHubStats(user, repos) {
         const prev = languageMap.get(name) || {
           bytes: 0,
           count: 0,
-          color: edge.node?.color || LANGUAGE_COLORS[name] || "#38BDF8",
+          color: edge.node?.color || "#38BDF8",
         };
         prev.bytes += size;
         prev.count += 1;
@@ -679,7 +1093,7 @@ async function collectGitHubStats(user, repos) {
         const prev = languageMap.get(name) || {
           bytes: 0,
           count: 0,
-          color: LANGUAGE_COLORS[name] || "#38BDF8",
+          color: "#38BDF8",
         };
         prev.bytes += size;
         prev.count += 1;
@@ -695,7 +1109,7 @@ async function collectGitHubStats(user, repos) {
       name,
       bytes: info.bytes,
       count: info.count,
-      color: LANGUAGE_COLORS[name] || info.color || "#38BDF8",
+      fallbackColor: info.color || "#38BDF8",
       score: Math.sqrt(info.bytes * info.count),
     }))
     .sort((a, b) => b.score - a.score)
@@ -730,10 +1144,11 @@ async function collectGitHubStats(user, repos) {
   };
 }
 
-function buildGitHubStatsSvg(stats) {
+function buildGitHubStatsSvg(stats, themeName = "dark") {
+  const t = SVG_THEMES[themeName] || SVG_THEMES.dark;
+  const suffix = themeName === "light" ? "Light" : "";
   const radius = 44;
   const circumference = 2 * Math.PI * radius;
-  // Progresso visual suave baseado em atividade (entre 35% e 92%)
   const activityRatio = Math.min(
     0.92,
     Math.max(0.35, Math.log10(Math.max(stats.totalCommits, 10) + 1) / 3.2)
@@ -773,13 +1188,13 @@ function buildGitHubStatsSvg(stats) {
       const y = 66 + idx * 25;
       return `
     <g transform="translate(24, ${y - 12})">
-      <svg width="14" height="14" viewBox="0 0 16 16" fill="#38BDF8">
+      <svg width="14" height="14" viewBox="0 0 16 16" fill="${t.iconColor}">
         ${row.icon}
       </svg>
-      <text x="24" y="11.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#CBD5E1">
+      <text x="24" y="11.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="${t.textSecondary}">
         ${escapeXml(row.label)}
       </text>
-      <text x="256" y="11.5" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#F8FAFC">
+      <text x="256" y="11.5" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="${t.textPrimary}">
         ${escapeXml(row.value)}
       </text>
     </g>`;
@@ -788,61 +1203,63 @@ function buildGitHubStatsSvg(stats) {
 
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 195" width="460" height="195" role="img" aria-label="Estatísticas do GitHub de ${escapeXml(stats.username)}">
   <defs>
-    <linearGradient id="statsBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#070B14" />
-      <stop offset="55%" stop-color="#0D1322" />
-      <stop offset="100%" stop-color="#090D16" />
+    <linearGradient id="statsBg${suffix}" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="${t.bgStart}" />
+      <stop offset="55%" stop-color="${t.bgMid}" />
+      <stop offset="100%" stop-color="${t.bgEnd}" />
     </linearGradient>
-    <linearGradient id="statsAccent" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#38BDF8" />
-      <stop offset="55%" stop-color="#818CF8" />
-      <stop offset="100%" stop-color="#C084FC" />
+    <linearGradient id="statsAccent${suffix}" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="${t.accentStart}" />
+      <stop offset="55%" stop-color="${t.accentMid}" />
+      <stop offset="100%" stop-color="${t.accentEnd}" />
     </linearGradient>
-    <linearGradient id="statsBorder" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.38" />
-      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.18" />
-      <stop offset="100%" stop-color="#C084FC" stop-opacity="0.35" />
+    <linearGradient id="statsBorder${suffix}" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="${t.borderStart}" stop-opacity="${t.borderOpacityStart}" />
+      <stop offset="50%" stop-color="${t.borderMid}" stop-opacity="${t.borderOpacityMid}" />
+      <stop offset="100%" stop-color="${t.borderEnd}" stop-opacity="${t.borderOpacityEnd}" />
     </linearGradient>
-    <radialGradient id="statsGlow" cx="84%" cy="55%" r="42%">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.14" />
-      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    <radialGradient id="statsGlow${suffix}" cx="84%" cy="55%" r="42%">
+      <stop offset="0%" stop-color="${t.glowPrimary}" stop-opacity="${t.glowOpacity}" />
+      <stop offset="100%" stop-color="${t.glowPrimary}" stop-opacity="0" />
     </radialGradient>
   </defs>
 
-  <rect width="460" height="195" rx="14" fill="url(#statsBg)" />
-  <rect width="460" height="195" rx="14" fill="url(#statsGlow)" />
-  <rect x="0.75" y="0.75" width="458.5" height="193.5" rx="13.25" fill="none" stroke="url(#statsBorder)" stroke-width="1.2" />
-  <rect x="24" y="0" width="128" height="2.5" rx="1.25" fill="url(#statsAccent)" />
+  <rect width="460" height="195" rx="14" fill="url(#statsBg${suffix})" />
+  <rect width="460" height="195" rx="14" fill="url(#statsGlow${suffix})" />
+  <rect x="0.75" y="0.75" width="458.5" height="193.5" rx="13.25" fill="none" stroke="url(#statsBorder${suffix})" stroke-width="1.2" />
+  <rect x="24" y="0" width="128" height="2.5" rx="1.25" fill="url(#statsAccent${suffix})" />
 
-  <text x="24" y="34" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#38BDF8" letter-spacing="0.1">
+  <text x="24" y="34" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="${t.title}" letter-spacing="0.1">
     Estatísticas do GitHub
   </text>
 
-  <line x1="306" y1="50" x2="306" y2="170" stroke="#1E293B" stroke-width="1" />
+  <line x1="306" y1="50" x2="306" y2="170" stroke="${t.divider}" stroke-width="1" />
 
   ${rowsMarkup}
 
   <!-- Commits Ring -->
   <g transform="translate(383, 102)">
-    <circle cx="0" cy="0" r="${radius}" fill="#0F172A" fill-opacity="0.55" stroke="#1E293B" stroke-width="6" />
-    <circle cx="0" cy="0" r="${radius}" fill="none" stroke="url(#statsAccent)" stroke-width="6" stroke-linecap="round"
+    <circle cx="0" cy="0" r="${radius}" fill="${t.ringFill}" fill-opacity="${t.ringFillOpacity}" stroke="${t.trackBg}" stroke-width="6" />
+    <circle cx="0" cy="0" r="${radius}" fill="none" stroke="url(#statsAccent${suffix})" stroke-width="6" stroke-linecap="round"
       stroke-dasharray="${circumference.toFixed(2)}" stroke-dashoffset="${dashOffset}" transform="rotate(-90)" />
-    <text x="0" y="-4" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#F8FAFC">
+    <text x="0" y="-4" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="${t.textPrimary}">
       ${escapeXml(formatNumber(stats.totalCommits))}
     </text>
-    <text x="0" y="15" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#38BDF8" letter-spacing="1.1">
+    <text x="0" y="15" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="700" fill="${t.accentText}" letter-spacing="1.1">
       COMMITS
     </text>
   </g>
 
-  <text x="383" y="172" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#64748B">
+  <text x="383" y="172" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="${t.textSubtle}">
     no GitHub desde ${escapeXml(stats.createdYear)}
   </text>
 </svg>
 `;
 }
 
-function buildTopLangsSvg(stats) {
+function buildTopLangsSvg(stats, themeName = "dark") {
+  const t = SVG_THEMES[themeName] || SVG_THEMES.dark;
+  const suffix = themeName === "light" ? "Light" : "";
   const barX = 24;
   const barY = 54;
   const barWidth = 332;
@@ -851,11 +1268,12 @@ function buildTopLangsSvg(stats) {
   let currentX = barX;
   const segmentsMarkup = stats.topLanguages
     .map((lang, idx) => {
+      const color = getLanguageColor(lang.name, themeName, lang.fallbackColor);
       const isLast = idx === stats.topLanguages.length - 1;
       const segWidth = isLast
         ? Math.max(0, barX + barWidth - currentX)
         : (lang.percent / 100) * barWidth;
-      const rect = `<rect x="${currentX.toFixed(2)}" y="${barY}" width="${segWidth.toFixed(2)}" height="${barHeight}" fill="${escapeXml(lang.color)}" />`;
+      const rect = `<rect x="${currentX.toFixed(2)}" y="${barY}" width="${segWidth.toFixed(2)}" height="${barHeight}" fill="${escapeXml(color)}" />`;
       currentX += segWidth;
       return rect;
     })
@@ -863,6 +1281,7 @@ function buildTopLangsSvg(stats) {
 
   const legendMarkup = stats.topLanguages
     .map((lang, idx) => {
+      const color = getLanguageColor(lang.name, themeName, lang.fallbackColor);
       const col = idx % 2;
       const row = Math.floor(idx / 2);
       const x = col === 0 ? 24 : 198;
@@ -871,11 +1290,11 @@ function buildTopLangsSvg(stats) {
 
       return `
     <g transform="translate(${x}, ${y})">
-      <circle cx="5" cy="-4.5" r="4.5" fill="${escapeXml(lang.color)}" />
-      <text x="16" y="0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#E2E8F0">
+      <circle cx="5" cy="-4.5" r="4.5" fill="${escapeXml(color)}" />
+      <text x="16" y="0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="${t.textLegend}">
         ${escapeXml(lang.name)}
       </text>
-      <text x="156" y="0" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#94A3B8">
+      <text x="156" y="0" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="${t.textMuted}">
         ${escapeXml(pctText)}
       </text>
     </g>`;
@@ -884,51 +1303,137 @@ function buildTopLangsSvg(stats) {
 
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 195" width="380" height="195" role="img" aria-label="Linguagens mais utilizadas por ${escapeXml(stats.username)}">
   <defs>
-    <linearGradient id="langsBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#070B14" />
-      <stop offset="55%" stop-color="#0D1322" />
-      <stop offset="100%" stop-color="#090D16" />
+    <linearGradient id="langsBg${suffix}" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="${t.bgStart}" />
+      <stop offset="55%" stop-color="${t.bgMid}" />
+      <stop offset="100%" stop-color="${t.bgEnd}" />
     </linearGradient>
-    <linearGradient id="langsAccent" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#38BDF8" />
-      <stop offset="55%" stop-color="#818CF8" />
-      <stop offset="100%" stop-color="#C084FC" />
+    <linearGradient id="langsAccent${suffix}" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="${t.accentStart}" />
+      <stop offset="55%" stop-color="${t.accentMid}" />
+      <stop offset="100%" stop-color="${t.accentEnd}" />
     </linearGradient>
-    <linearGradient id="langsBorder" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.38" />
-      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.18" />
-      <stop offset="100%" stop-color="#C084FC" stop-opacity="0.35" />
+    <linearGradient id="langsBorder${suffix}" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="${t.borderStart}" stop-opacity="${t.borderOpacityStart}" />
+      <stop offset="50%" stop-color="${t.borderMid}" stop-opacity="${t.borderOpacityMid}" />
+      <stop offset="100%" stop-color="${t.borderEnd}" stop-opacity="${t.borderOpacityEnd}" />
     </linearGradient>
-    <radialGradient id="langsGlow" cx="18%" cy="22%" r="45%">
-      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.15" />
-      <stop offset="100%" stop-color="#818CF8" stop-opacity="0" />
+    <radialGradient id="langsGlow${suffix}" cx="18%" cy="22%" r="45%">
+      <stop offset="0%" stop-color="${t.glowSecondary}" stop-opacity="${t.glowOpacity}" />
+      <stop offset="100%" stop-color="${t.glowSecondary}" stop-opacity="0" />
     </radialGradient>
-    <clipPath id="progressBarClip">
+    <clipPath id="progressBarClip${suffix}">
       <rect x="${barX}" y="${barY}" width="${barWidth}" height="${barHeight}" rx="5" />
     </clipPath>
   </defs>
 
-  <rect width="380" height="195" rx="14" fill="url(#langsBg)" />
-  <rect width="380" height="195" rx="14" fill="url(#langsGlow)" />
-  <rect x="0.75" y="0.75" width="378.5" height="193.5" rx="13.25" fill="none" stroke="url(#langsBorder)" stroke-width="1.2" />
-  <rect x="24" y="0" width="128" height="2.5" rx="1.25" fill="url(#langsAccent)" />
+  <rect width="380" height="195" rx="14" fill="url(#langsBg${suffix})" />
+  <rect width="380" height="195" rx="14" fill="url(#langsGlow${suffix})" />
+  <rect x="0.75" y="0.75" width="378.5" height="193.5" rx="13.25" fill="none" stroke="url(#langsBorder${suffix})" stroke-width="1.2" />
+  <rect x="24" y="0" width="128" height="2.5" rx="1.25" fill="url(#langsAccent${suffix})" />
 
-  <text x="24" y="34" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#38BDF8" letter-spacing="0.1">
+  <text x="24" y="34" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="${t.title}" letter-spacing="0.1">
     Linguagens Mais Utilizadas
   </text>
 
   <!-- Stacked Language Progress Bar -->
-  <rect x="${barX}" y="${barY}" width="${barWidth}" height="${barHeight}" rx="5" fill="#1E293B" />
-  <g clip-path="url(#progressBarClip)">
+  <rect x="${barX}" y="${barY}" width="${barWidth}" height="${barHeight}" rx="5" fill="${t.trackBg}" />
+  <g clip-path="url(#progressBarClip${suffix})">
       ${segmentsMarkup}
   </g>
 
   <!-- Legend -->
   ${legendMarkup}
 
-  <text x="24" y="180" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#64748B">
+  <text x="24" y="180" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="${t.textSubtle}">
     Distribuição ponderada entre ${escapeXml(stats.ownRepos)} repositórios públicos autorais
   </text>
+</svg>
+`;
+}
+
+function buildGitHubStreakSvg(streak, themeName = "dark") {
+  const t = SVG_THEMES[themeName] || SVG_THEMES.dark;
+  const suffix = themeName === "light" ? "Light" : "";
+
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 495 195" width="495" height="195" role="img" aria-label="Sequência de contribuições no GitHub de ${escapeXml(streak.username)}">
+  <defs>
+    <linearGradient id="streakBg${suffix}" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="${t.bgStart}" />
+      <stop offset="55%" stop-color="${t.bgMid}" />
+      <stop offset="100%" stop-color="${t.bgEnd}" />
+    </linearGradient>
+    <linearGradient id="streakAccent${suffix}" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="${t.accentStart}" />
+      <stop offset="55%" stop-color="${t.accentMid}" />
+      <stop offset="100%" stop-color="${t.accentEnd}" />
+    </linearGradient>
+    <linearGradient id="streakBorder${suffix}" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="${t.borderStart}" stop-opacity="${t.borderOpacityStart}" />
+      <stop offset="50%" stop-color="${t.borderMid}" stop-opacity="${t.borderOpacityMid}" />
+      <stop offset="100%" stop-color="${t.borderEnd}" stop-opacity="${t.borderOpacityEnd}" />
+    </linearGradient>
+    <radialGradient id="streakGlow${suffix}" cx="50%" cy="38%" r="42%">
+      <stop offset="0%" stop-color="${t.glowPrimary}" stop-opacity="${t.glowOpacity}" />
+      <stop offset="100%" stop-color="${t.glowPrimary}" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <rect width="495" height="195" rx="14" fill="url(#streakBg${suffix})" />
+  <rect width="495" height="195" rx="14" fill="url(#streakGlow${suffix})" />
+  <rect x="0.75" y="0.75" width="493.5" height="193.5" rx="13.25" fill="none" stroke="url(#streakBorder${suffix})" stroke-width="1.2" />
+  <rect x="183.5" y="0" width="128" height="2.5" rx="1.25" fill="url(#streakAccent${suffix})" />
+
+  <!-- Dividers -->
+  <line x1="165" y1="30" x2="165" y2="165" stroke="${t.divider}" stroke-width="1" />
+  <line x1="330" y1="30" x2="330" y2="165" stroke="${t.divider}" stroke-width="1" />
+
+  <!-- Left: Total Contributions -->
+  <g transform="translate(82.5, 0)" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif">
+    <text x="0" y="80" font-size="30" font-weight="800" fill="${t.textPrimary}">
+      ${escapeXml(formatNumber(streak.totalContributions))}
+    </text>
+    <text x="0" y="112" font-size="13" font-weight="600" fill="${t.textSecondary}">
+      Total de Contribuições
+    </text>
+    <text x="0" y="136" font-size="11" font-weight="500" fill="${t.textSubtle}">
+      ${escapeXml(streak.totalRange)}
+    </text>
+  </g>
+
+  <!-- Center: Current Streak -->
+  <g transform="translate(247.5, 0)" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif">
+    <circle cx="0" cy="70" r="38" fill="${t.ringFill}" fill-opacity="${t.ringFillOpacity}" stroke="url(#streakAccent${suffix})" stroke-width="5" />
+    <!-- Top notch mask for flame icon -->
+    <circle cx="0" cy="31" r="11" fill="${t.flameBg}" />
+    <g transform="translate(-8, 22)">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="${t.accentText}">
+        <path d="M13.5.67s.74 2.65.74 4.8c0 2.06-1.35 3.73-3.41 3.73-2.07 0-3.63-1.67-3.63-3.73l.03-.36C5.21 7.51 4 10.62 4 14c0 4.42 3.58 8 8 8s8-3.58 8-8C20 8.61 17.41 3.8 13.5.67zM11.71 19c-1.78 0-3.22-1.4-3.22-3.14 0-1.62 1.05-2.76 2.81-3.12 1.77-.36 3.6-1.21 4.62-2.58.39 1.29.59 2.65.59 4.04 0 2.65-2.15 4.8-4.8 4.8z"/>
+      </svg>
+    </g>
+    <text x="0" y="80" font-size="28" font-weight="800" fill="${t.textPrimary}">
+      ${escapeXml(formatNumber(streak.currentStreak))}
+    </text>
+    <text x="0" y="135" font-size="13.5" font-weight="700" fill="${t.accentText}">
+      Sequência Atual
+    </text>
+    <text x="0" y="158" font-size="11" font-weight="500" fill="${t.textSubtle}">
+      ${escapeXml(streak.currentRange)}
+    </text>
+  </g>
+
+  <!-- Right: Longest Streak -->
+  <g transform="translate(412.5, 0)" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif">
+    <text x="0" y="80" font-size="30" font-weight="800" fill="${t.textPrimary}">
+      ${escapeXml(formatNumber(streak.longestStreak))}
+    </text>
+    <text x="0" y="112" font-size="13" font-weight="600" fill="${t.textSecondary}">
+      Maior Sequência
+    </text>
+    <text x="0" y="136" font-size="11" font-weight="500" fill="${t.textSubtle}">
+      ${escapeXml(streak.longestRange)}
+    </text>
+  </g>
 </svg>
 `;
 }
@@ -1013,24 +1518,63 @@ async function main() {
   const currentContent = fs.readFileSync(readmePath, "utf8");
   const eol = currentContent.includes("\r\n") ? "\r\n" : "\n";
 
-  const [user, repos, recentActivity] = await Promise.all([
+  // Fase 1: perfil, repositórios, GraphQL base e atividade recente em paralelo
+  const [user, repos, graphqlData, recentActivity] = await Promise.all([
     fetchUserProfile(),
     fetchRepos(),
+    fetchGraphQLStats(),
     collectRecentActivity(),
   ]);
-  const stats = await collectGitHubStats(user, repos);
 
-  const statsSvgPath = path.join(assetsDir, "github-stats.svg");
-  const langsSvgPath = path.join(assetsDir, "top-langs.svg");
+  // Fase 2: estatísticas/linguagens e streak de contribuições em paralelo
+  const [stats, streak] = await Promise.all([
+    collectGitHubStats(user, repos, graphqlData),
+    collectContributionStreak(
+      user,
+      graphqlData?.contributionsCollection?.contributionYears || null
+    ),
+  ]);
 
   const statsUpdated = stats.statsComplete
-    ? writeFileIfChanged(statsSvgPath, buildGitHubStatsSvg(stats))
-    : (console.warn("Aviso: mantendo github-stats.svg atual por dados parciais."),
+    ? [
+        writeFileIfChanged(
+          path.join(assetsDir, "github-stats.svg"),
+          buildGitHubStatsSvg(stats, "dark")
+        ),
+        writeFileIfChanged(
+          path.join(assetsDir, "github-stats-light.svg"),
+          buildGitHubStatsSvg(stats, "light")
+        ),
+      ].some(Boolean)
+    : (console.warn("Aviso: mantendo github-stats*.svg atuais por dados parciais."),
       false);
 
   const langsUpdated = stats.languagesComplete
-    ? writeFileIfChanged(langsSvgPath, buildTopLangsSvg(stats))
-    : (console.warn("Aviso: mantendo top-langs.svg atual por dados parciais."),
+    ? [
+        writeFileIfChanged(
+          path.join(assetsDir, "top-langs.svg"),
+          buildTopLangsSvg(stats, "dark")
+        ),
+        writeFileIfChanged(
+          path.join(assetsDir, "top-langs-light.svg"),
+          buildTopLangsSvg(stats, "light")
+        ),
+      ].some(Boolean)
+    : (console.warn("Aviso: mantendo top-langs*.svg atuais por dados parciais."),
+      false);
+
+  const streakUpdated = streak.ok
+    ? [
+        writeFileIfChanged(
+          path.join(assetsDir, "github-streak.svg"),
+          buildGitHubStreakSvg(streak, "dark")
+        ),
+        writeFileIfChanged(
+          path.join(assetsDir, "github-streak-light.svg"),
+          buildGitHubStreakSvg(streak, "light")
+        ),
+      ].some(Boolean)
+    : (console.warn("Aviso: mantendo github-streak*.svg atuais por dados indisponíveis."),
       false);
 
   let nextContent = replaceSection(
@@ -1053,6 +1597,15 @@ async function main() {
     console.warn("Aviso: mantendo bloco de atividade recente atual por dados indisponíveis.");
   }
 
+  const contentChanged = nextContent !== currentContent;
+  const anySvgUpdated = statsUpdated || langsUpdated || streakUpdated;
+
+  if (!contentChanged && !anySvgUpdated) {
+    console.log("Nenhuma novidade detectada — README.md e cards SVG preservados.");
+    return;
+  }
+
+  // Atualiza LAST_UPDATED somente quando houve alteração real em projetos, atividade ou SVGs
   nextContent = replaceSection(
     nextContent,
     LAST_UPDATED_START_MARKER,
@@ -1063,13 +1616,8 @@ async function main() {
 
   const readmeUpdated = writeFileIfChanged(readmePath, nextContent);
 
-  if (!readmeUpdated && !statsUpdated && !langsUpdated) {
-    console.log("README.md e cards SVG já estão atualizados.");
-    return;
-  }
-
   console.log(
-    `Atualização concluída! (README: ${readmeUpdated}, stats SVG: ${statsUpdated}, langs SVG: ${langsUpdated})`
+    `Atualização concluída! (README: ${readmeUpdated}, stats SVG: ${statsUpdated}, langs SVG: ${langsUpdated}, streak SVG: ${streakUpdated})`
   );
 }
 

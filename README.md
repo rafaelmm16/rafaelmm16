@@ -1,8 +1,12 @@
 <div align="center">
 
-  <!-- Banner Customizado -->
+  <!-- Banner Customizado (Dark / Light Mode) -->
   <a href="https://rafaelmm16.github.io/" target="_blank">
-    <img src="./assets/banner.svg" width="100%" alt="Rafael Merlo Mendes — Software Developer Web & Mobile" />
+    <picture>
+      <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/banner.svg" />
+      <img src="./assets/banner.svg" width="100%" alt="Rafael Merlo Mendes — Software Developer Web, Mobile &amp; Infra" />
+    </picture>
   </a>
 
   <br/><br/>
@@ -47,9 +51,9 @@ Sou **Técnico em Informática** e formando em **Sistemas de Informação (FAESA
 
 | Categoria | Tecnologias |
 | :--- | :--- |
-| **Front-end & Mobile** | <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,vite,tailwind,html,css&theme=dark" alt="Front-end & Mobile" /></a> |
-| **Back-end & Linguagens** | <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,sqlite,python,java,c,cpp,go&theme=dark" alt="Back-end & Linguagens" /></a> |
-| **Infra & Ferramentas** | <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=git,github,docker,vscode,linux,powershell,figma&theme=dark" alt="Infra & Ferramentas" /></a> |
+| **Front-end & Mobile** | <a href="https://skillicons.dev"><picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,js,react,nextjs,vite,tailwind,html,css&theme=light" /><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,react,nextjs,vite,tailwind,html,css&theme=dark" /><img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,vite,tailwind,html,css&theme=dark" alt="Front-end & Mobile" /></picture></a> |
+| **Back-end & Linguagens** | <a href="https://skillicons.dev"><picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nodejs,express,mongodb,sqlite,python,java,c,cpp,go&theme=light" /><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs,express,mongodb,sqlite,python,java,c,cpp,go&theme=dark" /><img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,sqlite,python,java,c,cpp,go&theme=dark" alt="Back-end & Linguagens" /></picture></a> |
+| **Infra & Ferramentas** | <a href="https://skillicons.dev"><picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=git,github,docker,vscode,linux,powershell,figma&theme=light" /><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git,github,docker,vscode,linux,powershell,figma&theme=dark" /><img src="https://skillicons.dev/icons?i=git,github,docker,vscode,linux,powershell,figma&theme=dark" alt="Infra & Ferramentas" /></picture></a> |
 
 </div>
 
@@ -63,7 +67,7 @@ Sou **Técnico em Informática** e formando em **Sistemas de Informação (FAESA
 | Projeto | Descrição | Tecnologias | Links |
 | :--- | :--- | :--- | :---: |
 | **🌐 Portfólio Pessoal** | Portfólio interativo apresentando minha trajetória profissional, formação, certificações e vitrine integrada ao GitHub. | `Next.js` `TypeScript` `Tailwind CSS` | [Deploy](https://rafaelmm16.github.io/) &bull; [Código](https://github.com/rafaelmm16/rafaelmm16.github.io) |
-| **📦 Nightfall Survivors** | Projeto desenvolvido e disponível no GitHub. | `TypeScript` `css` `next` `react` `vite` | [Deploy](https://rafaelmm16.github.io/Nightfall-Survivors/) &bull; [Código](https://github.com/rafaelmm16/Nightfall-Survivors) |
+| **🌙 Nightfall Survivors** | Jogo roguelite de sobrevivência gótica (estilo Vampire Survivors) com 12 caçadores, 6 mapas procedurais, co-op local, gamepad/APK Android e trilha multi-camada. | `Next.js` `React` `TypeScript` `PixiJS` `Zustand` | [Deploy](https://rafaelmm16.github.io/Nightfall-Survivors/) &bull; [Código](https://github.com/rafaelmm16/Nightfall-Survivors) |
 | **🛠️ InfraDesk** | Plataforma full-stack de inventário integrado ao Active Directory (CMDB), telemetria/ociosidade de estações e gestão de chamados com SLA, JWT, RBAC e auditoria. | `Next.js` `TypeScript` `Fastify` `SQLite` `PowerShell` | [Deploy](https://rafaelmm16.github.io/InfraDesk/) &bull; [Código](https://github.com/rafaelmm16/InfraDesk) |
 | **📡 NetPulse — Monitor de Rede & Serviços** | Monitor self-hosted de infraestrutura (HTTP/HTTPS, ICMP, TCP e SSL) com daemon em Go, dashboard em tempo real via WebSocket, Prometheus/Grafana e alertas via webhook. | `Go` `Next.js` `TypeScript` `SQLite` `Docker` | [Deploy](https://rafaelmm16.github.io/Monitor-de-Rede-e-Servicos-Self-Hosted/) &bull; [Código](https://github.com/rafaelmm16/Monitor-de-Rede-e-Servicos-Self-Hosted) |
 | **💻 Clicker Project** | Jogo clicker em duas versões no mesmo repositório: versão web com estética Retro Terminal/Cyberpunk (upgrades, prestígio e conquistas) e versão original de terminal em C. | `Next.js` `TypeScript` `Tailwind CSS` `C` | [Deploy](https://rafaelmm16.github.io/Clicker-Project/) &bull; [Código](https://github.com/rafaelmm16/Clicker-Project) |
@@ -78,17 +82,29 @@ Sou **Técnico em Informática** e formando em **Sistemas de Informação (FAESA
 <div align="center">
   <p>
     <a href="https://github.com/rafaelmm16">
-      <img height="180" src="./assets/github-stats.svg" alt="Estatísticas do GitHub" />
+      <picture>
+        <source media="(prefers-color-scheme: light)" srcset="./assets/github-stats-light.svg" />
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/github-stats.svg" />
+        <img height="180" src="./assets/github-stats.svg" alt="Estatísticas do GitHub" />
+      </picture>
     </a>
     &nbsp;&nbsp;
     <a href="https://github.com/rafaelmm16?tab=repositories">
-      <img height="180" src="./assets/top-langs.svg" alt="Linguagens mais utilizadas" />
+      <picture>
+        <source media="(prefers-color-scheme: light)" srcset="./assets/top-langs-light.svg" />
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/top-langs.svg" />
+        <img height="180" src="./assets/top-langs.svg" alt="Linguagens mais utilizadas" />
+      </picture>
     </a>
   </p>
 
   <p>
     <a href="https://github.com/rafaelmm16">
-      <img src="https://streak-stats.demolab.com/?user=rafaelmm16&theme=tokyonight&hide_border=false&border=1E293B&border_radius=12&background=0B1120&stroke=1E293B&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=94A3B8&dates=64748B&currStreakNum=F8FAFC&sideNums=F8FAFC&locale=pt_BR" alt="Sequência de Contribuições no GitHub" />
+      <picture>
+        <source media="(prefers-color-scheme: light)" srcset="./assets/github-streak-light.svg" />
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/github-streak.svg" />
+        <img height="180" src="./assets/github-streak.svg" alt="Sequência de Contribuições no GitHub" />
+      </picture>
     </a>
   </p>
 </div>
@@ -102,12 +118,12 @@ Sou **Técnico em Informática** e formando em **Sistemas de Informação (FAESA
 <!-- ACTIVITY:START -->
 | Data | Ação | Repositório | Detalhes |
 | :---: | :--- | :--- | :--- |
-| `06/12/2026` | 📝 Commit | [**Nightfall-Survivors**](https://github.com/rafaelmm16/Nightfall-Survivors) | [`a59c055`](https://github.com/rafaelmm16/Nightfall-Survivors/commit/a59c055221da87896db770bba7e3a6488be4989f) — feat: initialize Nightfall Survivors game with React UI, canvas engine,… |
-| `05/12/2026` | 📝 Commit | [**Nightfall-Survivors**](https://github.com/rafaelmm16/Nightfall-Survivors) | [`8e002b0`](https://github.com/rafaelmm16/Nightfall-Survivors/commit/8e002b0332c59a35528a194a46842d62a82a5920) — feat: add initial game engine, core entities, HUD, and React UI compone… |
-| `05/12/2026` | 📝 Commit | [**Nightfall-Survivors**](https://github.com/rafaelmm16/Nightfall-Survivors) | [`25bcb10`](https://github.com/rafaelmm16/Nightfall-Survivors/commit/25bcb104ed9f6c863a2b23cdf0aa18d090ff2f84) — feat: implement core survivor game component and engine state management |
-| `05/12/2026` | 📝 Commit | [**Nightfall-Survivors**](https://github.com/rafaelmm16/Nightfall-Survivors) | [`77f07ea`](https://github.com/rafaelmm16/Nightfall-Survivors/commit/77f07ea1103e325de594569e5acfcec92b0b13db) — feat: add GitHub Actions workflow to build and release Android APK |
-| `05/12/2026` | 📝 Commit | [**Nightfall-Survivors**](https://github.com/rafaelmm16/Nightfall-Survivors) | [`09ef94a`](https://github.com/rafaelmm16/Nightfall-Survivors/commit/09ef94afe01ad93313790aa1c963df3c81d21dda) — feat: add GitHub Actions workflow for building Android APK |
-| `05/12/2026` | 📝 Commit | [**Nightfall-Survivors**](https://github.com/rafaelmm16/Nightfall-Survivors) | [`015dcf3`](https://github.com/rafaelmm16/Nightfall-Survivors/commit/015dcf378a1dba74871a1e46e1604ebcf38388fa) — feat: add Android platform configuration and CI workflows |
+| `07/12/2026` | 📝 Commit | [**Portfólio Pessoal**](https://github.com/rafaelmm16/rafaelmm16.github.io) | [`d02c1bd`](https://github.com/rafaelmm16/rafaelmm16.github.io/commit/d02c1bdeadc5c9cf85b2900ef397fd2d346702ca) — feat: initialize portfolio website structure and components |
+| `07/12/2026` | 📝 Commit | [**Portfólio Pessoal**](https://github.com/rafaelmm16/rafaelmm16.github.io) | [`2088e80`](https://github.com/rafaelmm16/rafaelmm16.github.io/commit/2088e80bbac32ff61434da25be75ed23e07a7cb1) — feat: add GitHubCalendarBlock component |
+| `06/12/2026` | 📝 Commit | [**Nightfall Survivors**](https://github.com/rafaelmm16/Nightfall-Survivors) | [`a59c055`](https://github.com/rafaelmm16/Nightfall-Survivors/commit/a59c055221da87896db770bba7e3a6488be4989f) — feat: initialize Nightfall Survivors game with React UI, canvas engine,… |
+| `05/12/2026` | 📝 Commit | [**Nightfall Survivors**](https://github.com/rafaelmm16/Nightfall-Survivors) | [`8e002b0`](https://github.com/rafaelmm16/Nightfall-Survivors/commit/8e002b0332c59a35528a194a46842d62a82a5920) — feat: add initial game engine, core entities, HUD, and React UI compone… |
+| `01/12/2026` | 📝 Commit | [**InfraDesk**](https://github.com/rafaelmm16/InfraDesk) | [`e705e76`](https://github.com/rafaelmm16/InfraDesk/commit/e705e76735ba0378ff910da4cdcb3e4f4668dc93) — feat: implement authentication, RBAC, user management, and AD endpoint… |
+| `28/11/2026` | 🔀 PR aberto | [**redorescue**](https://github.com/redorescue/redorescue) | [#152](https://github.com/redorescue/redorescue/pull/152) — feat: add web interface, system services, and build script improvements |
 <!-- ACTIVITY:END -->
 
 ---
@@ -134,6 +150,6 @@ Seja para trocar ideias sobre desenvolvimento, infraestrutura, discutir novos pr
 
 <!-- LAST_UPDATED:START -->
 <p align="center">
-  <sub>🤖 Atualizado automaticamente via GitHub Actions &bull; Última sincronização: <strong>06/12/2026</strong></sub>
+  <sub>🤖 Atualizado automaticamente via GitHub Actions &bull; Última sincronização: <strong>07/12/2026 às 12:49 BRT</strong></sub>
 </p>
 <!-- LAST_UPDATED:END -->

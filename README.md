@@ -97,7 +97,7 @@ Sou **Técnico em Informática** e formando em **Sistemas de Informação (FAESA
 
 ### ⚡ Atividade Recente
 
-> Últimos commits e eventos públicos sincronizados diariamente via GitHub Actions.
+> Últimos commits e eventos públicos sincronizados automaticamente a cada 3 horas via GitHub Actions.
 
 <!-- ACTIVITY:START -->
 | Data | Ação | Repositório | Detalhes |

@@ -2,8 +2,8 @@ name: Update Profile README
 
 on:
   schedule:
-    # Executa automaticamente a cada 3 horas
-    - cron: "0 */3 * * *"
+    # Executa automaticamente a cada 3 horas (minuto :23 fora de pico da fila do GitHub Actions)
+    - cron: "23 */3 * * *"
   workflow_dispatch:
   repository_dispatch:
     types: [update-readme]

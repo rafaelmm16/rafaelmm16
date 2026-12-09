@@ -67,12 +67,12 @@ Sou **Técnico em Informática** e formando em **Sistemas de Informação (FAESA
 | Projeto | Descrição | Tecnologias | Links |
 | :--- | :--- | :--- | :---: |
 | **🌐 Portfólio Pessoal** | Portfólio interativo apresentando minha trajetória profissional, formação, certificações e vitrine integrada ao GitHub. | `Next.js` `TypeScript` `Tailwind CSS` | [Deploy](https://rafaelmm16.github.io/) &bull; [Código](https://github.com/rafaelmm16/rafaelmm16.github.io) |
-| **🌙 Nightfall Survivors** | Jogo roguelite de sobrevivência gótica (estilo Vampire Survivors) com 12 caçadores, 6 mapas procedurais, co-op local, gamepad/APK Android e trilha multi-camada. | `Next.js` `React` `TypeScript` `PixiJS` `Zustand` | [Deploy](https://rafaelmm16.github.io/Nightfall-Survivors/) &bull; [Código](https://github.com/rafaelmm16/Nightfall-Survivors) |
 | **🛠️ InfraDesk** | Plataforma full-stack de inventário integrado ao Active Directory (CMDB), telemetria/ociosidade de estações e gestão de chamados com SLA, JWT, RBAC e auditoria. | `Next.js` `TypeScript` `Fastify` `SQLite` `PowerShell` | [Deploy](https://rafaelmm16.github.io/InfraDesk/) &bull; [Código](https://github.com/rafaelmm16/InfraDesk) |
-| **📡 NetPulse — Monitor de Rede & Serviços** | Monitor self-hosted de infraestrutura (HTTP/HTTPS, ICMP, TCP e SSL) com daemon em Go, dashboard em tempo real via WebSocket, Prometheus/Grafana e alertas via webhook. | `Go` `Next.js` `TypeScript` `SQLite` `Docker` | [Deploy](https://rafaelmm16.github.io/Monitor-de-Rede-e-Servicos-Self-Hosted/) &bull; [Código](https://github.com/rafaelmm16/Monitor-de-Rede-e-Servicos-Self-Hosted) |
+| **🌙 Nightfall Survivors** | Jogo roguelite de sobrevivência gótica (estilo Vampire Survivors) com 12 caçadores, 6 mapas procedurais, co-op local, gamepad/APK Android e trilha multi-camada. | `Next.js` `React` `TypeScript` `PixiJS` `Zustand` | [Deploy](https://rafaelmm16.github.io/Nightfall-Survivors/) &bull; [Código](https://github.com/rafaelmm16/Nightfall-Survivors) |
 | **💻 Clicker Project** | Jogo clicker em duas versões no mesmo repositório: versão web com estética Retro Terminal/Cyberpunk (upgrades, prestígio e conquistas) e versão original de terminal em C. | `Next.js` `TypeScript` `Tailwind CSS` `C` | [Deploy](https://rafaelmm16.github.io/Clicker-Project/) &bull; [Código](https://github.com/rafaelmm16/Clicker-Project) |
 | **🐹 Go Lang** | Repositório progressivo de estudos em Go: fundamentos, structs, ponteiros, interfaces, consumo de APIs REST, arquitetura modular e jogo clicker interativo em terminal (TUI). | `Go` `REST API` `TUI` | [Código](https://github.com/rafaelmm16/Go-Lang) |
 | **🎓 College** | Monorepositório e vitrine interativa reunindo os códigos e projetos de 19 disciplinas da graduação em Sistemas de Informação (como SGBus, Recicla Capixaba e Delivery Web App). | `Next.js` `TypeScript` `Tailwind CSS` `C` `Python` | [Deploy](https://rafaelmm16.github.io/College/) &bull; [Código](https://github.com/rafaelmm16/College) |
+| **🚀 Rocketseat Hub** | Monorepositório e portal unificado reunindo 8 projetos de cursos e eventos da Rocketseat (pass.in, Cook App, My Goals, nivo.video, Orders, To-Do List API, Proffy e Ecoleta). | `Next.js` `TypeScript` `React Native` `Node.js` `Java` | [Deploy](https://rafaelmm16.github.io/Rocketseat/) &bull; [Código](https://github.com/rafaelmm16/Rocketseat) |
 <!-- PROJECTS:END -->
 
 ---
@@ -118,12 +118,12 @@ Sou **Técnico em Informática** e formando em **Sistemas de Informação (FAESA
 <!-- ACTIVITY:START -->
 | Data | Ação | Repositório | Detalhes |
 | :---: | :--- | :--- | :--- |
+| `08/12/2026` | 📝 Commit | [**InfraDesk**](https://github.com/rafaelmm16/InfraDesk) | [`831ebcd`](https://github.com/rafaelmm16/InfraDesk/commit/831ebcdffa74ad781390749aa53a99bd504cf4be) — refactor: scaffold Next.js frontend with Tailwind CSS layout, NOC dashb… |
 | `07/12/2026` | 📝 Commit | [**Portfólio Pessoal**](https://github.com/rafaelmm16/rafaelmm16.github.io) | [`57d95dc`](https://github.com/rafaelmm16/rafaelmm16.github.io/commit/57d95dc7699506750c537195e8c9e08ccf09e3b0) — feat: add site icons and favicon |
 | `07/12/2026` | 📝 Commit | [**Portfólio Pessoal**](https://github.com/rafaelmm16/rafaelmm16.github.io) | [`d02c1bd`](https://github.com/rafaelmm16/rafaelmm16.github.io/commit/d02c1bdeadc5c9cf85b2900ef397fd2d346702ca) — feat: initialize portfolio website structure and components |
 | `06/12/2026` | 📝 Commit | [**Nightfall Survivors**](https://github.com/rafaelmm16/Nightfall-Survivors) | [`a59c055`](https://github.com/rafaelmm16/Nightfall-Survivors/commit/a59c055221da87896db770bba7e3a6488be4989f) — feat: initialize Nightfall Survivors game with React UI, canvas engine,… |
 | `05/12/2026` | 📝 Commit | [**Nightfall Survivors**](https://github.com/rafaelmm16/Nightfall-Survivors) | [`8e002b0`](https://github.com/rafaelmm16/Nightfall-Survivors/commit/8e002b0332c59a35528a194a46842d62a82a5920) — feat: add initial game engine, core entities, HUD, and React UI compone… |
 | `01/12/2026` | 📝 Commit | [**InfraDesk**](https://github.com/rafaelmm16/InfraDesk) | [`e705e76`](https://github.com/rafaelmm16/InfraDesk/commit/e705e76735ba0378ff910da4cdcb3e4f4668dc93) — feat: implement authentication, RBAC, user management, and AD endpoint… |
-| `28/11/2026` | 🔀 PR aberto | [**redorescue**](https://github.com/redorescue/redorescue) | [#152](https://github.com/redorescue/redorescue/pull/152) — feat: add web interface, system services, and build script improvements |
 <!-- ACTIVITY:END -->
 
 ---
@@ -150,6 +150,6 @@ Seja para trocar ideias sobre desenvolvimento, infraestrutura, discutir novos pr
 
 <!-- LAST_UPDATED:START -->
 <p align="center">
-  <sub>🤖 Atualizado automaticamente via GitHub Actions &bull; Última sincronização: <strong>08/12/2026 às 10:56 BRT</strong></sub>
+  <sub>🤖 Atualizado automaticamente via GitHub Actions &bull; Última sincronização: <strong>08/12/2026 às 22:10 BRT</strong></sub>
 </p>
 <!-- LAST_UPDATED:END -->

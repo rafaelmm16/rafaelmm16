@@ -118,12 +118,12 @@ Sou **Técnico em Informática** e formando em **Sistemas de Informação (FAESA
 <!-- ACTIVITY:START -->
 | Data | Ação | Repositório | Detalhes |
 | :---: | :--- | :--- | :--- |
+| `09/12/2026` | 📝 Commit | [**Finance-OS-LP**](https://github.com/Finance-SOS/Finance-OS-LP) | [`aa34f6e`](https://github.com/Finance-SOS/Finance-OS-LP/commit/aa34f6ef8ba28291eb21ef65380c873305d48b6d) — feat: initial commit for Finance OS landing page with React, Vite, and… |
+| `09/12/2026` | 📝 Commit | [**Finance-OS-LP**](https://github.com/Finance-SOS/Finance-OS-LP) | [`11055a0`](https://github.com/Finance-SOS/Finance-OS-LP/commit/11055a0ba797a12b82d5f497930ee72c4d521e7d) — Initial commit |
+| `09/12/2026` | 📝 Commit | [**Portfólio Pessoal**](https://github.com/rafaelmm16/rafaelmm16.github.io) | [`cc0aa8c`](https://github.com/rafaelmm16/rafaelmm16.github.io/commit/cc0aa8c182ea6c090f764953ba7a9336fb9e3edd) — feat: add GitHub actions workflow for deployments and commits timeline… |
 | `08/12/2026` | 📝 Commit | [**InfraDesk**](https://github.com/rafaelmm16/InfraDesk) | [`831ebcd`](https://github.com/rafaelmm16/InfraDesk/commit/831ebcdffa74ad781390749aa53a99bd504cf4be) — refactor: scaffold Next.js frontend with Tailwind CSS layout, NOC dashb… |
 | `07/12/2026` | 📝 Commit | [**Portfólio Pessoal**](https://github.com/rafaelmm16/rafaelmm16.github.io) | [`57d95dc`](https://github.com/rafaelmm16/rafaelmm16.github.io/commit/57d95dc7699506750c537195e8c9e08ccf09e3b0) — feat: add site icons and favicon |
-| `07/12/2026` | 📝 Commit | [**Portfólio Pessoal**](https://github.com/rafaelmm16/rafaelmm16.github.io) | [`d02c1bd`](https://github.com/rafaelmm16/rafaelmm16.github.io/commit/d02c1bdeadc5c9cf85b2900ef397fd2d346702ca) — feat: initialize portfolio website structure and components |
 | `06/12/2026` | 📝 Commit | [**Nightfall Survivors**](https://github.com/rafaelmm16/Nightfall-Survivors) | [`a59c055`](https://github.com/rafaelmm16/Nightfall-Survivors/commit/a59c055221da87896db770bba7e3a6488be4989f) — feat: initialize Nightfall Survivors game with React UI, canvas engine,… |
-| `05/12/2026` | 📝 Commit | [**Nightfall Survivors**](https://github.com/rafaelmm16/Nightfall-Survivors) | [`8e002b0`](https://github.com/rafaelmm16/Nightfall-Survivors/commit/8e002b0332c59a35528a194a46842d62a82a5920) — feat: add initial game engine, core entities, HUD, and React UI compone… |
-| `01/12/2026` | 📝 Commit | [**InfraDesk**](https://github.com/rafaelmm16/InfraDesk) | [`e705e76`](https://github.com/rafaelmm16/InfraDesk/commit/e705e76735ba0378ff910da4cdcb3e4f4668dc93) — feat: implement authentication, RBAC, user management, and AD endpoint… |
 <!-- ACTIVITY:END -->
 
 ---
@@ -150,6 +150,6 @@ Seja para trocar ideias sobre desenvolvimento, infraestrutura, discutir novos pr
 
 <!-- LAST_UPDATED:START -->
 <p align="center">
-  <sub>🤖 Atualizado automaticamente via GitHub Actions &bull; Última sincronização: <strong>08/12/2026 às 22:10 BRT</strong></sub>
+  <sub>🤖 Atualizado automaticamente via GitHub Actions &bull; Última sincronização: <strong>10/12/2026 às 04:43 BRT</strong></sub>
 </p>
 <!-- LAST_UPDATED:END -->

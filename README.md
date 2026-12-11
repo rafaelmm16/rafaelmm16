@@ -67,10 +67,10 @@ Sou **Técnico em Informática** e formando em **Sistemas de Informação (FAESA
 | Projeto | Descrição | Tecnologias | Links |
 | :--- | :--- | :--- | :---: |
 | **🌐 Portfólio Pessoal** | Portfólio interativo apresentando minha trajetória profissional, formação, certificações e vitrine integrada ao GitHub. | `Next.js` `TypeScript` `Tailwind CSS` | [Deploy](https://rafaelmm16.github.io/) &bull; [Código](https://github.com/rafaelmm16/rafaelmm16.github.io) |
+| **🐹 Go Lang** | Repositório progressivo de estudos em Go: fundamentos, structs, ponteiros, interfaces, consumo de APIs REST, arquitetura modular e jogo clicker interativo em terminal (TUI). | `Go` `REST API` `TUI` | [Deploy](https://rafaelmm16.github.io/Go-Lang/) &bull; [Código](https://github.com/rafaelmm16/Go-Lang) |
+| **💻 Clicker Project** | Jogo clicker em duas versões no mesmo repositório: versão web com estética Retro Terminal/Cyberpunk (upgrades, prestígio e conquistas) e versão original de terminal em C. | `Next.js` `TypeScript` `Tailwind CSS` `C` | [Deploy](https://rafaelmm16.github.io/Clicker-Project/) &bull; [Código](https://github.com/rafaelmm16/Clicker-Project) |
 | **🌙 Nightfall Survivors** | Jogo roguelite de sobrevivência gótica (estilo Vampire Survivors) com 12 caçadores, 6 mapas procedurais, co-op local, gamepad/APK Android e trilha multi-camada. | `Next.js` `React` `TypeScript` `PixiJS` `Zustand` | [Deploy](https://rafaelmm16.github.io/Nightfall-Survivors/) &bull; [Código](https://github.com/rafaelmm16/Nightfall-Survivors) |
 | **🛠️ InfraDesk** | Plataforma full-stack de inventário integrado ao Active Directory (CMDB), telemetria/ociosidade de estações e gestão de chamados com SLA, JWT, RBAC e auditoria. | `Next.js` `TypeScript` `Fastify` `SQLite` `PowerShell` | [Deploy](https://rafaelmm16.github.io/InfraDesk/) &bull; [Código](https://github.com/rafaelmm16/InfraDesk) |
-| **💻 Clicker Project** | Jogo clicker em duas versões no mesmo repositório: versão web com estética Retro Terminal/Cyberpunk (upgrades, prestígio e conquistas) e versão original de terminal em C. | `Next.js` `TypeScript` `Tailwind CSS` `C` | [Deploy](https://rafaelmm16.github.io/Clicker-Project/) &bull; [Código](https://github.com/rafaelmm16/Clicker-Project) |
-| **🐹 Go Lang** | Repositório progressivo de estudos em Go: fundamentos, structs, ponteiros, interfaces, consumo de APIs REST, arquitetura modular e jogo clicker interativo em terminal (TUI). | `Go` `REST API` `TUI` | [Código](https://github.com/rafaelmm16/Go-Lang) |
 | **🎓 College** | Monorepositório e vitrine interativa reunindo os códigos e projetos de 19 disciplinas da graduação em Sistemas de Informação (como SGBus, Recicla Capixaba e Delivery Web App). | `Next.js` `TypeScript` `Tailwind CSS` `C` `Python` | [Deploy](https://rafaelmm16.github.io/College/) &bull; [Código](https://github.com/rafaelmm16/College) |
 | **🚀 Rocketseat Hub** | Monorepositório e portal unificado reunindo 8 projetos de cursos e eventos da Rocketseat (pass.in, Cook App, My Goals, nivo.video, Orders, To-Do List API, Proffy e Ecoleta). | `Next.js` `TypeScript` `React Native` `Node.js` `Java` | [Deploy](https://rafaelmm16.github.io/Rocketseat/) &bull; [Código](https://github.com/rafaelmm16/Rocketseat) |
 <!-- PROJECTS:END -->
@@ -118,12 +118,12 @@ Sou **Técnico em Informática** e formando em **Sistemas de Informação (FAESA
 <!-- ACTIVITY:START -->
 | Data | Ação | Repositório | Detalhes |
 | :---: | :--- | :--- | :--- |
-| `10/12/2026` | 📝 Commit | [**Nightfall Survivors**](https://github.com/rafaelmm16/Nightfall-Survivors) | [`2834cb8`](https://github.com/rafaelmm16/Nightfall-Survivors/commit/2834cb831bd2081f55990821bc852cf9277137af) — feat: add core game mechanics, procedural biomes, UI components, and te… |
-| `10/12/2026` | 📝 Commit | [**Nightfall Survivors**](https://github.com/rafaelmm16/Nightfall-Survivors) | [`ac73dc7`](https://github.com/rafaelmm16/Nightfall-Survivors/commit/ac73dc7cde540301dd7b1bcbb584e91b5253d70a) — feat: add game HUD, main menu, player entities, and core engine systems |
-| `10/12/2026` | 📝 Commit | [**.github**](https://github.com/Finance-SOS/.github) | [`d7a6770`](https://github.com/Finance-SOS/.github/commit/d7a6770f9bc1a03f7ea369d6dd3c968f42061281) — feat: add organization profile README and community badges to main read… |
-| `10/12/2026` | 📝 Commit | [**.github**](https://github.com/Finance-SOS/.github) | [`18141da`](https://github.com/Finance-SOS/.github/commit/18141dad88703eacf415753e42101beff8939129) — feat: add organization profile README and brand banners |
-| `09/12/2026` | 📝 Commit | [**Finance-OS-LP**](https://github.com/Finance-SOS/Finance-OS-LP) | [`aa34f6e`](https://github.com/Finance-SOS/Finance-OS-LP/commit/aa34f6ef8ba28291eb21ef65380c873305d48b6d) — feat: initial commit for Finance OS landing page with React, Vite, and… |
-| `09/12/2026` | 📝 Commit | [**Finance-OS-LP**](https://github.com/Finance-SOS/Finance-OS-LP) | [`11055a0`](https://github.com/Finance-SOS/Finance-OS-LP/commit/11055a0ba797a12b82d5f497930ee72c4d521e7d) — Initial commit |
+| `11/12/2026` | 📝 Commit | [**Finance-OS**](https://github.com/Finance-SOS/Finance-OS) | [`a52ff54`](https://github.com/Finance-SOS/Finance-OS/commit/a52ff54d4eaf8fb50533fd7d1268c284fc7a7a86) — feat: refactor header component into modular subcomponents |
+| `11/12/2026` | 📝 Commit | [**Finance-OS**](https://github.com/Finance-SOS/Finance-OS) | [`66bdbfb`](https://github.com/Finance-SOS/Finance-OS/commit/66bdbfbd86f097c627b83651421df5c3d05b98d8) — docs: update README with local AI finance assistant and security improv… |
+| `11/12/2026` | 📝 Commit | [**Go Lang**](https://github.com/rafaelmm16/Go-Lang) | [`0606106`](https://github.com/rafaelmm16/Go-Lang/commit/06061069faf420c2e115a0347e040d7b502f639b) — feat: add CI/CD deployment workflow and web frontend site structure |
+| `11/12/2026` | 📝 Commit | [**Go Lang**](https://github.com/rafaelmm16/Go-Lang) | [`3e5387f`](https://github.com/rafaelmm16/Go-Lang/commit/3e5387f865ff45f5aa15a0f906ab4484974effea) — feat: add CI/CD deployment workflow and frontend site assets |
+| `11/12/2026` | 📝 Commit | [**Clicker Project**](https://github.com/rafaelmm16/Clicker-Project) | [`29ab817`](https://github.com/rafaelmm16/Clicker-Project/commit/29ab8179a4cdf06de92fd7e921322fe57cedf68d) — feat: generate package-lock.json for web dependencies |
+| `11/12/2026` | 📝 Commit | [**Clicker Project**](https://github.com/rafaelmm16/Clicker-Project) | [`b354d64`](https://github.com/rafaelmm16/Clicker-Project/commit/b354d6498d5d0ec5b9f40c9971de992744c31373) — feat: implement core clicker gameplay loop, ascension, prestige tree, a… |
 <!-- ACTIVITY:END -->
 
 ---
@@ -150,6 +150,6 @@ Seja para trocar ideias sobre desenvolvimento, infraestrutura, discutir novos pr
 
 <!-- LAST_UPDATED:START -->
 <p align="center">
-  <sub>🤖 Atualizado automaticamente via GitHub Actions &bull; Última sincronização: <strong>10/12/2026 às 23:45 BRT</strong></sub>
+  <sub>🤖 Atualizado automaticamente via GitHub Actions &bull; Última sincronização: <strong>11/12/2026 às 16:51 BRT</strong></sub>
 </p>
 <!-- LAST_UPDATED:END -->

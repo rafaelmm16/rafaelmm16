@@ -118,8 +118,8 @@ Sou **Técnico em Informática** e formando em **Sistemas de Informação (FAESA
 <!-- ACTIVITY:START -->
 | Data | Ação | Repositório | Detalhes |
 | :---: | :--- | :--- | :--- |
-| `11/12/2026` | 📝 Commit | [**Finance-OS**](https://github.com/Finance-SOS/Finance-OS) | [`a52ff54`](https://github.com/Finance-SOS/Finance-OS/commit/a52ff54d4eaf8fb50533fd7d1268c284fc7a7a86) — feat: refactor header component into modular subcomponents |
-| `11/12/2026` | 📝 Commit | [**Finance-OS**](https://github.com/Finance-SOS/Finance-OS) | [`66bdbfb`](https://github.com/Finance-SOS/Finance-OS/commit/66bdbfbd86f097c627b83651421df5c3d05b98d8) — docs: update README with local AI finance assistant and security improv… |
+| `12/12/2026` | 📝 Commit | [**Finance-OS**](https://github.com/Finance-SOS/Finance-OS) | [`20fa387`](https://github.com/Finance-SOS/Finance-OS/commit/20fa387ae4d61b4efebdb26b1ea9a2d005e0e72a) — feat: add Android Capacitor build pipeline and mobile app support |
+| `12/12/2026` | 📝 Commit | [**Finance-OS**](https://github.com/Finance-SOS/Finance-OS) | [`856d511`](https://github.com/Finance-SOS/Finance-OS/commit/856d5116a161b3ae7c45161b2ed59a49cb24b57e) — feat: add GitHub Actions workflow for building and publishing Android A… |
 | `11/12/2026` | 📝 Commit | [**Go Lang**](https://github.com/rafaelmm16/Go-Lang) | [`0606106`](https://github.com/rafaelmm16/Go-Lang/commit/06061069faf420c2e115a0347e040d7b502f639b) — feat: add CI/CD deployment workflow and web frontend site structure |
 | `11/12/2026` | 📝 Commit | [**Go Lang**](https://github.com/rafaelmm16/Go-Lang) | [`3e5387f`](https://github.com/rafaelmm16/Go-Lang/commit/3e5387f865ff45f5aa15a0f906ab4484974effea) — feat: add CI/CD deployment workflow and frontend site assets |
 | `11/12/2026` | 📝 Commit | [**Clicker Project**](https://github.com/rafaelmm16/Clicker-Project) | [`29ab817`](https://github.com/rafaelmm16/Clicker-Project/commit/29ab8179a4cdf06de92fd7e921322fe57cedf68d) — feat: generate package-lock.json for web dependencies |
@@ -150,6 +150,6 @@ Seja para trocar ideias sobre desenvolvimento, infraestrutura, discutir novos pr
 
 <!-- LAST_UPDATED:START -->
 <p align="center">
-  <sub>🤖 Atualizado automaticamente via GitHub Actions &bull; Última sincronização: <strong>12/12/2026 às 08:15 BRT</strong></sub>
+  <sub>🤖 Atualizado automaticamente via GitHub Actions &bull; Última sincronização: <strong>13/12/2026 às 01:41 BRT</strong></sub>
 </p>
 <!-- LAST_UPDATED:END -->

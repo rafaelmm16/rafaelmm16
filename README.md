@@ -118,12 +118,12 @@ Sou **Técnico em Informática** e formando em **Sistemas de Informação (FAESA
 <!-- ACTIVITY:START -->
 | Data | Ação | Repositório | Detalhes |
 | :---: | :--- | :--- | :--- |
-| `12/12/2026` | 📝 Commit | [**Finance-OS**](https://github.com/Finance-SOS/Finance-OS) | [`20fa387`](https://github.com/Finance-SOS/Finance-OS/commit/20fa387ae4d61b4efebdb26b1ea9a2d005e0e72a) — feat: add Android Capacitor build pipeline and mobile app support |
-| `12/12/2026` | 📝 Commit | [**Finance-OS**](https://github.com/Finance-SOS/Finance-OS) | [`856d511`](https://github.com/Finance-SOS/Finance-OS/commit/856d5116a161b3ae7c45161b2ed59a49cb24b57e) — feat: add GitHub Actions workflow for building and publishing Android A… |
-| `11/12/2026` | 📝 Commit | [**Go Lang**](https://github.com/rafaelmm16/Go-Lang) | [`0606106`](https://github.com/rafaelmm16/Go-Lang/commit/06061069faf420c2e115a0347e040d7b502f639b) — feat: add CI/CD deployment workflow and web frontend site structure |
-| `11/12/2026` | 📝 Commit | [**Go Lang**](https://github.com/rafaelmm16/Go-Lang) | [`3e5387f`](https://github.com/rafaelmm16/Go-Lang/commit/3e5387f865ff45f5aa15a0f906ab4484974effea) — feat: add CI/CD deployment workflow and frontend site assets |
-| `11/12/2026` | 📝 Commit | [**Clicker Project**](https://github.com/rafaelmm16/Clicker-Project) | [`29ab817`](https://github.com/rafaelmm16/Clicker-Project/commit/29ab8179a4cdf06de92fd7e921322fe57cedf68d) — feat: generate package-lock.json for web dependencies |
-| `11/12/2026` | 📝 Commit | [**Clicker Project**](https://github.com/rafaelmm16/Clicker-Project) | [`b354d64`](https://github.com/rafaelmm16/Clicker-Project/commit/b354d6498d5d0ec5b9f40c9971de992744c31373) — feat: implement core clicker gameplay loop, ascension, prestige tree, a… |
+| `13/12/2026` | 📝 Commit | [**Finance-OS-LP**](https://github.com/Finance-SOS/Finance-OS-LP) | [`dc3c029`](https://github.com/Finance-SOS/Finance-OS-LP/commit/dc3c029c4ddc3348dfbae79555fe660cec8f40ce) — feat: add GitHub Pages deployment workflow, SEO metadata, theme initial… |
+| `13/12/2026` | 📝 Commit | [**Finance-OS**](https://github.com/Finance-SOS/Finance-OS) | [`2f6c57f`](https://github.com/Finance-SOS/Finance-OS/commit/2f6c57f5302ca5042617529f13d9d641ac937b06) — feat: add GitHub Actions workflow for Android APK build and release aut… |
+| `13/12/2026` | 📝 Commit | [**.github**](https://github.com/Finance-SOS/.github) | [`9151bd8`](https://github.com/Finance-SOS/.github/commit/9151bd8499589f04a198fb3f5b13b4ffa2898cbe) — feat: add community health files, issue templates, and security policy |
+| `13/12/2026` | 📝 Commit | [**Finance-OS-LP**](https://github.com/Finance-SOS/Finance-OS-LP) | [`d76250f`](https://github.com/Finance-SOS/Finance-OS-LP/commit/d76250ff8642198d8903c86f416618417651733c) — feat: add Bento Grid features and core section components for landing p… |
+| `13/12/2026` | 📝 Commit | [**.github**](https://github.com/Finance-SOS/.github) | [`c045800`](https://github.com/Finance-SOS/.github/commit/c04580095590f6e29ec6621bbef510f2365a25af) — feat: add organization profile README and theme banners |
+| `13/12/2026` | 📝 Commit | [**Finance-OS**](https://github.com/Finance-SOS/Finance-OS) | [`b7dc16c`](https://github.com/Finance-SOS/Finance-OS/commit/b7dc16c65cea51510609942029b97d986aea65e1) — feat: add native Android credential manager and password sync support |
 <!-- ACTIVITY:END -->
 
 ---
@@ -150,6 +150,6 @@ Seja para trocar ideias sobre desenvolvimento, infraestrutura, discutir novos pr
 
 <!-- LAST_UPDATED:START -->
 <p align="center">
-  <sub>🤖 Atualizado automaticamente via GitHub Actions &bull; Última sincronização: <strong>13/12/2026 às 01:41 BRT</strong></sub>
+  <sub>🤖 Atualizado automaticamente via GitHub Actions &bull; Última sincronização: <strong>13/12/2026 às 18:56 BRT</strong></sub>
 </p>
 <!-- LAST_UPDATED:END -->

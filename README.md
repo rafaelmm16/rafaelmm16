@@ -67,11 +67,11 @@ Sou **Técnico em Informática** e formando em **Sistemas de Informação (FAESA
 | Projeto | Descrição | Tecnologias | Links |
 | :--- | :--- | :--- | :---: |
 | **🌐 Portfólio Pessoal** | Portfólio interativo apresentando minha trajetória profissional, formação, certificações e vitrine integrada ao GitHub. | `Next.js` `TypeScript` `Tailwind CSS` | [Deploy](https://rafaelmm16.github.io/) &bull; [Código](https://github.com/rafaelmm16/rafaelmm16.github.io) |
+| **🌙 Nightfall Survivors** | Jogo roguelite de sobrevivência gótica (estilo Vampire Survivors) com 12 caçadores, 6 mapas procedurais, co-op local, gamepad/APK Android e trilha multi-camada. | `Next.js` `React` `TypeScript` `PixiJS` `Zustand` | [Deploy](https://rafaelmm16.github.io/Nightfall-Survivors/) &bull; [Código](https://github.com/rafaelmm16/Nightfall-Survivors) |
+| **🎓 College** | Monorepositório e vitrine interativa reunindo os códigos e projetos de 19 disciplinas da graduação em Sistemas de Informação (como SGBus, Recicla Capixaba e Delivery Web App). | `Next.js` `TypeScript` `Tailwind CSS` `C` `Python` | [Deploy](https://rafaelmm16.github.io/College/) &bull; [Código](https://github.com/rafaelmm16/College) |
 | **🐹 Go Lang** | Repositório progressivo de estudos em Go: fundamentos, structs, ponteiros, interfaces, consumo de APIs REST, arquitetura modular e jogo clicker interativo em terminal (TUI). | `Go` `REST API` `TUI` | [Deploy](https://rafaelmm16.github.io/Go-Lang/) &bull; [Código](https://github.com/rafaelmm16/Go-Lang) |
 | **💻 Clicker Project** | Jogo clicker em duas versões no mesmo repositório: versão web com estética Retro Terminal/Cyberpunk (upgrades, prestígio e conquistas) e versão original de terminal em C. | `Next.js` `TypeScript` `Tailwind CSS` `C` | [Deploy](https://rafaelmm16.github.io/Clicker-Project/) &bull; [Código](https://github.com/rafaelmm16/Clicker-Project) |
-| **🌙 Nightfall Survivors** | Jogo roguelite de sobrevivência gótica (estilo Vampire Survivors) com 12 caçadores, 6 mapas procedurais, co-op local, gamepad/APK Android e trilha multi-camada. | `Next.js` `React` `TypeScript` `PixiJS` `Zustand` | [Deploy](https://rafaelmm16.github.io/Nightfall-Survivors/) &bull; [Código](https://github.com/rafaelmm16/Nightfall-Survivors) |
 | **🛠️ InfraDesk** | Plataforma full-stack de inventário integrado ao Active Directory (CMDB), telemetria/ociosidade de estações e gestão de chamados com SLA, JWT, RBAC e auditoria. | `Next.js` `TypeScript` `Fastify` `SQLite` `PowerShell` | [Deploy](https://rafaelmm16.github.io/InfraDesk/) &bull; [Código](https://github.com/rafaelmm16/InfraDesk) |
-| **🎓 College** | Monorepositório e vitrine interativa reunindo os códigos e projetos de 19 disciplinas da graduação em Sistemas de Informação (como SGBus, Recicla Capixaba e Delivery Web App). | `Next.js` `TypeScript` `Tailwind CSS` `C` `Python` | [Deploy](https://rafaelmm16.github.io/College/) &bull; [Código](https://github.com/rafaelmm16/College) |
 | **🚀 Rocketseat Hub** | Monorepositório e portal unificado reunindo 8 projetos de cursos e eventos da Rocketseat (pass.in, Cook App, My Goals, nivo.video, Orders, To-Do List API, Proffy e Ecoleta). | `Next.js` `TypeScript` `React Native` `Node.js` `Java` | [Deploy](https://rafaelmm16.github.io/Rocketseat/) &bull; [Código](https://github.com/rafaelmm16/Rocketseat) |
 <!-- PROJECTS:END -->
 
@@ -118,12 +118,12 @@ Sou **Técnico em Informática** e formando em **Sistemas de Informação (FAESA
 <!-- ACTIVITY:START -->
 | Data | Ação | Repositório | Detalhes |
 | :---: | :--- | :--- | :--- |
-| `14/12/2026` | 📝 Commit | [**Finance-OS**](https://github.com/Finance-SOS/Finance-OS) | [`ff2a824`](https://github.com/Finance-SOS/Finance-OS/commit/ff2a824ef140851ae1871ca7d2940dabc939e4d3) — feat: add validators, user models, UI components, and theme management |
-| `13/12/2026` | 📝 Commit | [**Finance-OS-LP**](https://github.com/Finance-SOS/Finance-OS-LP) | [`dc3c029`](https://github.com/Finance-SOS/Finance-OS-LP/commit/dc3c029c4ddc3348dfbae79555fe660cec8f40ce) — feat: add GitHub Pages deployment workflow, SEO metadata, theme initial… |
-| `13/12/2026` | 📝 Commit | [**Finance-OS**](https://github.com/Finance-SOS/Finance-OS) | [`2f6c57f`](https://github.com/Finance-SOS/Finance-OS/commit/2f6c57f5302ca5042617529f13d9d641ac937b06) — feat: add GitHub Actions workflow for Android APK build and release aut… |
-| `13/12/2026` | 📝 Commit | [**.github**](https://github.com/Finance-SOS/.github) | [`9151bd8`](https://github.com/Finance-SOS/.github/commit/9151bd8499589f04a198fb3f5b13b4ffa2898cbe) — feat: add community health files, issue templates, and security policy |
-| `13/12/2026` | 📝 Commit | [**Finance-OS-LP**](https://github.com/Finance-SOS/Finance-OS-LP) | [`d76250f`](https://github.com/Finance-SOS/Finance-OS-LP/commit/d76250ff8642198d8903c86f416618417651733c) — feat: add Bento Grid features and core section components for landing p… |
-| `13/12/2026` | 📝 Commit | [**.github**](https://github.com/Finance-SOS/.github) | [`c045800`](https://github.com/Finance-SOS/.github/commit/c04580095590f6e29ec6621bbef510f2365a25af) — feat: add organization profile README and theme banners |
+| `15/12/2026` | 📝 Commit | [**Nightfall Survivors**](https://github.com/rafaelmm16/Nightfall-Survivors) | [`81b0780`](https://github.com/rafaelmm16/Nightfall-Survivors/commit/81b07806c7a4d108d8bd5b61463e298eaa442d5e) — feat: add game hud, menu screens, core engine logic, and state manageme… |
+| `14/12/2026` | 📝 Commit | [**Nightfall Survivors**](https://github.com/rafaelmm16/Nightfall-Survivors) | [`483441b`](https://github.com/rafaelmm16/Nightfall-Survivors/commit/483441b3132ae5b4275e5326dce297c805047df2) — feat: add game HUD and core survivors engine components |
+| `14/12/2026` | 📝 Commit | [**College**](https://github.com/rafaelmm16/College) | [`f8c84bf`](https://github.com/rafaelmm16/College/commit/f8c84bf56af2546f6a7425a15a58a96a1374d7dc) — feat: add discipline catalog, preview modal, hero section, and language… |
+| `14/12/2026` | 📝 Commit | [**College**](https://github.com/rafaelmm16/College) | [`6c9c5e3`](https://github.com/rafaelmm16/College/commit/6c9c5e333ac90a55c0f43697302be1423b132933) — feat: initialize college academic portfolio with discipline catalog and… |
+| `14/12/2026` | 📝 Commit | [**Finance-OS**](https://github.com/Finance-SOS/Finance-OS) | [`859c61e`](https://github.com/Finance-SOS/Finance-OS/commit/859c61ed85a78b66d4a90a53442f41b603680b95) — feat: add Android build preparation script and AdSense configuration |
+| `14/12/2026` | 📝 Commit | [**Finance-OS**](https://github.com/Finance-SOS/Finance-OS) | [`ef0d0a4`](https://github.com/Finance-SOS/Finance-OS/commit/ef0d0a4056e580b686a075195bedf50e45b1ade5) — feat: implement complete backend API and frontend application structure |
 <!-- ACTIVITY:END -->
 
 ---
@@ -150,6 +150,6 @@ Seja para trocar ideias sobre desenvolvimento, infraestrutura, discutir novos pr
 
 <!-- LAST_UPDATED:START -->
 <p align="center">
-  <sub>🤖 Atualizado automaticamente via GitHub Actions &bull; Última sincronização: <strong>14/12/2026 às 11:31 BRT</strong></sub>
+  <sub>🤖 Atualizado automaticamente via GitHub Actions &bull; Última sincronização: <strong>15/12/2026 às 09:05 BRT</strong></sub>
 </p>
 <!-- LAST_UPDATED:END -->

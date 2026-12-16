@@ -2,8 +2,8 @@ name: Update Profile README
 
 on:
   schedule:
-    # Executa automaticamente a cada 3 horas (minuto :23 fora de pico da fila do GitHub Actions)
-    - cron: "23 */3 * * *"
+    # Executa automaticamente a cada 3h entre 09h e 00h BRT (12h–03h UTC), no minuto :23 fora de pico
+    - cron: "23 0,3,12,15,18,21 * * *"
   workflow_dispatch:
   repository_dispatch:
     types: [update-readme]
@@ -18,6 +18,7 @@ concurrency:
 jobs:
   update-readme:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -29,7 +30,8 @@ jobs:
 
       - name: Update README and GitHub stats SVGs
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # Opcional: crie o secret PROFILE_TOKEN (PAT com escopo read:user) para incluir contribuições privadas
+          GITHUB_TOKEN: ${{ secrets.PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
           GITHUB_USERNAME: rafaelmm16
         run: node scripts/update-readme.mjs
 

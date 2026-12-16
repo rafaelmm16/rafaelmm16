@@ -8,6 +8,10 @@ const MAX_ACTIVITY = 6;
 const MAX_ACTIVITY_PER_REPO = 2;
 const TOP_LANGS_COUNT = 6;
 const TIME_ZONE = "America/Sao_Paulo";
+const REQUEST_TIMEOUT_MS = 15_000;
+
+// Repositórios públicos de organizações onde você colabora e deseja exibir nos destaques
+const EXTRA_REPOS = ["Finance-SOS/Finance-OS"];
 
 const PROJECTS_START_MARKER = "<!-- PROJECTS:START -->";
 const PROJECTS_END_MARKER = "<!-- PROJECTS:END -->";
@@ -129,6 +133,7 @@ const TOPIC_LABELS = {
   html5: "HTML5",
   tailwind: "Tailwind CSS",
   tailwindcss: "Tailwind CSS",
+  "tailwindcss-v4": "Tailwind CSS",
   bootstrap: "Bootstrap",
   node: "Node.js",
   nodejs: "Node.js",
@@ -187,6 +192,13 @@ const CURATED_PROJECTS = {
     description:
       "Jogo roguelite de sobrevivência gótica (estilo Vampire Survivors) com 12 caçadores, 6 mapas procedurais, co-op local, gamepad/APK Android e trilha multi-camada.",
     technologies: ["Next.js", "React", "TypeScript", "PixiJS", "Zustand"],
+  },
+  "finance-os": {
+    icon: "💰",
+    title: "Finance OS",
+    description:
+      "Plataforma full-stack de gestão financeira pessoal com dashboard de receitas e despesas, metas, relatórios e empacotamento Android.",
+    technologies: ["React", "TypeScript", "Tailwind CSS", "Express", "MongoDB"],
   },
   infradesk: {
     icon: "🛠️",
@@ -276,6 +288,7 @@ function getGitHubHeaders() {
 async function fetchJson(url, options = {}) {
   const response = await fetch(url, {
     ...options,
+    signal: options.signal ?? AbortSignal.timeout(REQUEST_TIMEOUT_MS),
     headers: {
       ...getGitHubHeaders(),
       ...(options.headers || {}),
@@ -459,6 +472,23 @@ async function fetchRepos() {
   );
 }
 
+async function fetchExtraRepos() {
+  if (!EXTRA_REPOS.length) return [];
+
+  const results = await Promise.all(
+    EXTRA_REPOS.map(async (fullName) => {
+      try {
+        return await fetchJson(`https://api.github.com/repos/${fullName}`);
+      } catch (err) {
+        console.warn(`Aviso: falha ao buscar repositório extra ${fullName}:`, err.message);
+        return null;
+      }
+    })
+  );
+
+  return results.filter(Boolean);
+}
+
 async function fetchRecentCommits() {
   try {
     const data = await fetchJson(
@@ -513,10 +543,13 @@ async function fetchRecentCommits() {
       });
     }
 
-    return { ok: true, items };
+    const parsedTotal = Number(data.total_count);
+    const totalCount = Number.isFinite(parsedTotal) ? parsedTotal : null;
+
+    return { ok: true, items, totalCount };
   } catch (err) {
     console.warn("Aviso: falha ao buscar commits recentes:", err.message);
-    return { ok: false, items: [] };
+    return { ok: false, items: [], totalCount: null };
   }
 }
 
@@ -746,6 +779,7 @@ async function collectRecentActivity() {
   return {
     ok: commitsResult.ok || eventsResult.ok,
     items: selected,
+    totalCommitsCount: commitsResult.totalCount,
   };
 }
 
@@ -871,17 +905,21 @@ function computeStreakMetrics(dayCountsMap, totalContributions, createdAtIso) {
   const yesterdayIso = new Intl.DateTimeFormat("en-CA", {
     timeZone: TIME_ZONE,
   }).format(new Date(Date.now() - 86_400_000));
+  // O calendário do GitHub usa UTC: entre 21h e 23h59 BRT já é o dia seguinte em UTC.
+  const utcTodayIso = new Date().toISOString().slice(0, 10);
 
   let currentStreak = 0;
   let currentStart = "";
   let currentEnd = "";
 
   const anchor =
-    (dayCountsMap.get(todayIso) || 0) > 0
-      ? todayIso
-      : (dayCountsMap.get(yesterdayIso) || 0) > 0
-        ? yesterdayIso
-        : "";
+    utcTodayIso > todayIso && (dayCountsMap.get(utcTodayIso) || 0) > 0
+      ? utcTodayIso
+      : (dayCountsMap.get(todayIso) || 0) > 0
+        ? todayIso
+        : (dayCountsMap.get(yesterdayIso) || 0) > 0
+          ? yesterdayIso
+          : "";
 
   if (anchor) {
     currentEnd = anchor;
@@ -983,6 +1021,7 @@ async function collectContributionStreak(user, graphqlYears = null) {
             USERNAME
           )}/contributions?from=${year}-01-01&to=${year}-12-31`,
           {
+            signal: AbortSignal.timeout(REQUEST_TIMEOUT_MS),
             headers: {
               "User-Agent": `${USERNAME}-readme-updater`,
               Accept: "text/html",
@@ -1026,12 +1065,20 @@ async function collectContributionStreak(user, graphqlYears = null) {
   }
 }
 
-async function collectGitHubStats(user, repos, graphqlData) {
+async function collectGitHubStats(
+  user,
+  repos,
+  graphqlData,
+  totalCommitsFromSearch = null
+) {
   const ownPublicRepos = repos.filter((r) => !r.fork && !r.private);
 
-  const totalCommitsRest = await fetchRestSearchCount(
-    `https://api.github.com/search/commits?q=author:${encodeURIComponent(USERNAME)}`
-  );
+  const totalCommitsRest =
+    totalCommitsFromSearch !== null
+      ? totalCommitsFromSearch
+      : await fetchRestSearchCount(
+          `https://api.github.com/search/commits?q=author:${encodeURIComponent(USERNAME)}`
+        );
 
   let totalPRs = null;
   let totalStars = 0;
@@ -1518,17 +1565,23 @@ async function main() {
   const currentContent = fs.readFileSync(readmePath, "utf8");
   const eol = currentContent.includes("\r\n") ? "\r\n" : "\n";
 
-  // Fase 1: perfil, repositórios, GraphQL base e atividade recente em paralelo
-  const [user, repos, graphqlData, recentActivity] = await Promise.all([
+  // Fase 1: perfil, repositórios, repos extras de orgs, GraphQL base e atividade recente em paralelo
+  const [user, repos, extraRepos, graphqlData, recentActivity] = await Promise.all([
     fetchUserProfile(),
     fetchRepos(),
+    fetchExtraRepos(),
     fetchGraphQLStats(),
     collectRecentActivity(),
   ]);
 
   // Fase 2: estatísticas/linguagens e streak de contribuições em paralelo
   const [stats, streak] = await Promise.all([
-    collectGitHubStats(user, repos, graphqlData),
+    collectGitHubStats(
+      user,
+      repos,
+      graphqlData,
+      recentActivity.totalCommitsCount
+    ),
     collectContributionStreak(
       user,
       graphqlData?.contributionsCollection?.contributionYears || null
@@ -1577,11 +1630,19 @@ async function main() {
     : (console.warn("Aviso: mantendo github-streak*.svg atuais por dados indisponíveis."),
       false);
 
+  const seenFullNames = new Set();
+  const projectRepos = [...repos, ...extraRepos].filter((repo) => {
+    const key = (repo.full_name || repo.name || "").toLowerCase();
+    if (!key || seenFullNames.has(key)) return false;
+    seenFullNames.add(key);
+    return true;
+  });
+
   let nextContent = replaceSection(
     currentContent,
     PROJECTS_START_MARKER,
     PROJECTS_END_MARKER,
-    buildProjectsTable(repos),
+    buildProjectsTable(projectRepos),
     eol
   );
 

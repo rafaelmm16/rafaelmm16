@@ -118,8 +118,8 @@ Sou **Técnico em Informática** e formando em **Sistemas de Informação (FAESA
 <!-- ACTIVITY:START -->
 | Data | Ação | Repositório | Detalhes |
 | :---: | :--- | :--- | :--- |
+| `15/12/2026` | 📝 Commit | [**Nightfall Survivors**](https://github.com/rafaelmm16/Nightfall-Survivors) | [`bd251a8`](https://github.com/rafaelmm16/Nightfall-Survivors/commit/bd251a811d8eb3e283b32c5ef413403b1d9ec90c) — feat: add core game engine and main menu UI components |
 | `15/12/2026` | 📝 Commit | [**Nightfall Survivors**](https://github.com/rafaelmm16/Nightfall-Survivors) | [`81b0780`](https://github.com/rafaelmm16/Nightfall-Survivors/commit/81b07806c7a4d108d8bd5b61463e298eaa442d5e) — feat: add game hud, menu screens, core engine logic, and state manageme… |
-| `14/12/2026` | 📝 Commit | [**Nightfall Survivors**](https://github.com/rafaelmm16/Nightfall-Survivors) | [`483441b`](https://github.com/rafaelmm16/Nightfall-Survivors/commit/483441b3132ae5b4275e5326dce297c805047df2) — feat: add game HUD and core survivors engine components |
 | `14/12/2026` | 📝 Commit | [**College**](https://github.com/rafaelmm16/College) | [`f8c84bf`](https://github.com/rafaelmm16/College/commit/f8c84bf56af2546f6a7425a15a58a96a1374d7dc) — feat: add discipline catalog, preview modal, hero section, and language… |
 | `14/12/2026` | 📝 Commit | [**College**](https://github.com/rafaelmm16/College) | [`6c9c5e3`](https://github.com/rafaelmm16/College/commit/6c9c5e333ac90a55c0f43697302be1423b132933) — feat: initialize college academic portfolio with discipline catalog and… |
 | `14/12/2026` | 📝 Commit | [**Finance-OS**](https://github.com/Finance-SOS/Finance-OS) | [`859c61e`](https://github.com/Finance-SOS/Finance-OS/commit/859c61ed85a78b66d4a90a53442f41b603680b95) — feat: add Android build preparation script and AdSense configuration |
@@ -150,6 +150,6 @@ Seja para trocar ideias sobre desenvolvimento, infraestrutura, discutir novos pr
 
 <!-- LAST_UPDATED:START -->
 <p align="center">
-  <sub>🤖 Atualizado automaticamente via GitHub Actions &bull; Última sincronização: <strong>15/12/2026 às 09:05 BRT</strong></sub>
+  <sub>🤖 Atualizado automaticamente via GitHub Actions &bull; Última sincronização: <strong>16/12/2026 às 03:00 BRT</strong></sub>
 </p>
 <!-- LAST_UPDATED:END -->

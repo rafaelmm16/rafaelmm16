@@ -36,12 +36,12 @@
   <!-- Stacked Language Progress Bar -->
   <rect x="24" y="54" width="332" height="10" rx="5" fill="#E2E8F0" />
   <g clip-path="url(#progressBarClipLight)">
-      <rect x="24.00" y="54" width="98.67" height="10" fill="#2563EB" />
-      <rect x="122.67" y="54" width="70.75" height="10" fill="#2563EB" />
-      <rect x="193.41" y="54" width="60.79" height="10" fill="#475569" />
-      <rect x="254.20" y="54" width="37.41" height="10" fill="#DB2777" />
-      <rect x="291.61" y="54" width="34.00" height="10" fill="#CA8A04" />
-      <rect x="325.61" y="54" width="30.39" height="10" fill="#7C3AED" />
+      <rect x="24.00" y="54" width="99.21" height="10" fill="#2563EB" />
+      <rect x="123.21" y="54" width="70.41" height="10" fill="#2563EB" />
+      <rect x="193.61" y="54" width="60.50" height="10" fill="#475569" />
+      <rect x="254.11" y="54" width="37.23" height="10" fill="#DB2777" />
+      <rect x="291.34" y="54" width="33.84" height="10" fill="#CA8A04" />
+      <rect x="325.18" y="54" width="30.82" height="10" fill="#7C3AED" />
   </g>
 
   <!-- Legend -->
@@ -52,7 +52,7 @@
         TypeScript
       </text>
       <text x="156" y="0" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#475569">
-        29,7%
+        29,9%
       </text>
     </g>
     <g transform="translate(198, 95)">
@@ -61,7 +61,7 @@
         Python
       </text>
       <text x="156" y="0" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#475569">
-        21,3%
+        21,2%
       </text>
     </g>
     <g transform="translate(24, 126)">
@@ -70,7 +70,7 @@
         C
       </text>
       <text x="156" y="0" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#475569">
-        18,3%
+        18,2%
       </text>
     </g>
     <g transform="translate(198, 126)">
@@ -79,7 +79,7 @@
         C++
       </text>
       <text x="156" y="0" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#475569">
-        11,3%
+        11,2%
       </text>
     </g>
     <g transform="translate(24, 157)">
@@ -97,7 +97,7 @@
         CSS
       </text>
       <text x="156" y="0" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#475569">
-        9,2%
+        9,3%
       </text>
     </g>
 

@@ -67,9 +67,9 @@ Sou **Técnico em Informática** e formando em **Sistemas de Informação (FAESA
 | Projeto | Descrição | Tecnologias | Links |
 | :--- | :--- | :--- | :---: |
 | **🌐 Portfólio Pessoal** | Portfólio interativo apresentando minha trajetória profissional, formação, certificações e vitrine integrada ao GitHub. | `Next.js` `TypeScript` `Tailwind CSS` | [Deploy](https://rafaelmm16.github.io/) &bull; [Código](https://github.com/rafaelmm16/rafaelmm16.github.io) |
+| **💰 Finance OS** | Plataforma full-stack de gestão financeira pessoal com dashboard de receitas e despesas, metas, relatórios e empacotamento Android. | `React` `TypeScript` `Tailwind CSS` `Express` `MongoDB` | [Deploy](https://www.osfinance.com.br/) &bull; [Código](https://github.com/Finance-SOS/Finance-OS) |
 | **🌙 Nightfall Survivors** | Jogo roguelite de sobrevivência gótica (estilo Vampire Survivors) com 12 caçadores, 6 mapas procedurais, co-op local, gamepad/APK Android e trilha multi-camada. | `Next.js` `React` `TypeScript` `PixiJS` `Zustand` | [Deploy](https://rafaelmm16.github.io/Nightfall-Survivors/) &bull; [Código](https://github.com/rafaelmm16/Nightfall-Survivors) |
 | **🎓 College** | Monorepositório e vitrine interativa reunindo os códigos e projetos de 19 disciplinas da graduação em Sistemas de Informação (como SGBus, Recicla Capixaba e Delivery Web App). | `Next.js` `TypeScript` `Tailwind CSS` `C` `Python` | [Deploy](https://rafaelmm16.github.io/College/) &bull; [Código](https://github.com/rafaelmm16/College) |
-| **💰 Finance OS** | Plataforma full-stack de gestão financeira pessoal com dashboard de receitas e despesas, metas, relatórios e empacotamento Android. | `React` `TypeScript` `Tailwind CSS` `Express` `MongoDB` | [Deploy](https://www.osfinance.com.br/) &bull; [Código](https://github.com/Finance-SOS/Finance-OS) |
 | **🐹 Go Lang** | Repositório progressivo de estudos em Go: fundamentos, structs, ponteiros, interfaces, consumo de APIs REST, arquitetura modular e jogo clicker interativo em terminal (TUI). | `Go` `REST API` `TUI` | [Deploy](https://rafaelmm16.github.io/Go-Lang/) &bull; [Código](https://github.com/rafaelmm16/Go-Lang) |
 | **💻 Clicker Project** | Jogo clicker em duas versões no mesmo repositório: versão web com estética Retro Terminal/Cyberpunk (upgrades, prestígio e conquistas) e versão original de terminal em C. | `Next.js` `TypeScript` `Tailwind CSS` `C` | [Deploy](https://rafaelmm16.github.io/Clicker-Project/) &bull; [Código](https://github.com/rafaelmm16/Clicker-Project) |
 | **🛠️ InfraDesk** | Plataforma full-stack de inventário integrado ao Active Directory (CMDB), telemetria/ociosidade de estações e gestão de chamados com SLA, JWT, RBAC e auditoria. | `Next.js` `TypeScript` `Fastify` `SQLite` `PowerShell` | [Deploy](https://rafaelmm16.github.io/InfraDesk/) &bull; [Código](https://github.com/rafaelmm16/InfraDesk) |
@@ -118,12 +118,12 @@ Sou **Técnico em Informática** e formando em **Sistemas de Informação (FAESA
 <!-- ACTIVITY:START -->
 | Data | Ação | Repositório | Detalhes |
 | :---: | :--- | :--- | :--- |
+| `16/12/2026` | 📝 Commit | [**Finance OS**](https://github.com/Finance-SOS/Finance-OS) | [`0096724`](https://github.com/Finance-SOS/Finance-OS/commit/0096724858ddd9c51fb64936b9085f641a435106) — chore: update package-lock.json dependencies |
+| `16/12/2026` | 📝 Commit | [**Finance OS**](https://github.com/Finance-SOS/Finance-OS) | [`e88adee`](https://github.com/Finance-SOS/Finance-OS/commit/e88adee8f973c9030286d184847247bf115730a4) — feat: add backend models/validators and frontend components for user se… |
+| `16/12/2026` | 📝 Commit | [**Portfólio Pessoal**](https://github.com/rafaelmm16/rafaelmm16.github.io) | [`a6db955`](https://github.com/rafaelmm16/rafaelmm16.github.io/commit/a6db955f172df7986efb83b9a50f69978860c278) — docs: update README with detailed features, tech stack, and project arc… |
+| `16/12/2026` | 📝 Commit | [**Portfólio Pessoal**](https://github.com/rafaelmm16/rafaelmm16.github.io) | [`b2d1a1e`](https://github.com/rafaelmm16/rafaelmm16.github.io/commit/b2d1a1ea0540f4e0dfd16d5e72fab8bf16956ac9) — feat: add GitHub Actions workflow for automated deployment to GitHub Pa… |
 | `16/12/2026` | 📝 Commit | [**Nightfall Survivors**](https://github.com/rafaelmm16/Nightfall-Survivors) | [`1558299`](https://github.com/rafaelmm16/Nightfall-Survivors/commit/15582992f22f10b7002705d83f937186eaea727c) — feat: add Android Capacitor support and GitHub Actions workflow for APK… |
 | `15/12/2026` | 📝 Commit | [**Nightfall Survivors**](https://github.com/rafaelmm16/Nightfall-Survivors) | [`bd251a8`](https://github.com/rafaelmm16/Nightfall-Survivors/commit/bd251a811d8eb3e283b32c5ef413403b1d9ec90c) — feat: add core game engine and main menu UI components |
-| `14/12/2026` | 📝 Commit | [**College**](https://github.com/rafaelmm16/College) | [`f8c84bf`](https://github.com/rafaelmm16/College/commit/f8c84bf56af2546f6a7425a15a58a96a1374d7dc) — feat: add discipline catalog, preview modal, hero section, and language… |
-| `14/12/2026` | 📝 Commit | [**College**](https://github.com/rafaelmm16/College) | [`6c9c5e3`](https://github.com/rafaelmm16/College/commit/6c9c5e333ac90a55c0f43697302be1423b132933) — feat: initialize college academic portfolio with discipline catalog and… |
-| `14/12/2026` | 📝 Commit | [**Finance OS**](https://github.com/Finance-SOS/Finance-OS) | [`859c61e`](https://github.com/Finance-SOS/Finance-OS/commit/859c61ed85a78b66d4a90a53442f41b603680b95) — feat: add Android build preparation script and AdSense configuration |
-| `14/12/2026` | 📝 Commit | [**Finance OS**](https://github.com/Finance-SOS/Finance-OS) | [`ef0d0a4`](https://github.com/Finance-SOS/Finance-OS/commit/ef0d0a4056e580b686a075195bedf50e45b1ade5) — feat: implement complete backend API and frontend application structure |
 <!-- ACTIVITY:END -->
 
 ---
@@ -150,6 +150,6 @@ Seja para trocar ideias sobre desenvolvimento, infraestrutura, discutir novos pr
 
 <!-- LAST_UPDATED:START -->
 <p align="center">
-  <sub>🤖 Atualizado automaticamente via GitHub Actions &bull; Última sincronização: <strong>16/12/2026 às 14:17 BRT</strong></sub>
+  <sub>🤖 Atualizado automaticamente via GitHub Actions &bull; Última sincronização: <strong>16/12/2026 às 21:13 BRT</strong></sub>
 </p>
 <!-- LAST_UPDATED:END -->

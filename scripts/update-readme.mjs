@@ -9,10 +9,15 @@ const MAX_ACTIVITY_PER_REPO = 2;
 const TOP_LANGS_COUNT = 6;
 const TIME_ZONE = "America/Sao_Paulo";
 const REQUEST_TIMEOUT_MS = 15_000;
+const DEPLOY_CHECK_TIMEOUT_MS = 6_000;
+const ACTIVITY_GRAPH_DAYS = 30;
+const CURRENT_FOCUS_WINDOW_DAYS = 14;
 
 // Repositórios públicos de organizações onde você colabora e deseja exibir nos destaques
 const EXTRA_REPOS = ["Finance-SOS/Finance-OS"];
 
+const CURRENT_FOCUS_START_MARKER = "<!-- CURRENT_FOCUS:START -->";
+const CURRENT_FOCUS_END_MARKER = "<!-- CURRENT_FOCUS:END -->";
 const PROJECTS_START_MARKER = "<!-- PROJECTS:START -->";
 const PROJECTS_END_MARKER = "<!-- PROJECTS:END -->";
 const ACTIVITY_START_MARKER = "<!-- ACTIVITY:START -->";
@@ -450,12 +455,55 @@ function getLanguageColor(langName, themeName, fallback = "#38BDF8") {
   return fallback;
 }
 
-function buildLinks(repo) {
+async function checkDeployStatus(url) {
+  const tryRequest = async (method) => {
+    const res = await fetch(url, {
+      method,
+      redirect: "follow",
+      signal: AbortSignal.timeout(DEPLOY_CHECK_TIMEOUT_MS),
+      headers: {
+        "User-Agent": `${USERNAME}-readme-updater`,
+      },
+    });
+    return res.status;
+  };
+
+  try {
+    let status = await tryRequest("HEAD");
+    if (status === 405 || status === 403 || status === 501) {
+      status = await tryRequest("GET");
+    }
+    return status >= 200 && status < 400 ? "online" : "offline";
+  } catch {
+    return "offline";
+  }
+}
+
+async function checkDeploysForRepos(repos) {
+  const statusMap = new Map();
+  const targets = repos.filter(
+    (repo) => repo?.homepage && /^https?:\/\//i.test(repo.homepage.trim())
+  );
+
+  await Promise.all(
+    targets.map(async (repo) => {
+      const url = repo.homepage.trim();
+      const status = await checkDeployStatus(url);
+      statusMap.set(repo.name.toLowerCase(), status);
+    })
+  );
+
+  return statusMap;
+}
+
+function buildLinks(repo, deployStatusMap = null) {
   const links = [];
   const homepage = repo.homepage?.trim();
 
   if (homepage && /^https?:\/\//i.test(homepage)) {
-    links.push(`[Deploy](${homepage})`);
+    const status = deployStatusMap?.get(repo.name.toLowerCase());
+    const indicator = status === "online" ? "🟢 " : status === "offline" ? "🔴 " : "";
+    links.push(`${indicator}[Deploy](${homepage})`);
   }
 
   links.push(`[Código](${repo.html_url})`);
@@ -779,6 +827,7 @@ async function collectRecentActivity() {
   return {
     ok: commitsResult.ok || eventsResult.ok,
     items: selected,
+    rawCommits: commitsResult.items,
     totalCommitsCount: commitsResult.totalCount,
   };
 }
@@ -935,6 +984,22 @@ function computeStreakMetrics(dayCountsMap, totalContributions, createdAtIso) {
     ? new Date(createdAtIso).toISOString().slice(0, 10)
     : "2018-06-02";
 
+  // Últimos ACTIVITY_GRAPH_DAYS dias para o gráfico de atividade SVG
+  const graphEndIso =
+    utcTodayIso > todayIso && (dayCountsMap.get(utcTodayIso) || 0) > 0
+      ? utcTodayIso
+      : todayIso;
+  const recentDays = [];
+  const endCursor = new Date(`${graphEndIso}T12:00:00Z`);
+  for (let i = ACTIVITY_GRAPH_DAYS - 1; i >= 0; i -= 1) {
+    const d = new Date(endCursor.getTime() - i * 86_400_000);
+    const iso = d.toISOString().slice(0, 10);
+    recentDays.push({
+      date: iso,
+      count: dayCountsMap.get(iso) || 0,
+    });
+  }
+
   return {
     totalContributions,
     totalRange: `${formatShortIsoDateBR(createdIso, true)} – Presente`,
@@ -942,6 +1007,7 @@ function computeStreakMetrics(dayCountsMap, totalContributions, createdAtIso) {
     currentRange: formatDateRangeBR(currentStart, currentEnd),
     longestStreak,
     longestRange: formatDateRangeBR(longestStart, longestEnd),
+    recentDays,
   };
 }
 
@@ -1002,6 +1068,7 @@ async function collectContributionStreak(user, graphqlYears = null) {
         if (dayCounts.size > 0) {
           return {
             ok: true,
+            exactDailyCounts: true,
             username: user.login || USERNAME,
             ...computeStreakMetrics(dayCounts, total, user.created_at),
           };
@@ -1046,7 +1113,7 @@ async function collectContributionStreak(user, graphqlYears = null) {
       for (const match of html.matchAll(
         /data-date="(\d{4}-\d{2}-\d{2})"[^>]*data-level="(\d+)"/g
       )) {
-        dayCounts.set(match[1], Number(match[2]) > 0 ? 1 : 0);
+        dayCounts.set(match[1], Number(match[2]) || 0);
       }
     }
 
@@ -1056,6 +1123,7 @@ async function collectContributionStreak(user, graphqlYears = null) {
 
     return {
       ok: true,
+      exactDailyCounts: false,
       username: user.login || USERNAME,
       ...computeStreakMetrics(dayCounts, total, user.created_at),
     };
@@ -1485,7 +1553,163 @@ function buildGitHubStreakSvg(streak, themeName = "dark") {
 `;
 }
 
-function buildProjectsTable(repos) {
+function buildActivityGraphSvg(streak, themeName = "dark") {
+  const t = SVG_THEMES[themeName] || SVG_THEMES.dark;
+  const suffix = themeName === "light" ? "Light" : "";
+  const days = streak.recentDays || [];
+
+  const width = 856;
+  const height = 215;
+  const chartLeft = 44;
+  const chartRight = 824;
+  const chartTop = 64;
+  const chartBottom = 162;
+  const chartWidth = chartRight - chartLeft;
+  const chartHeight = chartBottom - chartTop;
+
+  const counts = days.map((d) => d.count);
+  const rawMax = Math.max(1, ...counts);
+  const yMax = streak.exactDailyCounts ? Math.max(4, Math.ceil(rawMax * 1.15)) : 4;
+  const total30d = counts.reduce((sum, n) => sum + n, 0);
+  const activeDays = counts.filter((n) => n > 0).length;
+  const peakCount = Math.max(0, ...counts);
+
+  const summaryText = streak.exactDailyCounts
+    ? `${formatNumber(total30d)} contribuições • pico: ${formatNumber(peakCount)}/dia`
+    : `${activeDays} de ${days.length} dias ativos`;
+
+  const points = days.map((d, idx) => {
+    const ratioX = days.length > 1 ? idx / (days.length - 1) : 0;
+    const x = chartLeft + ratioX * chartWidth;
+    const y = chartBottom - (d.count / yMax) * chartHeight;
+    return { x, y, date: d.date, count: d.count };
+  });
+
+  // Curva suave (Catmull-Rom -> Bézier cúbica) com clamp na linha de base
+  let linePath = "";
+  let areaPath = "";
+  if (points.length > 0) {
+    linePath = `M ${points[0].x.toFixed(2)} ${points[0].y.toFixed(2)}`;
+    for (let i = 0; i < points.length - 1; i += 1) {
+      const p0 = points[Math.max(0, i - 1)];
+      const p1 = points[i];
+      const p2 = points[i + 1];
+      const p3 = points[Math.min(points.length - 1, i + 2)];
+
+      const cp1x = p1.x + (p2.x - p0.x) / 6;
+      const cp1y = Math.min(chartBottom, Math.max(chartTop, p1.y + (p2.y - p0.y) / 6));
+      const cp2x = p2.x - (p3.x - p1.x) / 6;
+      const cp2y = Math.min(chartBottom, Math.max(chartTop, p2.y - (p3.y - p1.y) / 6));
+
+      linePath += ` C ${cp1x.toFixed(2)} ${cp1y.toFixed(2)}, ${cp2x.toFixed(2)} ${cp2y.toFixed(2)}, ${p2.x.toFixed(2)} ${p2.y.toFixed(2)}`;
+    }
+    areaPath = `${linePath} L ${points[points.length - 1].x.toFixed(2)} ${chartBottom.toFixed(2)} L ${points[0].x.toFixed(2)} ${chartBottom.toFixed(2)} Z`;
+  }
+
+  // Linhas de grade horizontais
+  const gridLevels = [0, 0.5, 1];
+  const gridMarkup = gridLevels
+    .map((lvl) => {
+      const y = chartBottom - lvl * chartHeight;
+      const label = streak.exactDailyCounts
+        ? String(Math.round(lvl * yMax))
+        : lvl === 0
+          ? "0"
+          : lvl === 1
+            ? "Alto"
+            : "Méd";
+      return `
+    <line x1="${chartLeft}" y1="${y.toFixed(1)}" x2="${chartRight}" y2="${y.toFixed(1)}" stroke="${t.divider}" stroke-width="1" stroke-dasharray="${lvl === 0 ? "none" : "3 4"}" opacity="${lvl === 0 ? "0.9" : "0.65"}" />
+    <text x="${chartLeft - 8}" y="${(y + 3.5).toFixed(1)}" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10" fill="${t.textSubtle}">${escapeXml(label)}</text>`;
+    })
+    .join("");
+
+  // Rótulos do eixo X a cada 5 dias + último dia
+  const tickIndices = new Set();
+  for (let i = 0; i < points.length; i += 5) tickIndices.add(i);
+  if (points.length > 1) tickIndices.add(points.length - 1);
+
+  const xTicksMarkup = Array.from(tickIndices)
+    .sort((a, b) => a - b)
+    .map((idx) => {
+      const pt = points[idx];
+      const anchor = idx === 0 ? "start" : idx === points.length - 1 ? "end" : "middle";
+      return `
+    <text x="${pt.x.toFixed(1)}" y="${chartBottom + 18}" text-anchor="${anchor}" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="${t.textSubtle}">${escapeXml(formatShortIsoDateBR(pt.date, false))}</text>`;
+    })
+    .join("");
+
+  // Pontos destacados nos dias ativos
+  const dotsMarkup = points
+    .filter((pt) => pt.count > 0)
+    .map((pt) => {
+      const isPeak = pt.count === peakCount && peakCount > 0;
+      const r = isPeak ? 4.2 : 2.8;
+      return `<circle cx="${pt.x.toFixed(2)}" cy="${pt.y.toFixed(2)}" r="${r}" fill="${isPeak ? t.accentEnd : t.accentStart}" stroke="${t.bgMid}" stroke-width="1.5" />`;
+    })
+    .join("\n    ");
+
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${width} ${height}" width="${width}" height="${height}" role="img" aria-label="Gráfico de atividade dos últimos ${days.length} dias de ${escapeXml(streak.username)}">
+  <defs>
+    <linearGradient id="actBg${suffix}" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="${t.bgStart}" />
+      <stop offset="55%" stop-color="${t.bgMid}" />
+      <stop offset="100%" stop-color="${t.bgEnd}" />
+    </linearGradient>
+    <linearGradient id="actAccent${suffix}" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="${t.accentStart}" />
+      <stop offset="55%" stop-color="${t.accentMid}" />
+      <stop offset="100%" stop-color="${t.accentEnd}" />
+    </linearGradient>
+    <linearGradient id="actArea${suffix}" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="${t.accentStart}" stop-opacity="0.34" />
+      <stop offset="65%" stop-color="${t.accentMid}" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="${t.accentEnd}" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="actBorder${suffix}" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="${t.borderStart}" stop-opacity="${t.borderOpacityStart}" />
+      <stop offset="50%" stop-color="${t.borderMid}" stop-opacity="${t.borderOpacityMid}" />
+      <stop offset="100%" stop-color="${t.borderEnd}" stop-opacity="${t.borderOpacityEnd}" />
+    </linearGradient>
+    <radialGradient id="actGlow${suffix}" cx="78%" cy="24%" r="42%">
+      <stop offset="0%" stop-color="${t.glowSecondary}" stop-opacity="${t.glowOpacity}" />
+      <stop offset="100%" stop-color="${t.glowSecondary}" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <rect width="${width}" height="${height}" rx="14" fill="url(#actBg${suffix})" />
+  <rect width="${width}" height="${height}" rx="14" fill="url(#actGlow${suffix})" />
+  <rect x="0.75" y="0.75" width="${width - 1.5}" height="${height - 1.5}" rx="13.25" fill="none" stroke="url(#actBorder${suffix})" stroke-width="1.2" />
+  <rect x="24" y="0" width="128" height="2.5" rx="1.25" fill="url(#actAccent${suffix})" />
+
+  <text x="24" y="34" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="${t.title}" letter-spacing="0.1">
+    Atividade nos Últimos ${days.length} Dias
+  </text>
+  <text x="${chartRight}" y="34" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="${t.textMuted}">
+    ${escapeXml(summaryText)}
+  </text>
+
+  <!-- Grid -->
+  ${gridMarkup}
+
+  <!-- Area & Smooth Line -->
+  <path d="${areaPath}" fill="url(#actArea${suffix})" />
+  <path d="${linePath}" fill="none" stroke="url(#actAccent${suffix})" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+
+  <!-- Active Day Points -->
+  ${dotsMarkup}
+
+  <!-- X-Axis Ticks -->
+  ${xTicksMarkup}
+
+  <text x="24" y="200" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="${t.textSubtle}">
+    Ritmo diário de contribuições no GitHub (fuso de Brasília)
+  </text>
+</svg>
+`;
+}
+
+function selectFeaturedRepos(repos) {
   const activeRepos = repos.filter(
     (repo) =>
       !repo.fork &&
@@ -1504,14 +1728,16 @@ function buildProjectsTable(repos) {
     return new Date(b.pushed_at).getTime() - new Date(a.pushed_at).getTime();
   });
 
-  const selected = activeRepos.slice(0, MAX_PROJECTS);
+  return activeRepos.slice(0, MAX_PROJECTS);
+}
 
+function buildProjectsTable(selectedRepos, deployStatusMap = null) {
   const lines = [
     "| Projeto | Descrição | Tecnologias | Links |",
     "| :--- | :--- | :--- | :---: |",
   ];
 
-  for (const repo of selected) {
+  for (const repo of selectedRepos) {
     const curated = CURATED_PROJECTS[repo.name.toLowerCase()];
     const icon = curated?.icon || "📦";
     const title = curated?.title || formatRepoTitle(repo.name);
@@ -1523,7 +1749,7 @@ function buildProjectsTable(repos) {
     const techs = normalizeTechs(repo, curated)
       .map((t) => `\`${escapeMarkdownCell(t)}\``)
       .join(" ");
-    const links = buildLinks(repo);
+    const links = buildLinks(repo, deployStatusMap);
 
     lines.push(
       `| **${icon} ${escapeMarkdownCell(title)}** | ${description} | ${techs} | ${links} |`
@@ -1531,6 +1757,67 @@ function buildProjectsTable(repos) {
   }
 
   return lines.join("\n");
+}
+
+function buildCurrentFocusSection(rawCommits, projectRepos, deployStatusMap = null) {
+  if (!rawCommits?.length) {
+    return null;
+  }
+
+  const cutoff = Date.now() - CURRENT_FOCUS_WINDOW_DAYS * 86_400_000;
+  const recentWindow = rawCommits.filter((c) => c.timestamp >= cutoff);
+  const pool = recentWindow.length > 0 ? recentWindow : rawCommits;
+
+  const grouped = new Map();
+  for (const commit of pool) {
+    const key = commit.repoName.toLowerCase();
+    const existing = grouped.get(key) || {
+      repoName: commit.repoName,
+      repoUrl: commit.repoUrl,
+      count: 0,
+      latest: commit,
+    };
+    existing.count += 1;
+    if (commit.timestamp > existing.latest.timestamp) {
+      existing.latest = commit;
+    }
+    grouped.set(key, existing);
+  }
+
+  const top = Array.from(grouped.values()).sort(
+    (a, b) => b.count - a.count || b.latest.timestamp - a.latest.timestamp
+  )[0];
+
+  if (!top) return null;
+
+  const repoKey = top.repoName.toLowerCase();
+  const curated = CURATED_PROJECTS[repoKey];
+  const repoObj = projectRepos.find((r) => r.name.toLowerCase() === repoKey);
+  const icon = curated?.icon || "🚀";
+  const title = curated?.title || formatRepoTitle(top.repoName);
+  const techs = repoObj
+    ? normalizeTechs(repoObj, curated).slice(0, 5)
+    : curated?.technologies?.slice(0, 5) || [];
+  const techBadges = techs.map((t) => `\`${escapeMarkdownCell(t)}\``).join(" ");
+
+  const countSuffix =
+    recentWindow.length > 0 && top.count > 1
+      ? ` _(${top.count} commits nos últimos ${CURRENT_FOCUS_WINDOW_DAYS} dias)_`
+      : "";
+
+  const homepage = repoObj?.homepage?.trim();
+  let deploySegment = "";
+  if (homepage && /^https?:\/\//i.test(homepage)) {
+    const status = deployStatusMap?.get(repoKey);
+    const dot = status === "online" ? "🟢 " : status === "offline" ? "🔴 " : "";
+    deploySegment = ` &bull; ${dot}[Ver Deploy](${homepage})`;
+  }
+
+  return [
+    `> **🎯 Foco Atual:** ${icon} [**${escapeMarkdownCell(title)}**](${top.repoUrl})${countSuffix}${techBadges ? ` — ${techBadges}` : ""}`,
+    `>`,
+    `> Último commit em \`${top.latest.date}\`: ${top.latest.details}${deploySegment}`,
+  ].join("\n");
 }
 
 function replaceSection(content, startMarker, endMarker, body, eol) {
@@ -1630,6 +1917,21 @@ async function main() {
     : (console.warn("Aviso: mantendo github-streak*.svg atuais por dados indisponíveis."),
       false);
 
+  const activityGraphUpdated =
+    streak.ok && streak.recentDays?.length > 0
+      ? [
+          writeFileIfChanged(
+            path.join(assetsDir, "activity-graph.svg"),
+            buildActivityGraphSvg(streak, "dark")
+          ),
+          writeFileIfChanged(
+            path.join(assetsDir, "activity-graph-light.svg"),
+            buildActivityGraphSvg(streak, "light")
+          ),
+        ].some(Boolean)
+      : (console.warn("Aviso: mantendo activity-graph*.svg atuais por dados indisponíveis."),
+        false);
+
   const seenFullNames = new Set();
   const projectRepos = [...repos, ...extraRepos].filter((repo) => {
     const key = (repo.full_name || repo.name || "").toLowerCase();
@@ -1638,13 +1940,36 @@ async function main() {
     return true;
   });
 
+  const featuredRepos = selectFeaturedRepos(projectRepos);
+  const deployStatusMap = await checkDeploysForRepos(featuredRepos);
+
   let nextContent = replaceSection(
     currentContent,
     PROJECTS_START_MARKER,
     PROJECTS_END_MARKER,
-    buildProjectsTable(projectRepos),
+    buildProjectsTable(featuredRepos, deployStatusMap),
     eol
   );
+
+  if (
+    nextContent.includes(CURRENT_FOCUS_START_MARKER) &&
+    nextContent.includes(CURRENT_FOCUS_END_MARKER)
+  ) {
+    const focusBody = buildCurrentFocusSection(
+      recentActivity.rawCommits,
+      projectRepos,
+      deployStatusMap
+    );
+    if (focusBody) {
+      nextContent = replaceSection(
+        nextContent,
+        CURRENT_FOCUS_START_MARKER,
+        CURRENT_FOCUS_END_MARKER,
+        focusBody,
+        eol
+      );
+    }
+  }
 
   if (recentActivity.ok && recentActivity.items.length > 0) {
     nextContent = replaceSection(
@@ -1659,7 +1984,8 @@ async function main() {
   }
 
   const contentChanged = nextContent !== currentContent;
-  const anySvgUpdated = statsUpdated || langsUpdated || streakUpdated;
+  const anySvgUpdated =
+    statsUpdated || langsUpdated || streakUpdated || activityGraphUpdated;
 
   if (!contentChanged && !anySvgUpdated) {
     console.log("Nenhuma novidade detectada — README.md e cards SVG preservados.");
@@ -1678,7 +2004,7 @@ async function main() {
   const readmeUpdated = writeFileIfChanged(readmePath, nextContent);
 
   console.log(
-    `Atualização concluída! (README: ${readmeUpdated}, stats SVG: ${statsUpdated}, langs SVG: ${langsUpdated}, streak SVG: ${streakUpdated})`
+    `Atualização concluída! (README: ${readmeUpdated}, stats SVG: ${statsUpdated}, langs SVG: ${langsUpdated}, streak SVG: ${streakUpdated}, activity graph SVG: ${activityGraphUpdated})`
   );
 }
 

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 856 140" width="856" height="140" role="img" aria-label="Animação de contribuições no GitHub de rafaelmm16">
+  <rect width="856" height="140" rx="14" fill="#0D1322" />
+  <rect x="0.75" y="0.75" width="854.5" height="138.5" rx="13.25" fill="none" stroke="#38BDF8" stroke-opacity="0.3" stroke-width="1.2" />
+  <text x="428" y="75" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#94A3B8">
+    Animação de contribuições será gerada automaticamente na próxima execução do GitHub Actions
+  </text>
+</svg>

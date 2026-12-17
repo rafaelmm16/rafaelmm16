@@ -36,12 +36,12 @@
   <!-- Stacked Language Progress Bar -->
   <rect x="24" y="54" width="332" height="10" rx="5" fill="#E2E8F0" />
   <g clip-path="url(#progressBarClipLight)">
-      <rect x="24.00" y="54" width="97.42" height="10" fill="#2563EB" />
-      <rect x="121.42" y="54" width="69.00" height="10" fill="#2563EB" />
-      <rect x="190.42" y="54" width="59.29" height="10" fill="#475569" />
-      <rect x="249.71" y="54" width="36.48" height="10" fill="#DB2777" />
-      <rect x="286.19" y="54" width="35.16" height="10" fill="#CA8A04" />
-      <rect x="321.35" y="54" width="34.65" height="10" fill="#7C3AED" />
+      <rect x="24.00" y="54" width="97.39" height="10" fill="#2563EB" />
+      <rect x="121.39" y="54" width="68.97" height="10" fill="#2563EB" />
+      <rect x="190.36" y="54" width="59.27" height="10" fill="#475569" />
+      <rect x="249.63" y="54" width="36.47" height="10" fill="#DB2777" />
+      <rect x="286.09" y="54" width="35.27" height="10" fill="#CA8A04" />
+      <rect x="321.37" y="54" width="34.63" height="10" fill="#7C3AED" />
   </g>
 
   <!-- Legend -->

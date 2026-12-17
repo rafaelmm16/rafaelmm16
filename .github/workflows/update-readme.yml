@@ -35,9 +35,20 @@ jobs:
           GITHUB_USERNAME: rafaelmm16
         run: node scripts/update-readme.mjs
 
+      - name: Generate contribution snake SVGs (Dark & Light)
+        uses: Platane/snk/svg-only@v3
+        continue-on-error: true
+        with:
+          github_user_name: rafaelmm16
+          outputs: |
+            assets/github-snake.svg?palette=github-dark&color_snake=38BDF8&color_dots=#0F172A,#1E3A5F,#2563EB,#818CF8,#C084FC
+            assets/github-snake-light.svg?palette=github-light&color_snake=0284C7&color_dots=#E2E8F0,#BAE6FD,#38BDF8,#818CF8,#9333EA
+        env:
+          GITHUB_TOKEN: ${{ secrets.PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
+
       - name: Commit and push if changed
         run: |
-          TRACKED_FILES="README.md assets/github-stats.svg assets/github-stats-light.svg assets/top-langs.svg assets/top-langs-light.svg assets/github-streak.svg assets/github-streak-light.svg"
+          TRACKED_FILES="README.md assets/github-stats.svg assets/github-stats-light.svg assets/top-langs.svg assets/top-langs-light.svg assets/github-streak.svg assets/github-streak-light.svg assets/activity-graph.svg assets/activity-graph-light.svg assets/github-snake.svg assets/github-snake-light.svg"
           if [ -z "$(git status --porcelain $TRACKED_FILES)" ]; then
             echo "Nenhuma alteração detectada no README.md ou nos cards SVG."
             exit 0

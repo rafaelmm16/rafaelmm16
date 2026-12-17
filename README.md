@@ -44,9 +44,9 @@ Sou **Técnico em Informática** e formando em **Sistemas de Informação (FAESA
 - 🌐 Explore meu portfólio completo, currículo e projetos em [**rafaelmm16.github.io**](https://rafaelmm16.github.io/)
 
 <!-- CURRENT_FOCUS:START -->
-> **🎯 Foco Atual:** 💰 [**Finance OS**](https://github.com/Finance-SOS/Finance-OS) _(11 commits nos últimos 14 dias)_ — `React` `TypeScript` `Tailwind CSS` `Express` `MongoDB`
+> **🎯 Foco Atual:** 💰 [**Finance OS**](https://github.com/Finance-SOS/Finance-OS) _(9 commits nos últimos 14 dias)_ — `React` `TypeScript` `Tailwind CSS` `Express` `MongoDB`
 >
-> Último commit em `16/12/2026`: [`0096724`](https://github.com/Finance-SOS/Finance-OS/commit/0096724858ddd9c51fb64936b9085f641a435106) — chore: update package-lock.json dependencies &bull; 🟢 [Ver Deploy](https://www.osfinance.com.br/)
+> Último commit em `17/12/2026`: [`d59c9e9`](https://github.com/Finance-SOS/Finance-OS/commit/d59c9e9416733729c27cc9fea5e45dc9858f7284) — feat: add GitHub Actions workflow and build script for Android APK gene… &bull; 🟢 [Ver Deploy](https://www.osfinance.com.br/)
 <!-- CURRENT_FOCUS:END -->
 
 ---
@@ -73,8 +73,8 @@ Sou **Técnico em Informática** e formando em **Sistemas de Informação (FAESA
 | Projeto | Descrição | Tecnologias | Links |
 | :--- | :--- | :--- | :---: |
 | **🌐 Portfólio Pessoal** | Portfólio interativo apresentando minha trajetória profissional, formação, certificações e vitrine integrada ao GitHub. | `Next.js` `TypeScript` `Tailwind CSS` | 🟢 [Deploy](https://rafaelmm16.github.io/) &bull; [Código](https://github.com/rafaelmm16/rafaelmm16.github.io) |
-| **🌙 Nightfall Survivors** | Jogo roguelite de sobrevivência gótica (estilo Vampire Survivors) com 12 caçadores, 6 mapas procedurais, co-op local, gamepad/APK Android e trilha multi-camada. | `Next.js` `React` `TypeScript` `PixiJS` `Zustand` | 🟢 [Deploy](https://rafaelmm16.github.io/Nightfall-Survivors/) &bull; [Código](https://github.com/rafaelmm16/Nightfall-Survivors) |
 | **💰 Finance OS** | Plataforma full-stack de gestão financeira pessoal com dashboard de receitas e despesas, metas, relatórios e empacotamento Android. | `React` `TypeScript` `Tailwind CSS` `Express` `MongoDB` | 🟢 [Deploy](https://www.osfinance.com.br/) &bull; [Código](https://github.com/Finance-SOS/Finance-OS) |
+| **🌙 Nightfall Survivors** | Jogo roguelite de sobrevivência gótica (estilo Vampire Survivors) com 12 caçadores, 6 mapas procedurais, co-op local, gamepad/APK Android e trilha multi-camada. | `Next.js` `React` `TypeScript` `PixiJS` `Zustand` | 🟢 [Deploy](https://rafaelmm16.github.io/Nightfall-Survivors/) &bull; [Código](https://github.com/rafaelmm16/Nightfall-Survivors) |
 | **🎓 College** | Monorepositório e vitrine interativa reunindo os códigos e projetos de 19 disciplinas da graduação em Sistemas de Informação (como SGBus, Recicla Capixaba e Delivery Web App). | `Next.js` `TypeScript` `Tailwind CSS` `C` `Python` | 🟢 [Deploy](https://rafaelmm16.github.io/College/) &bull; [Código](https://github.com/rafaelmm16/College) |
 | **🐹 Go Lang** | Repositório progressivo de estudos em Go: fundamentos, structs, ponteiros, interfaces, consumo de APIs REST, arquitetura modular e jogo clicker interativo em terminal (TUI). | `Go` `REST API` `TUI` | 🟢 [Deploy](https://rafaelmm16.github.io/Go-Lang/) &bull; [Código](https://github.com/rafaelmm16/Go-Lang) |
 | **💻 Clicker Project** | Jogo clicker em duas versões no mesmo repositório: versão web com estética Retro Terminal/Cyberpunk (upgrades, prestígio e conquistas) e versão original de terminal em C. | `Next.js` `TypeScript` `Tailwind CSS` `C` | 🟢 [Deploy](https://rafaelmm16.github.io/Clicker-Project/) &bull; [Código](https://github.com/rafaelmm16/Clicker-Project) |
@@ -142,12 +142,12 @@ Sou **Técnico em Informática** e formando em **Sistemas de Informação (FAESA
 <!-- ACTIVITY:START -->
 | Data | Ação | Repositório | Detalhes |
 | :---: | :--- | :--- | :--- |
+| `17/12/2026` | 📝 Commit | [**Finance OS**](https://github.com/Finance-SOS/Finance-OS) | [`d59c9e9`](https://github.com/Finance-SOS/Finance-OS/commit/d59c9e9416733729c27cc9fea5e45dc9858f7284) — feat: add GitHub Actions workflow and build script for Android APK gene… |
+| `17/12/2026` | 📝 Commit | [**Finance OS**](https://github.com/Finance-SOS/Finance-OS) | [`22eca31`](https://github.com/Finance-SOS/Finance-OS/commit/22eca3138545b7f95caa47bd3cb8051786693c6d) — feat: add GitHub Actions workflow for Android APK builds and keystore g… |
+| `17/12/2026` | 📝 Commit | [**Nightfall Survivors**](https://github.com/rafaelmm16/Nightfall-Survivors) | [`f840a12`](https://github.com/rafaelmm16/Nightfall-Survivors/commit/f840a12c466ba825ce4b3f7ed798efbd57f373e7) — feat: add MainActivity for native Android and CSS styles for HUD, menus… |
+| `17/12/2026` | 📝 Commit | [**Portfólio Pessoal**](https://github.com/rafaelmm16/rafaelmm16.github.io) | [`6ab53e3`](https://github.com/rafaelmm16/rafaelmm16.github.io/commit/6ab53e31422fda0fa1a6fc530260abdf9a927d9b) — feat: add back-to-top component and update root layout structure |
+| `17/12/2026` | 📝 Commit | [**Portfólio Pessoal**](https://github.com/rafaelmm16/rafaelmm16.github.io) | [`23b3554`](https://github.com/rafaelmm16/rafaelmm16.github.io/commit/23b3554953a0111afa520fc14ae35fc8d673a3d1) — feat: add GitHub Pages deployment workflow and portfolio home page comp… |
 | `17/12/2026` | 📝 Commit | [**Nightfall Survivors**](https://github.com/rafaelmm16/Nightfall-Survivors) | [`733ec1f`](https://github.com/rafaelmm16/Nightfall-Survivors/commit/733ec1f5ae4ecd1a51e4b5ef7e464d4e624e2d84) — feat: add Android app module with Capacitor configuration and manifest |
-| `16/12/2026` | 📝 Commit | [**Finance OS**](https://github.com/Finance-SOS/Finance-OS) | [`0096724`](https://github.com/Finance-SOS/Finance-OS/commit/0096724858ddd9c51fb64936b9085f641a435106) — chore: update package-lock.json dependencies |
-| `16/12/2026` | 📝 Commit | [**Finance OS**](https://github.com/Finance-SOS/Finance-OS) | [`e88adee`](https://github.com/Finance-SOS/Finance-OS/commit/e88adee8f973c9030286d184847247bf115730a4) — feat: add backend models/validators and frontend components for user se… |
-| `16/12/2026` | 📝 Commit | [**Portfólio Pessoal**](https://github.com/rafaelmm16/rafaelmm16.github.io) | [`a6db955`](https://github.com/rafaelmm16/rafaelmm16.github.io/commit/a6db955f172df7986efb83b9a50f69978860c278) — docs: update README with detailed features, tech stack, and project arc… |
-| `16/12/2026` | 📝 Commit | [**Portfólio Pessoal**](https://github.com/rafaelmm16/rafaelmm16.github.io) | [`b2d1a1e`](https://github.com/rafaelmm16/rafaelmm16.github.io/commit/b2d1a1ea0540f4e0dfd16d5e72fab8bf16956ac9) — feat: add GitHub Actions workflow for automated deployment to GitHub Pa… |
-| `16/12/2026` | 📝 Commit | [**Nightfall Survivors**](https://github.com/rafaelmm16/Nightfall-Survivors) | [`1558299`](https://github.com/rafaelmm16/Nightfall-Survivors/commit/15582992f22f10b7002705d83f937186eaea727c) — feat: add Android Capacitor support and GitHub Actions workflow for APK… |
 <!-- ACTIVITY:END -->
 
 ---
@@ -174,6 +174,6 @@ Seja para trocar ideias sobre desenvolvimento, infraestrutura, discutir novos pr
 
 <!-- LAST_UPDATED:START -->
 <p align="center">
-  <sub>🤖 Atualizado automaticamente via GitHub Actions &bull; Última sincronização: <strong>17/12/2026 às 09:15 BRT</strong></sub>
+  <sub>🤖 Atualizado automaticamente via GitHub Actions &bull; Última sincronização: <strong>17/12/2026 às 14:57 BRT</strong></sub>
 </p>
 <!-- LAST_UPDATED:END -->

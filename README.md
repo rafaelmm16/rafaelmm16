@@ -44,9 +44,9 @@ Sou **Técnico em Informática** e formando em **Sistemas de Informação (FAESA
 - 🌐 Explore meu portfólio completo, currículo e projetos em [**rafaelmm16.github.io**](https://rafaelmm16.github.io/)
 
 <!-- CURRENT_FOCUS:START -->
-> **🎯 Foco Atual:** 💰 [**Finance OS**](https://github.com/Finance-SOS/Finance-OS) _(9 commits nos últimos 14 dias)_ — `React` `TypeScript` `Tailwind CSS` `Express` `MongoDB`
+> **🎯 Foco Atual:** 💰 [**Finance OS**](https://github.com/Finance-SOS/Finance-OS) _(13 commits nos últimos 14 dias)_ — `React` `TypeScript` `Tailwind CSS` `Express` `MongoDB`
 >
-> Último commit em `17/12/2026`: [`d30e355`](https://github.com/Finance-SOS/Finance-OS/commit/d30e3552e70a2489f348743a526db4f187f9f648) — feat: implement authentication screen with split-screen layout and nati… &bull; 🟢 [Ver Deploy](https://www.osfinance.com.br/)
+> Último commit em `18/12/2026`: [`66a9a96`](https://github.com/Finance-SOS/Finance-OS/commit/66a9a96a532937823c6c9a1d3dbced5b4873bb87) — feat: implement authentication, dashboard, and core layout components w… &bull; 🟢 [Ver Deploy](https://www.osfinance.com.br/)
 <!-- CURRENT_FOCUS:END -->
 
 ---
@@ -142,8 +142,8 @@ Sou **Técnico em Informática** e formando em **Sistemas de Informação (FAESA
 <!-- ACTIVITY:START -->
 | Data | Ação | Repositório | Detalhes |
 | :---: | :--- | :--- | :--- |
-| `17/12/2026` | 📝 Commit | [**Finance OS**](https://github.com/Finance-SOS/Finance-OS) | [`d30e355`](https://github.com/Finance-SOS/Finance-OS/commit/d30e3552e70a2489f348743a526db4f187f9f648) — feat: implement authentication screen with split-screen layout and nati… |
-| `17/12/2026` | 📝 Commit | [**Finance OS**](https://github.com/Finance-SOS/Finance-OS) | [`9666f5a`](https://github.com/Finance-SOS/Finance-OS/commit/9666f5abe818b2635f24f138fb8a43162db39b47) — feat: implement core authentication module and dashboard overview widge… |
+| `18/12/2026` | 📝 Commit | [**Finance OS**](https://github.com/Finance-SOS/Finance-OS) | [`66a9a96`](https://github.com/Finance-SOS/Finance-OS/commit/66a9a96a532937823c6c9a1d3dbced5b4873bb87) — feat: implement authentication, dashboard, and core layout components w… |
+| `18/12/2026` | 📝 Commit | [**Finance OS**](https://github.com/Finance-SOS/Finance-OS) | [`f7cad94`](https://github.com/Finance-SOS/Finance-OS/commit/f7cad948a8ef7efbad90e34b90ab3fa8f62b7c58) — feat: add skeleton boot screen and modular header layout components |
 | `17/12/2026` | 📝 Commit | [**Nightfall Survivors**](https://github.com/rafaelmm16/Nightfall-Survivors) | [`f840a12`](https://github.com/rafaelmm16/Nightfall-Survivors/commit/f840a12c466ba825ce4b3f7ed798efbd57f373e7) — feat: add MainActivity for native Android and CSS styles for HUD, menus… |
 | `17/12/2026` | 📝 Commit | [**Portfólio Pessoal**](https://github.com/rafaelmm16/rafaelmm16.github.io) | [`6ab53e3`](https://github.com/rafaelmm16/rafaelmm16.github.io/commit/6ab53e31422fda0fa1a6fc530260abdf9a927d9b) — feat: add back-to-top component and update root layout structure |
 | `17/12/2026` | 📝 Commit | [**Portfólio Pessoal**](https://github.com/rafaelmm16/rafaelmm16.github.io) | [`23b3554`](https://github.com/rafaelmm16/rafaelmm16.github.io/commit/23b3554953a0111afa520fc14ae35fc8d673a3d1) — feat: add GitHub Pages deployment workflow and portfolio home page comp… |
@@ -174,6 +174,6 @@ Seja para trocar ideias sobre desenvolvimento, infraestrutura, discutir novos pr
 
 <!-- LAST_UPDATED:START -->
 <p align="center">
-  <sub>🤖 Atualizado automaticamente via GitHub Actions &bull; Última sincronização: <strong>18/12/2026 às 02:30 BRT</strong></sub>
+  <sub>🤖 Atualizado automaticamente via GitHub Actions &bull; Última sincronização: <strong>18/12/2026 às 14:44 BRT</strong></sub>
 </p>
 <!-- LAST_UPDATED:END -->

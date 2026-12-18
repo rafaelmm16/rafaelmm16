@@ -44,9 +44,9 @@ Sou **Técnico em Informática** e formando em **Sistemas de Informação (FAESA
 - 🌐 Explore meu portfólio completo, currículo e projetos em [**rafaelmm16.github.io**](https://rafaelmm16.github.io/)
 
 <!-- CURRENT_FOCUS:START -->
-> **🎯 Foco Atual:** 💰 [**Finance OS**](https://github.com/Finance-SOS/Finance-OS) _(13 commits nos últimos 14 dias)_ — `React` `TypeScript` `Tailwind CSS` `Express` `MongoDB`
+> **🎯 Foco Atual:** 💰 [**Finance OS**](https://github.com/Finance-SOS/Finance-OS) _(16 commits nos últimos 14 dias)_ — `React` `TypeScript` `Tailwind CSS` `Express` `MongoDB`
 >
-> Último commit em `18/12/2026`: [`66a9a96`](https://github.com/Finance-SOS/Finance-OS/commit/66a9a96a532937823c6c9a1d3dbced5b4873bb87) — feat: implement authentication, dashboard, and core layout components w… &bull; 🟢 [Ver Deploy](https://www.osfinance.com.br/)
+> Último commit em `18/12/2026`: [`10abd01`](https://github.com/Finance-SOS/Finance-OS/commit/10abd017d3102d7b2866b4a3b1684efb18db829f) — feat: add Android build preparation script and initial UI dashboard/set… &bull; 🟢 [Ver Deploy](https://www.osfinance.com.br/)
 <!-- CURRENT_FOCUS:END -->
 
 ---
@@ -142,12 +142,12 @@ Sou **Técnico em Informática** e formando em **Sistemas de Informação (FAESA
 <!-- ACTIVITY:START -->
 | Data | Ação | Repositório | Detalhes |
 | :---: | :--- | :--- | :--- |
-| `18/12/2026` | 📝 Commit | [**Finance OS**](https://github.com/Finance-SOS/Finance-OS) | [`66a9a96`](https://github.com/Finance-SOS/Finance-OS/commit/66a9a96a532937823c6c9a1d3dbced5b4873bb87) — feat: implement authentication, dashboard, and core layout components w… |
-| `18/12/2026` | 📝 Commit | [**Finance OS**](https://github.com/Finance-SOS/Finance-OS) | [`f7cad94`](https://github.com/Finance-SOS/Finance-OS/commit/f7cad948a8ef7efbad90e34b90ab3fa8f62b7c58) — feat: add skeleton boot screen and modular header layout components |
+| `18/12/2026` | 📝 Commit | [**Finance OS**](https://github.com/Finance-SOS/Finance-OS) | [`10abd01`](https://github.com/Finance-SOS/Finance-OS/commit/10abd017d3102d7b2866b4a3b1684efb18db829f) — feat: add Android build preparation script and initial UI dashboard/set… |
+| `18/12/2026` | 📝 Commit | [**Finance OS**](https://github.com/Finance-SOS/Finance-OS) | [`b80aa15`](https://github.com/Finance-SOS/Finance-OS/commit/b80aa15c6279b3590d5835a5301e07a7e7e24290) — feat: add authenticated shell layout and auth hooks |
+| `18/12/2026` | 📝 Commit | [**Finance-OS-LP**](https://github.com/Finance-SOS/Finance-OS-LP) | [`ffdea91`](https://github.com/Finance-SOS/Finance-OS-LP/commit/ffdea918dce1b42b3437c206fdbed40ebbe5f54f) — feat: add core landing page layout, components, theme presets, and styl… |
 | `17/12/2026` | 📝 Commit | [**Nightfall Survivors**](https://github.com/rafaelmm16/Nightfall-Survivors) | [`f840a12`](https://github.com/rafaelmm16/Nightfall-Survivors/commit/f840a12c466ba825ce4b3f7ed798efbd57f373e7) — feat: add MainActivity for native Android and CSS styles for HUD, menus… |
 | `17/12/2026` | 📝 Commit | [**Portfólio Pessoal**](https://github.com/rafaelmm16/rafaelmm16.github.io) | [`6ab53e3`](https://github.com/rafaelmm16/rafaelmm16.github.io/commit/6ab53e31422fda0fa1a6fc530260abdf9a927d9b) — feat: add back-to-top component and update root layout structure |
 | `17/12/2026` | 📝 Commit | [**Portfólio Pessoal**](https://github.com/rafaelmm16/rafaelmm16.github.io) | [`23b3554`](https://github.com/rafaelmm16/rafaelmm16.github.io/commit/23b3554953a0111afa520fc14ae35fc8d673a3d1) — feat: add GitHub Pages deployment workflow and portfolio home page comp… |
-| `17/12/2026` | 📝 Commit | [**Nightfall Survivors**](https://github.com/rafaelmm16/Nightfall-Survivors) | [`733ec1f`](https://github.com/rafaelmm16/Nightfall-Survivors/commit/733ec1f5ae4ecd1a51e4b5ef7e464d4e624e2d84) — feat: add Android app module with Capacitor configuration and manifest |
 <!-- ACTIVITY:END -->
 
 ---
@@ -174,6 +174,6 @@ Seja para trocar ideias sobre desenvolvimento, infraestrutura, discutir novos pr
 
 <!-- LAST_UPDATED:START -->
 <p align="center">
-  <sub>🤖 Atualizado automaticamente via GitHub Actions &bull; Última sincronização: <strong>18/12/2026 às 14:44 BRT</strong></sub>
+  <sub>🤖 Atualizado automaticamente via GitHub Actions &bull; Última sincronização: <strong>18/12/2026 às 19:06 BRT</strong></sub>
 </p>
 <!-- LAST_UPDATED:END -->

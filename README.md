@@ -44,7 +44,7 @@ Sou **Técnico em Informática** e formando em **Sistemas de Informação (FAESA
 - 🌐 Explore meu portfólio completo, currículo e projetos em [**rafaelmm16.github.io**](https://rafaelmm16.github.io/)
 
 <!-- CURRENT_FOCUS:START -->
-> **🎯 Foco Atual:** 💰 [**Finance OS**](https://github.com/Finance-SOS/Finance-OS) _(48 commits nos últimos 14 dias)_ — `React` `TypeScript` `Tailwind CSS` `Express` `MongoDB`
+> **🎯 Foco Atual:** 💰 [**Finance OS**](https://github.com/Finance-SOS/Finance-OS) _(46 commits nos últimos 14 dias)_ — `React` `TypeScript` `Tailwind CSS` `Express` `MongoDB`
 >
 > Último commit em `21/12/2026`: [`9b112ac`](https://github.com/Finance-SOS/Finance-OS/commit/9b112ac72a8fcbdffd57e357f9b6bd454d3bd4b8) — feat: add GitHub Actions workflow to build and publish Android APKs &bull; 🟢 [Ver Deploy](https://www.osfinance.com.br/)
 <!-- CURRENT_FOCUS:END -->
@@ -73,12 +73,12 @@ Sou **Técnico em Informática** e formando em **Sistemas de Informação (FAESA
 | Projeto | Descrição | Tecnologias | Links |
 | :--- | :--- | :--- | :---: |
 | **🌐 Portfólio Pessoal** | Portfólio interativo apresentando minha trajetória profissional, formação, certificações e vitrine integrada ao GitHub. | `Next.js` `TypeScript` `Tailwind CSS` | 🟢 [Deploy](https://rafaelmm16.github.io/) &bull; [Código](https://github.com/rafaelmm16/rafaelmm16.github.io) |
+| **🎨 Web Development** | Diretório interativo com 22 projetos front-end: clones de interfaces (Netflix, YouTube, Pinterest, Apple), landing pages, telas de login, componentes UI e laboratórios JS. | `HTML5` `CSS3` `JavaScript` `Tailwind CSS` `Bootstrap` | 🟢 [Deploy](https://rafaelmm16.github.io/Web-Development/) &bull; [Código](https://github.com/rafaelmm16/Web-Development) |
 | **💰 Finance OS** | Plataforma full-stack de gestão financeira pessoal com dashboard de receitas e despesas, metas, relatórios e empacotamento Android. | `React` `TypeScript` `Tailwind CSS` `Express` `MongoDB` | 🟢 [Deploy](https://www.osfinance.com.br/) &bull; [Código](https://github.com/Finance-SOS/Finance-OS) |
 | **🌙 Nightfall Survivors** | Jogo roguelite de sobrevivência gótica (estilo Vampire Survivors) com 12 caçadores, 6 mapas procedurais, co-op local, gamepad/APK Android e trilha multi-camada. | `Next.js` `React` `TypeScript` `PixiJS` `Zustand` | 🟢 [Deploy](https://rafaelmm16.github.io/Nightfall-Survivors/) &bull; [Código](https://github.com/rafaelmm16/Nightfall-Survivors) |
 | **🎓 College** | Monorepositório e vitrine interativa reunindo os códigos e projetos de 19 disciplinas da graduação em Sistemas de Informação (como SGBus, Recicla Capixaba e Delivery Web App). | `Next.js` `TypeScript` `Tailwind CSS` `C` `Python` | 🟢 [Deploy](https://rafaelmm16.github.io/College/) &bull; [Código](https://github.com/rafaelmm16/College) |
 | **🐹 Go Lang** | Repositório progressivo de estudos em Go: fundamentos, structs, ponteiros, interfaces, consumo de APIs REST, arquitetura modular e jogo clicker interativo em terminal (TUI). | `Go` `REST API` `TUI` | 🟢 [Deploy](https://rafaelmm16.github.io/Go-Lang/) &bull; [Código](https://github.com/rafaelmm16/Go-Lang) |
 | **💻 Clicker Project** | Jogo clicker em duas versões no mesmo repositório: versão web com estética Retro Terminal/Cyberpunk (upgrades, prestígio e conquistas) e versão original de terminal em C. | `Next.js` `TypeScript` `Tailwind CSS` `C` | 🟢 [Deploy](https://rafaelmm16.github.io/Clicker-Project/) &bull; [Código](https://github.com/rafaelmm16/Clicker-Project) |
-| **🛠️ InfraDesk** | Plataforma full-stack de inventário integrado ao Active Directory (CMDB), telemetria/ociosidade de estações e gestão de chamados com SLA, JWT, RBAC e auditoria. | `Next.js` `TypeScript` `Fastify` `SQLite` `PowerShell` | 🟢 [Deploy](https://rafaelmm16.github.io/InfraDesk/) &bull; [Código](https://github.com/rafaelmm16/InfraDesk) |
 <!-- PROJECTS:END -->
 
 ---
@@ -152,12 +152,12 @@ Sou **Técnico em Informática** e formando em **Sistemas de Informação (FAESA
 <!-- ACTIVITY:START -->
 | Data | Ação | Repositório | Detalhes |
 | :---: | :--- | :--- | :--- |
+| `21/12/2026` | 📝 Commit | [**Web Development**](https://github.com/rafaelmm16/Web-Development) | [`d73ed6b`](https://github.com/rafaelmm16/Web-Development/commit/d73ed6bb840fb34b49d61b07f7503a69b68256b9) — feat: add new components, landing pages, login layouts, and project ass… |
+| `21/12/2026` | 📝 Commit | [**Web Development**](https://github.com/rafaelmm16/Web-Development) | [`bbd1d4f`](https://github.com/rafaelmm16/Web-Development/commit/bbd1d4f9a990a72db75fbea9489921063cdce73e) — feat: add stylesheet for animated flowers site |
 | `21/12/2026` | 📝 Commit | [**Finance OS**](https://github.com/Finance-SOS/Finance-OS) | [`9b112ac`](https://github.com/Finance-SOS/Finance-OS/commit/9b112ac72a8fcbdffd57e357f9b6bd454d3bd4b8) — feat: add GitHub Actions workflow to build and publish Android APKs |
 | `21/12/2026` | 📝 Commit | [**Finance OS**](https://github.com/Finance-SOS/Finance-OS) | [`46610b2`](https://github.com/Finance-SOS/Finance-OS/commit/46610b2c615485097fe71e4b737f493b09bc9b18) — feat: add GitHub Actions workflow to build and publish Android APK |
 | `21/12/2026` | 📝 Commit | [**Portfólio Pessoal**](https://github.com/rafaelmm16/rafaelmm16.github.io) | [`65242d5`](https://github.com/rafaelmm16/rafaelmm16.github.io/commit/65242d584fe53038d5020ea0239c9d6345984e8a) — chore: sync GitHub portfolio data (2026-12-21T15:35:39Z) |
 | `21/12/2026` | 📝 Commit | [**Portfólio Pessoal**](https://github.com/rafaelmm16/rafaelmm16.github.io) | [`2a4b940`](https://github.com/rafaelmm16/rafaelmm16.github.io/commit/2a4b9407f297a8d8463c9fe3ffa4d2dde365df4e) — chore: sync GitHub portfolio data (2026-12-21T13:46:28Z) |
-| `18/12/2026` | 📝 Commit | [**Finance-OS-LP**](https://github.com/Finance-SOS/Finance-OS-LP) | [`ffdea91`](https://github.com/Finance-SOS/Finance-OS-LP/commit/ffdea918dce1b42b3437c206fdbed40ebbe5f54f) — feat: add core landing page layout, components, theme presets, and styl… |
-| `17/12/2026` | 📝 Commit | [**Nightfall Survivors**](https://github.com/rafaelmm16/Nightfall-Survivors) | [`f840a12`](https://github.com/rafaelmm16/Nightfall-Survivors/commit/f840a12c466ba825ce4b3f7ed798efbd57f373e7) — feat: add MainActivity for native Android and CSS styles for HUD, menus… |
 <!-- ACTIVITY:END -->
 
 ---
@@ -184,6 +184,6 @@ Seja para trocar ideias sobre desenvolvimento, infraestrutura, discutir novos pr
 
 <!-- LAST_UPDATED:START -->
 <p align="center">
-  <sub>🤖 Atualizado automaticamente via GitHub Actions &bull; Última sincronização: <strong>21/12/2026 às 14:48 BRT</strong></sub>
+  <sub>🤖 Atualizado automaticamente via GitHub Actions &bull; Última sincronização: <strong>21/12/2026 às 18:08 BRT</strong></sub>
 </p>
 <!-- LAST_UPDATED:END -->

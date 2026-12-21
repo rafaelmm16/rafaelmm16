@@ -44,9 +44,9 @@ Sou **Técnico em Informática** e formando em **Sistemas de Informação (FAESA
 - 🌐 Explore meu portfólio completo, currículo e projetos em [**rafaelmm16.github.io**](https://rafaelmm16.github.io/)
 
 <!-- CURRENT_FOCUS:START -->
-> **🎯 Foco Atual:** 💰 [**Finance OS**](https://github.com/Finance-SOS/Finance-OS) _(18 commits nos últimos 14 dias)_ — `React` `TypeScript` `Tailwind CSS` `Express` `MongoDB`
+> **🎯 Foco Atual:** 💰 [**Finance OS**](https://github.com/Finance-SOS/Finance-OS) _(48 commits nos últimos 14 dias)_ — `React` `TypeScript` `Tailwind CSS` `Express` `MongoDB`
 >
-> Último commit em `20/12/2026`: [`c26d462`](https://github.com/Finance-SOS/Finance-OS/commit/c26d462b8722a4667e6182b3b14aac49b8f9249d) — feat: modularize Header component and add anime effects utility &bull; 🟢 [Ver Deploy](https://www.osfinance.com.br/)
+> Último commit em `21/12/2026`: [`9b112ac`](https://github.com/Finance-SOS/Finance-OS/commit/9b112ac72a8fcbdffd57e357f9b6bd454d3bd4b8) — feat: add GitHub Actions workflow to build and publish Android APKs &bull; 🟢 [Ver Deploy](https://www.osfinance.com.br/)
 <!-- CURRENT_FOCUS:END -->
 
 ---
@@ -125,6 +125,16 @@ Sou **Técnico em Informática** e formando em **Sistemas de Informação (FAESA
   </p>
 
   <p>
+    <a href="https://github.com/rafaelmm16">
+      <picture>
+        <source media="(prefers-color-scheme: light)" srcset="./assets/coding-rhythm-light.svg" />
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/coding-rhythm.svg" />
+        <img width="100%" src="./assets/coding-rhythm.svg" alt="Ritmo de Codificação" />
+      </picture>
+    </a>
+  </p>
+
+  <p>
     <picture>
       <source media="(prefers-color-scheme: light)" srcset="./assets/github-snake-light.svg" />
       <source media="(prefers-color-scheme: dark)" srcset="./assets/github-snake.svg" />
@@ -142,12 +152,12 @@ Sou **Técnico em Informática** e formando em **Sistemas de Informação (FAESA
 <!-- ACTIVITY:START -->
 | Data | Ação | Repositório | Detalhes |
 | :---: | :--- | :--- | :--- |
-| `20/12/2026` | 📝 Commit | [**Finance OS**](https://github.com/Finance-SOS/Finance-OS) | [`c26d462`](https://github.com/Finance-SOS/Finance-OS/commit/c26d462b8722a4667e6182b3b14aac49b8f9249d) — feat: modularize Header component and add anime effects utility |
-| `20/12/2026` | 📝 Commit | [**Finance OS**](https://github.com/Finance-SOS/Finance-OS) | [`9dec622`](https://github.com/Finance-SOS/Finance-OS/commit/9dec62207737fb29a8877e7c72d614115748f99b) — feat: add android build preparation script and native mobile menu integ… |
+| `21/12/2026` | 📝 Commit | [**Finance OS**](https://github.com/Finance-SOS/Finance-OS) | [`9b112ac`](https://github.com/Finance-SOS/Finance-OS/commit/9b112ac72a8fcbdffd57e357f9b6bd454d3bd4b8) — feat: add GitHub Actions workflow to build and publish Android APKs |
+| `21/12/2026` | 📝 Commit | [**Finance OS**](https://github.com/Finance-SOS/Finance-OS) | [`46610b2`](https://github.com/Finance-SOS/Finance-OS/commit/46610b2c615485097fe71e4b737f493b09bc9b18) — feat: add GitHub Actions workflow to build and publish Android APK |
+| `21/12/2026` | 📝 Commit | [**Portfólio Pessoal**](https://github.com/rafaelmm16/rafaelmm16.github.io) | [`65242d5`](https://github.com/rafaelmm16/rafaelmm16.github.io/commit/65242d584fe53038d5020ea0239c9d6345984e8a) — chore: sync GitHub portfolio data (2026-12-21T15:35:39Z) |
+| `21/12/2026` | 📝 Commit | [**Portfólio Pessoal**](https://github.com/rafaelmm16/rafaelmm16.github.io) | [`2a4b940`](https://github.com/rafaelmm16/rafaelmm16.github.io/commit/2a4b9407f297a8d8463c9fe3ffa4d2dde365df4e) — chore: sync GitHub portfolio data (2026-12-21T13:46:28Z) |
 | `18/12/2026` | 📝 Commit | [**Finance-OS-LP**](https://github.com/Finance-SOS/Finance-OS-LP) | [`ffdea91`](https://github.com/Finance-SOS/Finance-OS-LP/commit/ffdea918dce1b42b3437c206fdbed40ebbe5f54f) — feat: add core landing page layout, components, theme presets, and styl… |
 | `17/12/2026` | 📝 Commit | [**Nightfall Survivors**](https://github.com/rafaelmm16/Nightfall-Survivors) | [`f840a12`](https://github.com/rafaelmm16/Nightfall-Survivors/commit/f840a12c466ba825ce4b3f7ed798efbd57f373e7) — feat: add MainActivity for native Android and CSS styles for HUD, menus… |
-| `17/12/2026` | 📝 Commit | [**Portfólio Pessoal**](https://github.com/rafaelmm16/rafaelmm16.github.io) | [`6ab53e3`](https://github.com/rafaelmm16/rafaelmm16.github.io/commit/6ab53e31422fda0fa1a6fc530260abdf9a927d9b) — feat: add back-to-top component and update root layout structure |
-| `17/12/2026` | 📝 Commit | [**Portfólio Pessoal**](https://github.com/rafaelmm16/rafaelmm16.github.io) | [`23b3554`](https://github.com/rafaelmm16/rafaelmm16.github.io/commit/23b3554953a0111afa520fc14ae35fc8d673a3d1) — feat: add GitHub Pages deployment workflow and portfolio home page comp… |
 <!-- ACTIVITY:END -->
 
 ---
@@ -174,6 +184,6 @@ Seja para trocar ideias sobre desenvolvimento, infraestrutura, discutir novos pr
 
 <!-- LAST_UPDATED:START -->
 <p align="center">
-  <sub>🤖 Atualizado automaticamente via GitHub Actions &bull; Última sincronização: <strong>21/12/2026 às 02:48 BRT</strong></sub>
+  <sub>🤖 Atualizado automaticamente via GitHub Actions &bull; Última sincronização: <strong>21/12/2026 às 14:48 BRT</strong></sub>
 </p>
 <!-- LAST_UPDATED:END -->

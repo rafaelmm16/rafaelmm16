@@ -28,7 +28,7 @@ jobs:
         with:
           node-version: 22
 
-      - name: Update README and GitHub stats SVGs
+      - name: Update README, GitHub stats SVGs and portfolio JSON
         env:
           # Opcional: crie o secret PROFILE_TOKEN (PAT com escopo read:user) para incluir contribuições privadas
           GITHUB_TOKEN: ${{ secrets.PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
@@ -46,11 +46,14 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
 
+      - name: Validate generated profile & SVGs
+        run: node scripts/validate-profile.mjs
+
       - name: Commit and push if changed
         run: |
-          TRACKED_FILES="README.md assets/github-stats.svg assets/github-stats-light.svg assets/top-langs.svg assets/top-langs-light.svg assets/github-streak.svg assets/github-streak-light.svg assets/activity-graph.svg assets/activity-graph-light.svg assets/github-snake.svg assets/github-snake-light.svg"
+          TRACKED_FILES="README.md data/profile-data.json assets/github-stats.svg assets/github-stats-light.svg assets/top-langs.svg assets/top-langs-light.svg assets/github-streak.svg assets/github-streak-light.svg assets/activity-graph.svg assets/activity-graph-light.svg assets/coding-rhythm.svg assets/coding-rhythm-light.svg assets/github-snake.svg assets/github-snake-light.svg"
           if [ -z "$(git status --porcelain $TRACKED_FILES)" ]; then
-            echo "Nenhuma alteração detectada no README.md ou nos cards SVG."
+            echo "Nenhuma alteração detectada no README.md, nos cards SVG ou no profile-data.json."
             exit 0
           fi
           git config user.name "github-actions[bot]"

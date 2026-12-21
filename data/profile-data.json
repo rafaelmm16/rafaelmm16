@@ -1,0 +1,496 @@
+{
+  "schemaVersion": 1,
+  "username": "rafaelmm16",
+  "profile": {
+    "name": "Rafael Merlo",
+    "bio": "Information Systems Student",
+    "location": "São Mateus, ES - Brasil",
+    "blog": "https://rafaelmm16.github.io/",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/39861526?v=4",
+    "htmlUrl": "https://github.com/rafaelmm16",
+    "createdAt": "2018-06-02T16:50:44Z"
+  },
+  "stats": {
+    "totalCommits": 660,
+    "publicRepos": 14,
+    "ownRepos": 11,
+    "totalPRs": 8,
+    "totalStars": 0,
+    "followers": 17,
+    "topLanguages": [
+      {
+        "name": "TypeScript",
+        "percent": 29.45,
+        "reposCount": 8
+      },
+      {
+        "name": "Python",
+        "percent": 20.66,
+        "reposCount": 2
+      },
+      {
+        "name": "C",
+        "percent": 17.75,
+        "reposCount": 2
+      },
+      {
+        "name": "C++",
+        "percent": 10.92,
+        "reposCount": 1
+      },
+      {
+        "name": "JavaScript",
+        "percent": 10.83,
+        "reposCount": 10
+      },
+      {
+        "name": "CSS",
+        "percent": 10.39,
+        "reposCount": 8
+      }
+    ]
+  },
+  "streak": {
+    "totalContributions": 839,
+    "totalRange": "2 jun. 2018 – Presente",
+    "currentStreak": 2,
+    "currentRange": "20 dez. – 21 dez. 2026",
+    "longestStreak": 28,
+    "longestRange": "21 nov. – 18 dez. 2026",
+    "exactDailyCounts": false,
+    "recentDays": [
+      {
+        "date": "2026-11-22",
+        "count": 2
+      },
+      {
+        "date": "2026-11-23",
+        "count": 4
+      },
+      {
+        "date": "2026-11-24",
+        "count": 4
+      },
+      {
+        "date": "2026-11-25",
+        "count": 3
+      },
+      {
+        "date": "2026-11-26",
+        "count": 2
+      },
+      {
+        "date": "2026-11-27",
+        "count": 4
+      },
+      {
+        "date": "2026-11-28",
+        "count": 3
+      },
+      {
+        "date": "2026-11-29",
+        "count": 4
+      },
+      {
+        "date": "2026-11-30",
+        "count": 2
+      },
+      {
+        "date": "2026-12-01",
+        "count": 3
+      },
+      {
+        "date": "2026-12-02",
+        "count": 2
+      },
+      {
+        "date": "2026-12-03",
+        "count": 2
+      },
+      {
+        "date": "2026-12-04",
+        "count": 2
+      },
+      {
+        "date": "2026-12-05",
+        "count": 2
+      },
+      {
+        "date": "2026-12-06",
+        "count": 1
+      },
+      {
+        "date": "2026-12-07",
+        "count": 3
+      },
+      {
+        "date": "2026-12-08",
+        "count": 4
+      },
+      {
+        "date": "2026-12-09",
+        "count": 2
+      },
+      {
+        "date": "2026-12-10",
+        "count": 2
+      },
+      {
+        "date": "2026-12-11",
+        "count": 3
+      },
+      {
+        "date": "2026-12-12",
+        "count": 2
+      },
+      {
+        "date": "2026-12-13",
+        "count": 2
+      },
+      {
+        "date": "2026-12-14",
+        "count": 3
+      },
+      {
+        "date": "2026-12-15",
+        "count": 1
+      },
+      {
+        "date": "2026-12-16",
+        "count": 3
+      },
+      {
+        "date": "2026-12-17",
+        "count": 4
+      },
+      {
+        "date": "2026-12-18",
+        "count": 2
+      },
+      {
+        "date": "2026-12-19",
+        "count": 0
+      },
+      {
+        "date": "2026-12-20",
+        "count": 1
+      },
+      {
+        "date": "2026-12-21",
+        "count": 4
+      }
+    ]
+  },
+  "codingRhythm": {
+    "sampleSize": 92,
+    "peakPeriod": "afternoon",
+    "persona": "Ritmo Vespertino",
+    "peakWeekday": "Segunda",
+    "periods": [
+      {
+        "id": "morning",
+        "label": "Manhã",
+        "range": "06h–11h",
+        "count": 35,
+        "percent": 38
+      },
+      {
+        "id": "afternoon",
+        "label": "Tarde",
+        "range": "12h–17h",
+        "count": 52,
+        "percent": 56.5
+      },
+      {
+        "id": "evening",
+        "label": "Noite",
+        "range": "18h–23h",
+        "count": 5,
+        "percent": 5.4
+      },
+      {
+        "id": "lateNight",
+        "label": "Madrugada",
+        "range": "00h–05h",
+        "count": 0,
+        "percent": 0
+      }
+    ],
+    "weekdays": [
+      {
+        "id": "sun",
+        "short": "Dom",
+        "label": "Domingo",
+        "count": 8,
+        "percent": 8.7
+      },
+      {
+        "id": "mon",
+        "short": "Seg",
+        "label": "Segunda",
+        "count": 27,
+        "percent": 29.3
+      },
+      {
+        "id": "tue",
+        "short": "Ter",
+        "label": "Terça",
+        "count": 6,
+        "percent": 6.5
+      },
+      {
+        "id": "wed",
+        "short": "Qua",
+        "label": "Quarta",
+        "count": 10,
+        "percent": 10.9
+      },
+      {
+        "id": "thu",
+        "short": "Qui",
+        "label": "Quinta",
+        "count": 16,
+        "percent": 17.4
+      },
+      {
+        "id": "fri",
+        "short": "Sex",
+        "label": "Sexta",
+        "count": 20,
+        "percent": 21.7
+      },
+      {
+        "id": "sat",
+        "short": "Sáb",
+        "label": "Sábado",
+        "count": 5,
+        "percent": 5.4
+      }
+    ]
+  },
+  "currentFocus": {
+    "repoName": "Finance-OS",
+    "title": "Finance OS",
+    "icon": "💰",
+    "repoUrl": "https://github.com/Finance-SOS/Finance-OS",
+    "technologies": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Express",
+      "MongoDB"
+    ],
+    "commitCountInWindow": 48,
+    "windowDays": 14,
+    "homepage": "https://www.osfinance.com.br/",
+    "deployStatus": "online",
+    "latestCommit": {
+      "sha": "9b112ac",
+      "message": "feat: add GitHub Actions workflow to build and publish Android APKs",
+      "date": "21/12/2026",
+      "url": "https://github.com/Finance-SOS/Finance-OS/commit/9b112ac72a8fcbdffd57e357f9b6bd454d3bd4b8"
+    }
+  },
+  "featuredProjects": [
+    {
+      "slug": "rafaelmm16.github.io",
+      "name": "rafaelmm16.github.io",
+      "fullName": "rafaelmm16/rafaelmm16.github.io",
+      "icon": "🌐",
+      "title": "Portfólio Pessoal",
+      "pinned": true,
+      "description": "Portfólio interativo apresentando minha trajetória profissional, formação, certificações e vitrine integrada ao GitHub.",
+      "technologies": [
+        "Next.js",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "repoUrl": "https://github.com/rafaelmm16/rafaelmm16.github.io",
+      "homepage": "https://rafaelmm16.github.io/",
+      "deployStatus": "online",
+      "pushedAt": "2026-12-21T15:35:40Z"
+    },
+    {
+      "slug": "finance-os",
+      "name": "Finance-OS",
+      "fullName": "Finance-SOS/Finance-OS",
+      "icon": "💰",
+      "title": "Finance OS",
+      "pinned": false,
+      "description": "Plataforma full-stack de gestão financeira pessoal com dashboard de receitas e despesas, metas, relatórios e empacotamento Android.",
+      "technologies": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "Express",
+        "MongoDB"
+      ],
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "repoUrl": "https://github.com/Finance-SOS/Finance-OS",
+      "homepage": "https://www.osfinance.com.br/",
+      "deployStatus": "online",
+      "pushedAt": "2026-12-21T17:43:03Z"
+    },
+    {
+      "slug": "nightfall-survivors",
+      "name": "Nightfall-Survivors",
+      "fullName": "rafaelmm16/Nightfall-Survivors",
+      "icon": "🌙",
+      "title": "Nightfall Survivors",
+      "pinned": false,
+      "description": "Jogo roguelite de sobrevivência gótica (estilo Vampire Survivors) com 12 caçadores, 6 mapas procedurais, co-op local, gamepad/APK Android e trilha multi-camada.",
+      "technologies": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "PixiJS",
+        "Zustand"
+      ],
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "repoUrl": "https://github.com/rafaelmm16/Nightfall-Survivors",
+      "homepage": "https://rafaelmm16.github.io/Nightfall-Survivors/",
+      "deployStatus": "online",
+      "pushedAt": "2026-12-17T13:05:08Z"
+    },
+    {
+      "slug": "college",
+      "name": "College",
+      "fullName": "rafaelmm16/College",
+      "icon": "🎓",
+      "title": "College",
+      "pinned": false,
+      "description": "Monorepositório e vitrine interativa reunindo os códigos e projetos de 19 disciplinas da graduação em Sistemas de Informação (como SGBus, Recicla Capixaba e Delivery Web App).",
+      "technologies": [
+        "Next.js",
+        "TypeScript",
+        "Tailwind CSS",
+        "C",
+        "Python"
+      ],
+      "language": "C",
+      "stars": 0,
+      "forks": 0,
+      "repoUrl": "https://github.com/rafaelmm16/College",
+      "homepage": "https://rafaelmm16.github.io/College/",
+      "deployStatus": "online",
+      "pushedAt": "2026-12-14T17:47:24Z"
+    },
+    {
+      "slug": "go-lang",
+      "name": "Go-Lang",
+      "fullName": "rafaelmm16/Go-Lang",
+      "icon": "🐹",
+      "title": "Go Lang",
+      "pinned": false,
+      "description": "Repositório progressivo de estudos em Go: fundamentos, structs, ponteiros, interfaces, consumo de APIs REST, arquitetura modular e jogo clicker interativo em terminal (TUI).",
+      "technologies": [
+        "Go",
+        "REST API",
+        "TUI"
+      ],
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "repoUrl": "https://github.com/rafaelmm16/Go-Lang",
+      "homepage": "https://rafaelmm16.github.io/Go-Lang/",
+      "deployStatus": "online",
+      "pushedAt": "2026-12-11T15:31:25Z"
+    },
+    {
+      "slug": "clicker-project",
+      "name": "Clicker-Project",
+      "fullName": "rafaelmm16/Clicker-Project",
+      "icon": "💻",
+      "title": "Clicker Project",
+      "pinned": false,
+      "description": "Jogo clicker em duas versões no mesmo repositório: versão web com estética Retro Terminal/Cyberpunk (upgrades, prestígio e conquistas) e versão original de terminal em C.",
+      "technologies": [
+        "Next.js",
+        "TypeScript",
+        "Tailwind CSS",
+        "C"
+      ],
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "repoUrl": "https://github.com/rafaelmm16/Clicker-Project",
+      "homepage": "https://rafaelmm16.github.io/Clicker-Project/",
+      "deployStatus": "online",
+      "pushedAt": "2026-12-11T12:54:54Z"
+    },
+    {
+      "slug": "infradesk",
+      "name": "InfraDesk",
+      "fullName": "rafaelmm16/InfraDesk",
+      "icon": "🛠️",
+      "title": "InfraDesk",
+      "pinned": false,
+      "description": "Plataforma full-stack de inventário integrado ao Active Directory (CMDB), telemetria/ociosidade de estações e gestão de chamados com SLA, JWT, RBAC e auditoria.",
+      "technologies": [
+        "Next.js",
+        "TypeScript",
+        "Fastify",
+        "SQLite",
+        "PowerShell"
+      ],
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "repoUrl": "https://github.com/rafaelmm16/InfraDesk",
+      "homepage": "https://rafaelmm16.github.io/InfraDesk/",
+      "deployStatus": "online",
+      "pushedAt": "2026-12-08T19:25:31Z"
+    }
+  ],
+  "recentActivity": [
+    {
+      "date": "21/12/2026",
+      "timestamp": 1797874977000,
+      "action": "📝 Commit",
+      "repoName": "Finance-OS",
+      "repoUrl": "https://github.com/Finance-SOS/Finance-OS"
+    },
+    {
+      "date": "21/12/2026",
+      "timestamp": 1797874782000,
+      "action": "📝 Commit",
+      "repoName": "Finance-OS",
+      "repoUrl": "https://github.com/Finance-SOS/Finance-OS"
+    },
+    {
+      "date": "21/12/2026",
+      "timestamp": 1797867339000,
+      "action": "📝 Commit",
+      "repoName": "rafaelmm16.github.io",
+      "repoUrl": "https://github.com/rafaelmm16/rafaelmm16.github.io"
+    },
+    {
+      "date": "21/12/2026",
+      "timestamp": 1797860788000,
+      "action": "📝 Commit",
+      "repoName": "rafaelmm16.github.io",
+      "repoUrl": "https://github.com/rafaelmm16/rafaelmm16.github.io"
+    },
+    {
+      "date": "18/12/2026",
+      "timestamp": 1797617811000,
+      "action": "📝 Commit",
+      "repoName": "Finance-OS-LP",
+      "repoUrl": "https://github.com/Finance-SOS/Finance-OS-LP"
+    },
+    {
+      "date": "17/12/2026",
+      "timestamp": 1797512572000,
+      "action": "📝 Commit",
+      "repoName": "Nightfall-Survivors",
+      "repoUrl": "https://github.com/rafaelmm16/Nightfall-Survivors"
+    }
+  ]
+}

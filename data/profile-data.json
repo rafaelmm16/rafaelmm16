@@ -11,7 +11,7 @@
     "createdAt": "2018-06-02T16:50:44Z"
   },
   "stats": {
-    "totalCommits": 669,
+    "totalCommits": 680,
     "publicRepos": 12,
     "ownRepos": 11,
     "totalPRs": 6,
@@ -20,38 +20,38 @@
     "topLanguages": [
       {
         "name": "TypeScript",
-        "percent": 29.31,
+        "percent": 29.35,
         "reposCount": 8
       },
       {
         "name": "Python",
-        "percent": 20.57,
+        "percent": 20.55,
         "reposCount": 2
       },
       {
         "name": "C",
-        "percent": 17.67,
+        "percent": 17.65,
         "reposCount": 2
       },
       {
         "name": "JavaScript",
-        "percent": 11.68,
+        "percent": 11.72,
         "reposCount": 9
       },
       {
         "name": "C++",
-        "percent": 10.88,
+        "percent": 10.86,
         "reposCount": 1
       },
       {
         "name": "CSS",
-        "percent": 9.89,
+        "percent": 9.87,
         "reposCount": 7
       }
     ]
   },
   "streak": {
-    "totalContributions": 846,
+    "totalContributions": 857,
     "totalRange": "2 jun. 2018 – Presente",
     "currentStreak": 3,
     "currentRange": "20 dez. – 22 dez. 2026",
@@ -177,12 +177,12 @@
       },
       {
         "date": "2026-12-22",
-        "count": 1
+        "count": 12
       }
     ]
   },
   "codingRhythm": {
-    "sampleSize": 93,
+    "sampleSize": 95,
     "peakPeriod": "afternoon",
     "persona": "Ritmo Vespertino",
     "peakWeekday": "Segunda",
@@ -191,22 +191,22 @@
         "id": "morning",
         "label": "Manhã",
         "range": "06h–11h",
-        "count": 33,
-        "percent": 35.5
+        "count": 34,
+        "percent": 35.8
       },
       {
         "id": "afternoon",
         "label": "Tarde",
         "range": "12h–17h",
-        "count": 54,
-        "percent": 58.1
+        "count": 55,
+        "percent": 57.9
       },
       {
         "id": "evening",
         "label": "Noite",
         "range": "18h–23h",
         "count": 6,
-        "percent": 6.5
+        "percent": 6.3
       },
       {
         "id": "lateNight",
@@ -222,49 +222,49 @@
         "short": "Dom",
         "label": "Domingo",
         "count": 8,
-        "percent": 8.6
+        "percent": 8.4
       },
       {
         "id": "mon",
         "short": "Seg",
         "label": "Segunda",
         "count": 31,
-        "percent": 33.3
+        "percent": 32.6
       },
       {
         "id": "tue",
         "short": "Ter",
         "label": "Terça",
-        "count": 3,
-        "percent": 3.2
+        "count": 13,
+        "percent": 13.7
       },
       {
         "id": "wed",
         "short": "Qua",
         "label": "Quarta",
-        "count": 10,
-        "percent": 10.8
+        "count": 6,
+        "percent": 6.3
       },
       {
         "id": "thu",
         "short": "Qui",
         "label": "Quinta",
-        "count": 16,
-        "percent": 17.2
+        "count": 12,
+        "percent": 12.6
       },
       {
         "id": "fri",
         "short": "Sex",
         "label": "Sexta",
         "count": 20,
-        "percent": 21.5
+        "percent": 21.1
       },
       {
         "id": "sat",
         "short": "Sáb",
         "label": "Sábado",
         "count": 5,
-        "percent": 5.4
+        "percent": 5.3
       }
     ]
   },
@@ -280,7 +280,7 @@
       "Express",
       "MongoDB"
     ],
-    "commitCountInWindow": 45,
+    "commitCountInWindow": 44,
     "windowDays": 14,
     "homepage": "https://www.osfinance.com.br/",
     "deployStatus": "online",
@@ -311,7 +311,31 @@
       "repoUrl": "https://github.com/rafaelmm16/rafaelmm16.github.io",
       "homepage": "https://rafaelmm16.github.io/",
       "deployStatus": "online",
-      "pushedAt": "2026-12-22T00:42:43Z"
+      "pushedAt": "2026-12-22T14:11:58Z"
+    },
+    {
+      "slug": "florescer",
+      "name": "Florescer",
+      "fullName": "rafaelmm16/Florescer",
+      "icon": "📱",
+      "title": "Florescer",
+      "pinned": false,
+      "description": "Aplicativo mobile offline-first para controle de hábitos diários com streaks, heatmap de constância estilo GitHub, notificações locais e sincronização em nuvem.",
+      "technologies": [
+        "React Native",
+        "Expo",
+        "TypeScript",
+        "Zustand",
+        "Node.js",
+        "MongoDB"
+      ],
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "repoUrl": "https://github.com/rafaelmm16/Florescer",
+      "homepage": null,
+      "deployStatus": null,
+      "pushedAt": "2026-12-22T19:07:49Z"
     },
     {
       "slug": "web-development",
@@ -425,69 +449,47 @@
       "homepage": "https://rafaelmm16.github.io/Go-Lang/",
       "deployStatus": "online",
       "pushedAt": "2026-12-11T15:31:25Z"
-    },
-    {
-      "slug": "clicker-project",
-      "name": "Clicker-Project",
-      "fullName": "rafaelmm16/Clicker-Project",
-      "icon": "💻",
-      "title": "Clicker Project",
-      "pinned": false,
-      "description": "Jogo clicker em duas versões no mesmo repositório: versão web com estética Retro Terminal/Cyberpunk (upgrades, prestígio e conquistas) e versão original de terminal em C.",
-      "technologies": [
-        "Next.js",
-        "TypeScript",
-        "Tailwind CSS",
-        "C"
-      ],
-      "language": "TypeScript",
-      "stars": 0,
-      "forks": 0,
-      "repoUrl": "https://github.com/rafaelmm16/Clicker-Project",
-      "homepage": "https://rafaelmm16.github.io/Clicker-Project/",
-      "deployStatus": "online",
-      "pushedAt": "2026-12-11T12:54:54Z"
     }
   ],
   "recentActivity": [
     {
-      "date": "21/12/2026",
-      "timestamp": 1797900163000,
+      "date": "22/12/2026",
+      "timestamp": 1797966461000,
+      "action": "📝 Commit",
+      "repoName": "Florescer",
+      "repoUrl": "https://github.com/rafaelmm16/Florescer"
+    },
+    {
+      "date": "22/12/2026",
+      "timestamp": 1797965532000,
+      "action": "📝 Commit",
+      "repoName": "Florescer",
+      "repoUrl": "https://github.com/rafaelmm16/Florescer"
+    },
+    {
+      "date": "22/12/2026",
+      "timestamp": 1797948717000,
       "action": "📝 Commit",
       "repoName": "rafaelmm16.github.io",
       "repoUrl": "https://github.com/rafaelmm16/rafaelmm16.github.io"
     },
     {
-      "date": "21/12/2026",
-      "timestamp": 1797884479000,
+      "date": "22/12/2026",
+      "timestamp": 1797943600000,
       "action": "📝 Commit",
-      "repoName": "Web-Development",
-      "repoUrl": "https://github.com/rafaelmm16/Web-Development"
+      "repoName": "Finance-OS-LP",
+      "repoUrl": "https://github.com/Finance-SOS/Finance-OS-LP"
+    },
+    {
+      "date": "22/12/2026",
+      "timestamp": 1797943230000,
+      "action": "📝 Commit",
+      "repoName": "Finance-OS-LP",
+      "repoUrl": "https://github.com/Finance-SOS/Finance-OS-LP"
     },
     {
       "date": "21/12/2026",
-      "timestamp": 1797883488000,
-      "action": "📝 Commit",
-      "repoName": "Web-Development",
-      "repoUrl": "https://github.com/rafaelmm16/Web-Development"
-    },
-    {
-      "date": "21/12/2026",
-      "timestamp": 1797874977000,
-      "action": "📝 Commit",
-      "repoName": "Finance-OS",
-      "repoUrl": "https://github.com/Finance-SOS/Finance-OS"
-    },
-    {
-      "date": "21/12/2026",
-      "timestamp": 1797874782000,
-      "action": "📝 Commit",
-      "repoName": "Finance-OS",
-      "repoUrl": "https://github.com/Finance-SOS/Finance-OS"
-    },
-    {
-      "date": "21/12/2026",
-      "timestamp": 1797867339000,
+      "timestamp": 1797900163000,
       "action": "📝 Commit",
       "repoName": "rafaelmm16.github.io",
       "repoUrl": "https://github.com/rafaelmm16/rafaelmm16.github.io"

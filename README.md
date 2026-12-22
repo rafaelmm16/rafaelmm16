@@ -44,7 +44,7 @@ Sou **Técnico em Informática** e formando em **Sistemas de Informação (FAESA
 - 🌐 Explore meu portfólio completo, currículo e projetos em [**rafaelmm16.github.io**](https://rafaelmm16.github.io/)
 
 <!-- CURRENT_FOCUS:START -->
-> **🎯 Foco Atual:** 💰 [**Finance OS**](https://github.com/Finance-SOS/Finance-OS) _(46 commits nos últimos 14 dias)_ — `React` `TypeScript` `Tailwind CSS` `Express` `MongoDB`
+> **🎯 Foco Atual:** 💰 [**Finance OS**](https://github.com/Finance-SOS/Finance-OS) _(45 commits nos últimos 14 dias)_ — `React` `TypeScript` `Tailwind CSS` `Express` `MongoDB`
 >
 > Último commit em `21/12/2026`: [`9b112ac`](https://github.com/Finance-SOS/Finance-OS/commit/9b112ac72a8fcbdffd57e357f9b6bd454d3bd4b8) — feat: add GitHub Actions workflow to build and publish Android APKs &bull; 🟢 [Ver Deploy](https://www.osfinance.com.br/)
 <!-- CURRENT_FOCUS:END -->
@@ -152,12 +152,12 @@ Sou **Técnico em Informática** e formando em **Sistemas de Informação (FAESA
 <!-- ACTIVITY:START -->
 | Data | Ação | Repositório | Detalhes |
 | :---: | :--- | :--- | :--- |
+| `21/12/2026` | 📝 Commit | [**Portfólio Pessoal**](https://github.com/rafaelmm16/rafaelmm16.github.io) | [`239950e`](https://github.com/rafaelmm16/rafaelmm16.github.io/commit/239950ebdb6a83c1208da5aaf2f0336071d58534) — chore: sync GitHub portfolio data (2026-12-22T00:42:42Z) |
 | `21/12/2026` | 📝 Commit | [**Web Development**](https://github.com/rafaelmm16/Web-Development) | [`d73ed6b`](https://github.com/rafaelmm16/Web-Development/commit/d73ed6bb840fb34b49d61b07f7503a69b68256b9) — feat: add new components, landing pages, login layouts, and project ass… |
 | `21/12/2026` | 📝 Commit | [**Web Development**](https://github.com/rafaelmm16/Web-Development) | [`bbd1d4f`](https://github.com/rafaelmm16/Web-Development/commit/bbd1d4f9a990a72db75fbea9489921063cdce73e) — feat: add stylesheet for animated flowers site |
 | `21/12/2026` | 📝 Commit | [**Finance OS**](https://github.com/Finance-SOS/Finance-OS) | [`9b112ac`](https://github.com/Finance-SOS/Finance-OS/commit/9b112ac72a8fcbdffd57e357f9b6bd454d3bd4b8) — feat: add GitHub Actions workflow to build and publish Android APKs |
 | `21/12/2026` | 📝 Commit | [**Finance OS**](https://github.com/Finance-SOS/Finance-OS) | [`46610b2`](https://github.com/Finance-SOS/Finance-OS/commit/46610b2c615485097fe71e4b737f493b09bc9b18) — feat: add GitHub Actions workflow to build and publish Android APK |
 | `21/12/2026` | 📝 Commit | [**Portfólio Pessoal**](https://github.com/rafaelmm16/rafaelmm16.github.io) | [`65242d5`](https://github.com/rafaelmm16/rafaelmm16.github.io/commit/65242d584fe53038d5020ea0239c9d6345984e8a) — chore: sync GitHub portfolio data (2026-12-21T15:35:39Z) |
-| `21/12/2026` | 📝 Commit | [**Portfólio Pessoal**](https://github.com/rafaelmm16/rafaelmm16.github.io) | [`2a4b940`](https://github.com/rafaelmm16/rafaelmm16.github.io/commit/2a4b9407f297a8d8463c9fe3ffa4d2dde365df4e) — chore: sync GitHub portfolio data (2026-12-21T13:46:28Z) |
 <!-- ACTIVITY:END -->
 
 ---
@@ -184,6 +184,6 @@ Seja para trocar ideias sobre desenvolvimento, infraestrutura, discutir novos pr
 
 <!-- LAST_UPDATED:START -->
 <p align="center">
-  <sub>🤖 Atualizado automaticamente via GitHub Actions &bull; Última sincronização: <strong>21/12/2026 às 18:08 BRT</strong></sub>
+  <sub>🤖 Atualizado automaticamente via GitHub Actions &bull; Última sincronização: <strong>21/12/2026 às 23:42 BRT</strong></sub>
 </p>
 <!-- LAST_UPDATED:END -->

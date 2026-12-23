@@ -11,7 +11,7 @@
     "createdAt": "2018-06-02T16:50:44Z"
   },
   "stats": {
-    "totalCommits": 681,
+    "totalCommits": 690,
     "publicRepos": 12,
     "ownRepos": 11,
     "totalPRs": 6,
@@ -20,41 +20,41 @@
     "topLanguages": [
       {
         "name": "TypeScript",
-        "percent": 29.35,
+        "percent": 28.93,
         "reposCount": 8
       },
       {
         "name": "Python",
-        "percent": 20.55,
+        "percent": 20.23,
         "reposCount": 2
       },
       {
         "name": "C",
-        "percent": 17.65,
+        "percent": 17.38,
         "reposCount": 2
       },
       {
         "name": "JavaScript",
-        "percent": 11.72,
+        "percent": 12.68,
         "reposCount": 9
       },
       {
         "name": "C++",
-        "percent": 10.86,
+        "percent": 10.7,
         "reposCount": 1
       },
       {
         "name": "CSS",
-        "percent": 9.87,
+        "percent": 10.08,
         "reposCount": 7
       }
     ]
   },
   "streak": {
-    "totalContributions": 858,
+    "totalContributions": 867,
     "totalRange": "2 jun. 2018 – Presente",
-    "currentStreak": 3,
-    "currentRange": "20 dez. – 22 dez. 2026",
+    "currentStreak": 4,
+    "currentRange": "20 dez. – 23 dez. 2026",
     "longestStreak": 28,
     "longestRange": "21 nov. – 18 dez. 2026",
     "exactDailyCounts": true,
@@ -177,7 +177,7 @@
       },
       {
         "date": "2026-12-23",
-        "count": 0
+        "count": 9
       }
     ]
   },
@@ -191,15 +191,15 @@
         "id": "morning",
         "label": "Manhã",
         "range": "06h–11h",
-        "count": 34,
-        "percent": 35.8
+        "count": 36,
+        "percent": 37.9
       },
       {
         "id": "afternoon",
         "label": "Tarde",
         "range": "12h–17h",
-        "count": 54,
-        "percent": 56.8
+        "count": 52,
+        "percent": 54.7
       },
       {
         "id": "evening",
@@ -242,8 +242,8 @@
         "id": "wed",
         "short": "Qua",
         "label": "Quarta",
-        "count": 6,
-        "percent": 6.3
+        "count": 15,
+        "percent": 15.8
       },
       {
         "id": "thu",
@@ -256,8 +256,8 @@
         "id": "fri",
         "short": "Sex",
         "label": "Sexta",
-        "count": 20,
-        "percent": 21.1
+        "count": 11,
+        "percent": 11.6
       },
       {
         "id": "sat",
@@ -280,7 +280,7 @@
       "Express",
       "MongoDB"
     ],
-    "commitCountInWindow": 44,
+    "commitCountInWindow": 41,
     "windowDays": 14,
     "homepage": "https://www.osfinance.com.br/",
     "deployStatus": "online",
@@ -311,7 +311,74 @@
       "repoUrl": "https://github.com/rafaelmm16/rafaelmm16.github.io",
       "homepage": "https://rafaelmm16.github.io/",
       "deployStatus": "online",
-      "pushedAt": "2026-12-22T23:13:19Z"
+      "pushedAt": "2026-12-23T13:56:09Z"
+    },
+    {
+      "slug": "go-lang",
+      "name": "Go-Lang",
+      "fullName": "rafaelmm16/Go-Lang",
+      "icon": "🐹",
+      "title": "Go Lang",
+      "pinned": false,
+      "description": "Repositório progressivo de estudos em Go: fundamentos, structs, ponteiros, interfaces, consumo de APIs REST, arquitetura modular e jogo clicker interativo em terminal (TUI).",
+      "technologies": [
+        "Go",
+        "REST API",
+        "TUI"
+      ],
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "repoUrl": "https://github.com/rafaelmm16/Go-Lang",
+      "homepage": "https://rafaelmm16.github.io/Go-Lang/",
+      "deployStatus": "online",
+      "pushedAt": "2026-12-23T18:06:23Z"
+    },
+    {
+      "slug": "web-development",
+      "name": "Web-Development",
+      "fullName": "rafaelmm16/Web-Development",
+      "icon": "🎨",
+      "title": "Web Development",
+      "pinned": false,
+      "description": "Diretório interativo com 22 projetos front-end: clones de interfaces (Netflix, YouTube, Pinterest, Apple), landing pages, telas de login, componentes UI e laboratórios JS.",
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Tailwind CSS",
+        "Bootstrap"
+      ],
+      "language": "HTML",
+      "stars": 0,
+      "forks": 0,
+      "repoUrl": "https://github.com/rafaelmm16/Web-Development",
+      "homepage": "https://rafaelmm16.github.io/Web-Development/",
+      "deployStatus": "online",
+      "pushedAt": "2026-12-23T16:59:16Z"
+    },
+    {
+      "slug": "nightfall-survivors",
+      "name": "Nightfall-Survivors",
+      "fullName": "rafaelmm16/Nightfall-Survivors",
+      "icon": "🌙",
+      "title": "Nightfall Survivors",
+      "pinned": false,
+      "description": "Jogo roguelite de sobrevivência gótica (estilo Vampire Survivors) com 12 caçadores, 6 mapas procedurais, co-op local, gamepad/APK Android e trilha multi-camada.",
+      "technologies": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "PixiJS",
+        "Zustand"
+      ],
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "repoUrl": "https://github.com/rafaelmm16/Nightfall-Survivors",
+      "homepage": "https://rafaelmm16.github.io/Nightfall-Survivors/",
+      "deployStatus": "online",
+      "pushedAt": "2026-12-23T12:55:34Z"
     },
     {
       "slug": "finance-os",
@@ -361,52 +428,6 @@
       "pushedAt": "2026-12-22T19:25:10Z"
     },
     {
-      "slug": "web-development",
-      "name": "Web-Development",
-      "fullName": "rafaelmm16/Web-Development",
-      "icon": "🎨",
-      "title": "Web Development",
-      "pinned": false,
-      "description": "Diretório interativo com 22 projetos front-end: clones de interfaces (Netflix, YouTube, Pinterest, Apple), landing pages, telas de login, componentes UI e laboratórios JS.",
-      "technologies": [
-        "HTML5",
-        "CSS3",
-        "JavaScript",
-        "Tailwind CSS",
-        "Bootstrap"
-      ],
-      "language": "HTML",
-      "stars": 0,
-      "forks": 0,
-      "repoUrl": "https://github.com/rafaelmm16/Web-Development",
-      "homepage": "https://rafaelmm16.github.io/Web-Development/",
-      "deployStatus": "online",
-      "pushedAt": "2026-12-21T20:21:25Z"
-    },
-    {
-      "slug": "nightfall-survivors",
-      "name": "Nightfall-Survivors",
-      "fullName": "rafaelmm16/Nightfall-Survivors",
-      "icon": "🌙",
-      "title": "Nightfall Survivors",
-      "pinned": false,
-      "description": "Jogo roguelite de sobrevivência gótica (estilo Vampire Survivors) com 12 caçadores, 6 mapas procedurais, co-op local, gamepad/APK Android e trilha multi-camada.",
-      "technologies": [
-        "Next.js",
-        "React",
-        "TypeScript",
-        "PixiJS",
-        "Zustand"
-      ],
-      "language": "TypeScript",
-      "stars": 0,
-      "forks": 0,
-      "repoUrl": "https://github.com/rafaelmm16/Nightfall-Survivors",
-      "homepage": "https://rafaelmm16.github.io/Nightfall-Survivors/",
-      "deployStatus": "online",
-      "pushedAt": "2026-12-17T13:05:08Z"
-    },
-    {
       "slug": "college",
       "name": "College",
       "fullName": "rafaelmm16/College",
@@ -428,71 +449,50 @@
       "homepage": "https://rafaelmm16.github.io/College/",
       "deployStatus": "online",
       "pushedAt": "2026-12-14T17:47:24Z"
-    },
-    {
-      "slug": "go-lang",
-      "name": "Go-Lang",
-      "fullName": "rafaelmm16/Go-Lang",
-      "icon": "🐹",
-      "title": "Go Lang",
-      "pinned": false,
-      "description": "Repositório progressivo de estudos em Go: fundamentos, structs, ponteiros, interfaces, consumo de APIs REST, arquitetura modular e jogo clicker interativo em terminal (TUI).",
-      "technologies": [
-        "Go",
-        "REST API",
-        "TUI"
-      ],
-      "language": "JavaScript",
-      "stars": 0,
-      "forks": 0,
-      "repoUrl": "https://github.com/rafaelmm16/Go-Lang",
-      "homepage": "https://rafaelmm16.github.io/Go-Lang/",
-      "deployStatus": "online",
-      "pushedAt": "2026-12-11T15:31:25Z"
     }
   ],
   "recentActivity": [
     {
-      "date": "22/12/2026",
-      "timestamp": 1797981198000,
+      "date": "23/12/2026",
+      "timestamp": 1798049178000,
+      "action": "📝 Commit",
+      "repoName": "Go-Lang",
+      "repoUrl": "https://github.com/rafaelmm16/Go-Lang"
+    },
+    {
+      "date": "23/12/2026",
+      "timestamp": 1798048604000,
+      "action": "📝 Commit",
+      "repoName": "Go-Lang",
+      "repoUrl": "https://github.com/rafaelmm16/Go-Lang"
+    },
+    {
+      "date": "23/12/2026",
+      "timestamp": 1798045156000,
+      "action": "📝 Commit",
+      "repoName": "Web-Development",
+      "repoUrl": "https://github.com/rafaelmm16/Web-Development"
+    },
+    {
+      "date": "23/12/2026",
+      "timestamp": 1798034167000,
       "action": "📝 Commit",
       "repoName": "rafaelmm16.github.io",
       "repoUrl": "https://github.com/rafaelmm16/rafaelmm16.github.io"
     },
     {
-      "date": "22/12/2026",
-      "timestamp": 1797966461000,
+      "date": "23/12/2026",
+      "timestamp": 1798030404000,
       "action": "📝 Commit",
-      "repoName": "Florescer",
-      "repoUrl": "https://github.com/rafaelmm16/Florescer"
+      "repoName": "Nightfall-Survivors",
+      "repoUrl": "https://github.com/rafaelmm16/Nightfall-Survivors"
     },
     {
-      "date": "22/12/2026",
-      "timestamp": 1797965532000,
+      "date": "23/12/2026",
+      "timestamp": 1798029850000,
       "action": "📝 Commit",
-      "repoName": "Florescer",
-      "repoUrl": "https://github.com/rafaelmm16/Florescer"
-    },
-    {
-      "date": "22/12/2026",
-      "timestamp": 1797948717000,
-      "action": "📝 Commit",
-      "repoName": "rafaelmm16.github.io",
-      "repoUrl": "https://github.com/rafaelmm16/rafaelmm16.github.io"
-    },
-    {
-      "date": "22/12/2026",
-      "timestamp": 1797943600000,
-      "action": "📝 Commit",
-      "repoName": "Finance-OS-LP",
-      "repoUrl": "https://github.com/Finance-SOS/Finance-OS-LP"
-    },
-    {
-      "date": "22/12/2026",
-      "timestamp": 1797943230000,
-      "action": "📝 Commit",
-      "repoName": "Finance-OS-LP",
-      "repoUrl": "https://github.com/Finance-SOS/Finance-OS-LP"
+      "repoName": "Nightfall-Survivors",
+      "repoUrl": "https://github.com/rafaelmm16/Nightfall-Survivors"
     }
   ]
 }

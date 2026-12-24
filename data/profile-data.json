@@ -11,7 +11,7 @@
     "createdAt": "2018-06-02T16:50:44Z"
   },
   "stats": {
-    "totalCommits": 690,
+    "totalCommits": 696,
     "publicRepos": 12,
     "ownRepos": 11,
     "totalPRs": 6,
@@ -51,7 +51,7 @@
     ]
   },
   "streak": {
-    "totalContributions": 867,
+    "totalContributions": 873,
     "totalRange": "2 jun. 2018 – Presente",
     "currentStreak": 4,
     "currentRange": "20 dez. – 23 dez. 2026",
@@ -177,7 +177,7 @@
       },
       {
         "date": "2026-12-23",
-        "count": 9
+        "count": 15
       }
     ]
   },
@@ -198,15 +198,15 @@
         "id": "afternoon",
         "label": "Tarde",
         "range": "12h–17h",
-        "count": 52,
-        "percent": 54.7
+        "count": 55,
+        "percent": 57.9
       },
       {
         "id": "evening",
         "label": "Noite",
         "range": "18h–23h",
-        "count": 7,
-        "percent": 7.4
+        "count": 4,
+        "percent": 4.2
       },
       {
         "id": "lateNight",
@@ -242,8 +242,8 @@
         "id": "wed",
         "short": "Qua",
         "label": "Quarta",
-        "count": 15,
-        "percent": 15.8
+        "count": 21,
+        "percent": 22.1
       },
       {
         "id": "thu",
@@ -256,15 +256,15 @@
         "id": "fri",
         "short": "Sex",
         "label": "Sexta",
-        "count": 11,
-        "percent": 11.6
+        "count": 9,
+        "percent": 9.5
       },
       {
         "id": "sat",
         "short": "Sáb",
         "label": "Sábado",
-        "count": 5,
-        "percent": 5.3
+        "count": 1,
+        "percent": 1.1
       }
     ]
   },
@@ -280,10 +280,10 @@
       "Express",
       "MongoDB"
     ],
-    "commitCountInWindow": 41,
+    "commitCountInWindow": 35,
     "windowDays": 14,
     "homepage": "https://www.osfinance.com.br/",
-    "deployStatus": "online",
+    "deployStatus": null,
     "latestCommit": {
       "sha": "9b112ac",
       "message": "feat: add GitHub Actions workflow to build and publish Android APKs",
@@ -311,121 +311,53 @@
       "repoUrl": "https://github.com/rafaelmm16/rafaelmm16.github.io",
       "homepage": "https://rafaelmm16.github.io/",
       "deployStatus": "online",
-      "pushedAt": "2026-12-23T13:56:09Z"
+      "pushedAt": "2026-12-23T23:05:19Z"
     },
     {
-      "slug": "go-lang",
-      "name": "Go-Lang",
-      "fullName": "rafaelmm16/Go-Lang",
-      "icon": "🐹",
-      "title": "Go Lang",
+      "slug": "rocketseat",
+      "name": "Rocketseat",
+      "fullName": "rafaelmm16/Rocketseat",
+      "icon": "🚀",
+      "title": "Rocketseat Hub",
       "pinned": false,
-      "description": "Repositório progressivo de estudos em Go: fundamentos, structs, ponteiros, interfaces, consumo de APIs REST, arquitetura modular e jogo clicker interativo em terminal (TUI).",
-      "technologies": [
-        "Go",
-        "REST API",
-        "TUI"
-      ],
-      "language": "JavaScript",
-      "stars": 0,
-      "forks": 0,
-      "repoUrl": "https://github.com/rafaelmm16/Go-Lang",
-      "homepage": "https://rafaelmm16.github.io/Go-Lang/",
-      "deployStatus": "online",
-      "pushedAt": "2026-12-23T18:06:23Z"
-    },
-    {
-      "slug": "web-development",
-      "name": "Web-Development",
-      "fullName": "rafaelmm16/Web-Development",
-      "icon": "🎨",
-      "title": "Web Development",
-      "pinned": false,
-      "description": "Diretório interativo com 22 projetos front-end: clones de interfaces (Netflix, YouTube, Pinterest, Apple), landing pages, telas de login, componentes UI e laboratórios JS.",
-      "technologies": [
-        "HTML5",
-        "CSS3",
-        "JavaScript",
-        "Tailwind CSS",
-        "Bootstrap"
-      ],
-      "language": "HTML",
-      "stars": 0,
-      "forks": 0,
-      "repoUrl": "https://github.com/rafaelmm16/Web-Development",
-      "homepage": "https://rafaelmm16.github.io/Web-Development/",
-      "deployStatus": "online",
-      "pushedAt": "2026-12-23T16:59:16Z"
-    },
-    {
-      "slug": "nightfall-survivors",
-      "name": "Nightfall-Survivors",
-      "fullName": "rafaelmm16/Nightfall-Survivors",
-      "icon": "🌙",
-      "title": "Nightfall Survivors",
-      "pinned": false,
-      "description": "Jogo roguelite de sobrevivência gótica (estilo Vampire Survivors) com 12 caçadores, 6 mapas procedurais, co-op local, gamepad/APK Android e trilha multi-camada.",
+      "description": "Monorepositório e portal unificado reunindo 8 projetos de cursos e eventos da Rocketseat (pass.in, Cook App, My Goals, nivo.video, Orders, To-Do List API, Proffy e Ecoleta).",
       "technologies": [
         "Next.js",
-        "React",
         "TypeScript",
-        "PixiJS",
-        "Zustand"
-      ],
-      "language": "TypeScript",
-      "stars": 0,
-      "forks": 0,
-      "repoUrl": "https://github.com/rafaelmm16/Nightfall-Survivors",
-      "homepage": "https://rafaelmm16.github.io/Nightfall-Survivors/",
-      "deployStatus": "online",
-      "pushedAt": "2026-12-23T12:55:34Z"
-    },
-    {
-      "slug": "finance-os",
-      "name": "Finance-OS",
-      "fullName": "Finance-SOS/Finance-OS",
-      "icon": "💰",
-      "title": "Finance OS",
-      "pinned": false,
-      "description": "Plataforma full-stack de gestão financeira pessoal com dashboard de receitas e despesas, metas, relatórios e empacotamento Android.",
-      "technologies": [
-        "React",
-        "TypeScript",
-        "Tailwind CSS",
-        "Express",
-        "MongoDB"
-      ],
-      "language": "TypeScript",
-      "stars": 0,
-      "forks": 0,
-      "repoUrl": "https://github.com/Finance-SOS/Finance-OS",
-      "homepage": "https://www.osfinance.com.br/",
-      "deployStatus": "online",
-      "pushedAt": "2026-12-23T01:03:19Z"
-    },
-    {
-      "slug": "florescer",
-      "name": "Florescer",
-      "fullName": "rafaelmm16/Florescer",
-      "icon": "📱",
-      "title": "Florescer",
-      "pinned": false,
-      "description": "Aplicativo mobile offline-first para controle de hábitos diários com streaks, heatmap de constância estilo GitHub, notificações locais e sincronização em nuvem.",
-      "technologies": [
         "React Native",
-        "Expo",
-        "TypeScript",
-        "Zustand",
         "Node.js",
-        "MongoDB"
+        "Java"
       ],
       "language": "TypeScript",
       "stars": 0,
       "forks": 0,
-      "repoUrl": "https://github.com/rafaelmm16/Florescer",
-      "homepage": null,
-      "deployStatus": null,
-      "pushedAt": "2026-12-22T19:25:10Z"
+      "repoUrl": "https://github.com/rafaelmm16/Rocketseat",
+      "homepage": "https://rafaelmm16.github.io/Rocketseat/",
+      "deployStatus": "online",
+      "pushedAt": "2026-12-23T19:27:45Z"
+    },
+    {
+      "slug": "infradesk",
+      "name": "InfraDesk",
+      "fullName": "rafaelmm16/InfraDesk",
+      "icon": "🛠️",
+      "title": "InfraDesk",
+      "pinned": false,
+      "description": "Plataforma full-stack de inventário integrado ao Active Directory (CMDB), telemetria/ociosidade de estações e gestão de chamados com SLA, JWT, RBAC e auditoria.",
+      "technologies": [
+        "Next.js",
+        "TypeScript",
+        "Fastify",
+        "SQLite",
+        "PowerShell"
+      ],
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "repoUrl": "https://github.com/rafaelmm16/InfraDesk",
+      "homepage": "https://rafaelmm16.github.io/InfraDesk/",
+      "deployStatus": "online",
+      "pushedAt": "2026-12-23T19:23:03Z"
     },
     {
       "slug": "college",
@@ -448,51 +380,118 @@
       "repoUrl": "https://github.com/rafaelmm16/College",
       "homepage": "https://rafaelmm16.github.io/College/",
       "deployStatus": "online",
-      "pushedAt": "2026-12-14T17:47:24Z"
+      "pushedAt": "2026-12-23T19:17:07Z"
+    },
+    {
+      "slug": "nightfall-survivors",
+      "name": "Nightfall-Survivors",
+      "fullName": "rafaelmm16/Nightfall-Survivors",
+      "icon": "🌙",
+      "title": "Nightfall Survivors",
+      "pinned": false,
+      "description": "Jogo roguelite de sobrevivência gótica (estilo Vampire Survivors) com 12 caçadores, 6 mapas procedurais, co-op local, gamepad/APK Android e trilha multi-camada.",
+      "technologies": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "PixiJS",
+        "Zustand"
+      ],
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "repoUrl": "https://github.com/rafaelmm16/Nightfall-Survivors",
+      "homepage": "https://rafaelmm16.github.io/Nightfall-Survivors/",
+      "deployStatus": "online",
+      "pushedAt": "2026-12-23T19:12:52Z"
+    },
+    {
+      "slug": "web-development",
+      "name": "Web-Development",
+      "fullName": "rafaelmm16/Web-Development",
+      "icon": "🎨",
+      "title": "Web Development",
+      "pinned": false,
+      "description": "Diretório interativo com 22 projetos front-end: clones de interfaces (Netflix, YouTube, Pinterest, Apple), landing pages, telas de login, componentes UI e laboratórios JS.",
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Tailwind CSS",
+        "Bootstrap"
+      ],
+      "language": "HTML",
+      "stars": 0,
+      "forks": 0,
+      "repoUrl": "https://github.com/rafaelmm16/Web-Development",
+      "homepage": "https://rafaelmm16.github.io/Web-Development/",
+      "deployStatus": "online",
+      "pushedAt": "2026-12-23T19:07:22Z"
+    },
+    {
+      "slug": "go-lang",
+      "name": "Go-Lang",
+      "fullName": "rafaelmm16/Go-Lang",
+      "icon": "🐹",
+      "title": "Go Lang",
+      "pinned": false,
+      "description": "Repositório progressivo de estudos em Go: fundamentos, structs, ponteiros, interfaces, consumo de APIs REST, arquitetura modular e jogo clicker interativo em terminal (TUI).",
+      "technologies": [
+        "Go",
+        "REST API",
+        "TUI"
+      ],
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "repoUrl": "https://github.com/rafaelmm16/Go-Lang",
+      "homepage": "https://rafaelmm16.github.io/Go-Lang/",
+      "deployStatus": "online",
+      "pushedAt": "2026-12-23T18:06:23Z"
     }
   ],
   "recentActivity": [
     {
       "date": "23/12/2026",
-      "timestamp": 1798049178000,
-      "action": "📝 Commit",
-      "repoName": "Go-Lang",
-      "repoUrl": "https://github.com/rafaelmm16/Go-Lang"
-    },
-    {
-      "date": "23/12/2026",
-      "timestamp": 1798048604000,
-      "action": "📝 Commit",
-      "repoName": "Go-Lang",
-      "repoUrl": "https://github.com/rafaelmm16/Go-Lang"
-    },
-    {
-      "date": "23/12/2026",
-      "timestamp": 1798045156000,
-      "action": "📝 Commit",
-      "repoName": "Web-Development",
-      "repoUrl": "https://github.com/rafaelmm16/Web-Development"
-    },
-    {
-      "date": "23/12/2026",
-      "timestamp": 1798034167000,
+      "timestamp": 1798067118000,
       "action": "📝 Commit",
       "repoName": "rafaelmm16.github.io",
       "repoUrl": "https://github.com/rafaelmm16/rafaelmm16.github.io"
     },
     {
       "date": "23/12/2026",
-      "timestamp": 1798030404000,
+      "timestamp": 1798054059000,
+      "action": "📝 Commit",
+      "repoName": "Rocketseat",
+      "repoUrl": "https://github.com/rafaelmm16/Rocketseat"
+    },
+    {
+      "date": "23/12/2026",
+      "timestamp": 1798053778000,
+      "action": "📝 Commit",
+      "repoName": "InfraDesk",
+      "repoUrl": "https://github.com/rafaelmm16/InfraDesk"
+    },
+    {
+      "date": "23/12/2026",
+      "timestamp": 1798053422000,
+      "action": "📝 Commit",
+      "repoName": "College",
+      "repoUrl": "https://github.com/rafaelmm16/College"
+    },
+    {
+      "date": "23/12/2026",
+      "timestamp": 1798053061000,
       "action": "📝 Commit",
       "repoName": "Nightfall-Survivors",
       "repoUrl": "https://github.com/rafaelmm16/Nightfall-Survivors"
     },
     {
       "date": "23/12/2026",
-      "timestamp": 1798029850000,
+      "timestamp": 1798052837000,
       "action": "📝 Commit",
-      "repoName": "Nightfall-Survivors",
-      "repoUrl": "https://github.com/rafaelmm16/Nightfall-Survivors"
+      "repoName": "Web-Development",
+      "repoUrl": "https://github.com/rafaelmm16/Web-Development"
     }
   ]
 }

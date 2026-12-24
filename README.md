@@ -44,7 +44,7 @@ Sou **Técnico em Informática** e formando em **Sistemas de Informação (FAESA
 - 🌐 Explore meu portfólio completo, currículo e projetos em [**rafaelmm16.github.io**](https://rafaelmm16.github.io/)
 
 <!-- CURRENT_FOCUS:START -->
-> **🎯 Foco Atual:** 💰 [**Finance OS**](https://github.com/Finance-SOS/Finance-OS) _(35 commits nos últimos 14 dias)_ — `React` `TypeScript` `Tailwind CSS` `Express` `MongoDB`
+> **🎯 Foco Atual:** 💰 [**Finance OS**](https://github.com/Finance-SOS/Finance-OS) _(34 commits nos últimos 14 dias)_ — `React` `TypeScript` `Tailwind CSS` `Express` `MongoDB`
 >
 > Último commit em `21/12/2026`: [`9b112ac`](https://github.com/Finance-SOS/Finance-OS/commit/9b112ac72a8fcbdffd57e357f9b6bd454d3bd4b8) — feat: add GitHub Actions workflow to build and publish Android APKs &bull; [Ver Deploy](https://www.osfinance.com.br/)
 <!-- CURRENT_FOCUS:END -->
@@ -152,12 +152,12 @@ Sou **Técnico em Informática** e formando em **Sistemas de Informação (FAESA
 <!-- ACTIVITY:START -->
 | Data | Ação | Repositório | Detalhes |
 | :---: | :--- | :--- | :--- |
+| `24/12/2026` | 📝 Commit | [**Portfólio Pessoal**](https://github.com/rafaelmm16/rafaelmm16.github.io) | [`d41b4b3`](https://github.com/rafaelmm16/rafaelmm16.github.io/commit/d41b4b3200325bd5ed4143fe481c1125c9a485c5) — chore: sync GitHub portfolio data (2026-12-24T13:59:26Z) |
 | `23/12/2026` | 📝 Commit | [**Portfólio Pessoal**](https://github.com/rafaelmm16/rafaelmm16.github.io) | [`61d5866`](https://github.com/rafaelmm16/rafaelmm16.github.io/commit/61d58662a5f680ca4256fbb1f3360ae7ada8d880) — chore: sync GitHub portfolio data (2026-12-23T23:05:18Z) |
 | `23/12/2026` | 📝 Commit | [**Rocketseat Hub**](https://github.com/rafaelmm16/Rocketseat) | [`9d935e3`](https://github.com/rafaelmm16/Rocketseat/commit/9d935e35faa1a9491830c3803d55b777ff261e81) — docs: add project preview image and format site link in README |
 | `23/12/2026` | 📝 Commit | [**InfraDesk**](https://github.com/rafaelmm16/InfraDesk) | [`d7bf011`](https://github.com/rafaelmm16/InfraDesk/commit/d7bf011153fbfbb68268508d3f09ad5a11a7d188) — docs: add live preview screenshot and demo link to README |
 | `23/12/2026` | 📝 Commit | [**College**](https://github.com/rafaelmm16/College) | [`f2a226a`](https://github.com/rafaelmm16/College/commit/f2a226a2fc005a2864677ec7c69021dd09f5917f) — docs: add site preview image and update README with screenshot badge |
 | `23/12/2026` | 📝 Commit | [**Nightfall Survivors**](https://github.com/rafaelmm16/Nightfall-Survivors) | [`4a27514`](https://github.com/rafaelmm16/Nightfall-Survivors/commit/4a27514c4005fbee0ac85340f27c926c1f3074b8) — docs: add game preview image to README |
-| `23/12/2026` | 📝 Commit | [**Web Development**](https://github.com/rafaelmm16/Web-Development) | [`9d07a16`](https://github.com/rafaelmm16/Web-Development/commit/9d07a16954a1b10a96175a2965afcbc878eee257) — docs: add project preview image to readme and file tree |
 <!-- ACTIVITY:END -->
 
 ---
@@ -184,6 +184,6 @@ Seja para trocar ideias sobre desenvolvimento, infraestrutura, discutir novos pr
 
 <!-- LAST_UPDATED:START -->
 <p align="center">
-  <sub>🤖 Atualizado automaticamente via GitHub Actions &bull; Última sincronização: <strong>24/12/2026 às 07:33 BRT</strong></sub>
+  <sub>🤖 Atualizado automaticamente via GitHub Actions &bull; Última sincronização: <strong>24/12/2026 às 15:51 BRT</strong></sub>
 </p>
 <!-- LAST_UPDATED:END -->

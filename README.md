@@ -44,9 +44,9 @@ Sou **Técnico em Informática** e formando em **Sistemas de Informação (FAESA
 - 🌐 Explore meu portfólio completo, currículo e projetos em [**rafaelmm16.github.io**](https://rafaelmm16.github.io/)
 
 <!-- CURRENT_FOCUS:START -->
-> **🎯 Foco Atual:** 💰 [**Finance OS**](https://github.com/Finance-SOS/Finance-OS) _(33 commits nos últimos 14 dias)_ — `React` `TypeScript` `Tailwind CSS` `Express` `MongoDB`
+> **🎯 Foco Atual:** 💰 [**Finance OS**](https://github.com/Finance-SOS/Finance-OS) _(32 commits nos últimos 14 dias)_ — `React` `TypeScript` `Tailwind CSS` `Express` `MongoDB`
 >
-> Último commit em `21/12/2026`: [`9b112ac`](https://github.com/Finance-SOS/Finance-OS/commit/9b112ac72a8fcbdffd57e357f9b6bd454d3bd4b8) — feat: add GitHub Actions workflow to build and publish Android APKs &bull; [Ver Deploy](https://www.osfinance.com.br/)
+> Último commit em `26/12/2026`: [`306089d`](https://github.com/Finance-SOS/Finance-OS/commit/306089ddc8ab3165ab449a10913bcc348c3516a3) — feat: add GitHub Actions workflow for building Android APKs &bull; 🟢 [Ver Deploy](https://www.osfinance.com.br/)
 <!-- CURRENT_FOCUS:END -->
 
 ---
@@ -73,12 +73,12 @@ Sou **Técnico em Informática** e formando em **Sistemas de Informação (FAESA
 | Projeto | Descrição | Tecnologias | Links |
 | :--- | :--- | :--- | :---: |
 | **🌐 Portfólio Pessoal** | Portfólio interativo apresentando minha trajetória profissional, formação, certificações e vitrine integrada ao GitHub. | `Next.js` `TypeScript` `Tailwind CSS` | 🟢 [Deploy](https://rafaelmm16.github.io/) &bull; [Código](https://github.com/rafaelmm16/rafaelmm16.github.io) |
+| **💰 Finance OS** | Plataforma full-stack de gestão financeira pessoal com dashboard de receitas e despesas, metas, relatórios e empacotamento Android. | `React` `TypeScript` `Tailwind CSS` `Express` `MongoDB` | 🟢 [Deploy](https://www.osfinance.com.br/) &bull; [Código](https://github.com/Finance-SOS/Finance-OS) |
+| **🌙 Nightfall Survivors** | Jogo roguelite de sobrevivência gótica (estilo Vampire Survivors) com 12 caçadores, 6 mapas procedurais, co-op local, gamepad/APK Android e trilha multi-camada. | `Next.js` `React` `TypeScript` `PixiJS` `Zustand` | 🟢 [Deploy](https://rafaelmm16.github.io/Nightfall-Survivors/) &bull; [Código](https://github.com/rafaelmm16/Nightfall-Survivors) |
 | **🚀 Rocketseat Hub** | Monorepositório e portal unificado reunindo 8 projetos de cursos e eventos da Rocketseat (pass.in, Cook App, My Goals, nivo.video, Orders, To-Do List API, Proffy e Ecoleta). | `Next.js` `TypeScript` `React Native` `Node.js` `Java` | 🟢 [Deploy](https://rafaelmm16.github.io/Rocketseat/) &bull; [Código](https://github.com/rafaelmm16/Rocketseat) |
 | **🛠️ InfraDesk** | Plataforma full-stack de inventário integrado ao Active Directory (CMDB), telemetria/ociosidade de estações e gestão de chamados com SLA, JWT, RBAC e auditoria. | `Next.js` `TypeScript` `Fastify` `SQLite` `PowerShell` | 🟢 [Deploy](https://rafaelmm16.github.io/InfraDesk/) &bull; [Código](https://github.com/rafaelmm16/InfraDesk) |
 | **🎓 College** | Monorepositório e vitrine interativa reunindo os códigos e projetos de 19 disciplinas da graduação em Sistemas de Informação (como SGBus, Recicla Capixaba e Delivery Web App). | `Next.js` `TypeScript` `Tailwind CSS` `C` `Python` | 🟢 [Deploy](https://rafaelmm16.github.io/College/) &bull; [Código](https://github.com/rafaelmm16/College) |
-| **🌙 Nightfall Survivors** | Jogo roguelite de sobrevivência gótica (estilo Vampire Survivors) com 12 caçadores, 6 mapas procedurais, co-op local, gamepad/APK Android e trilha multi-camada. | `Next.js` `React` `TypeScript` `PixiJS` `Zustand` | 🟢 [Deploy](https://rafaelmm16.github.io/Nightfall-Survivors/) &bull; [Código](https://github.com/rafaelmm16/Nightfall-Survivors) |
 | **🎨 Web Development** | Diretório interativo com 22 projetos front-end: clones de interfaces (Netflix, YouTube, Pinterest, Apple), landing pages, telas de login, componentes UI e laboratórios JS. | `HTML5` `CSS3` `JavaScript` `Tailwind CSS` `Bootstrap` | 🟢 [Deploy](https://rafaelmm16.github.io/Web-Development/) &bull; [Código](https://github.com/rafaelmm16/Web-Development) |
-| **🐹 Go Lang** | Repositório progressivo de estudos em Go: fundamentos, structs, ponteiros, interfaces, consumo de APIs REST, arquitetura modular e jogo clicker interativo em terminal (TUI). | `Go` `REST API` `TUI` | 🟢 [Deploy](https://rafaelmm16.github.io/Go-Lang/) &bull; [Código](https://github.com/rafaelmm16/Go-Lang) |
 <!-- PROJECTS:END -->
 
 ---
@@ -152,12 +152,12 @@ Sou **Técnico em Informática** e formando em **Sistemas de Informação (FAESA
 <!-- ACTIVITY:START -->
 | Data | Ação | Repositório | Detalhes |
 | :---: | :--- | :--- | :--- |
+| `26/12/2026` | 📝 Commit | [**Finance OS**](https://github.com/Finance-SOS/Finance-OS) | [`306089d`](https://github.com/Finance-SOS/Finance-OS/commit/306089ddc8ab3165ab449a10913bcc348c3516a3) — feat: add GitHub Actions workflow for building Android APKs |
+| `26/12/2026` | 📝 Commit | [**Finance OS**](https://github.com/Finance-SOS/Finance-OS) | [`7e2aa72`](https://github.com/Finance-SOS/Finance-OS/commit/7e2aa72b8998e587978995028a21a72d55e5d904) — chore: add es-toolkit override in package.json |
+| `26/12/2026` | 📝 Commit | [**Nightfall Survivors**](https://github.com/rafaelmm16/Nightfall-Survivors) | [`98483cf`](https://github.com/rafaelmm16/Nightfall-Survivors/commit/98483cfddd6f67ee32934acbd7431d7aa77c077e) — feat: expand gameplay systems, maps, weapons, and mobile interface in N… |
+| `26/12/2026` | 📝 Commit | [**Portfólio Pessoal**](https://github.com/rafaelmm16/rafaelmm16.github.io) | [`f01c5e8`](https://github.com/rafaelmm16/rafaelmm16.github.io/commit/f01c5e8507547c111b7de59dbd2ce724a9bb1ba1) — chore: sync GitHub portfolio data (2026-12-26T13:16:47Z) |
+| `26/12/2026` | 📝 Commit | [**Nightfall Survivors**](https://github.com/rafaelmm16/Nightfall-Survivors) | [`e8e8616`](https://github.com/rafaelmm16/Nightfall-Survivors/commit/e8e8616c53fcf71604254fceb7332bc0dddf094b) — feat: add game HUD and core survivors engine components |
 | `25/12/2026` | 📝 Commit | [**Portfólio Pessoal**](https://github.com/rafaelmm16/rafaelmm16.github.io) | [`fad2bee`](https://github.com/rafaelmm16/rafaelmm16.github.io/commit/fad2bee28ee936a901b4fa02ef8084f298553bb5) — chore: sync GitHub portfolio data (2026-12-25T23:00:29Z) |
-| `25/12/2026` | 📝 Commit | [**Portfólio Pessoal**](https://github.com/rafaelmm16/rafaelmm16.github.io) | [`a83566b`](https://github.com/rafaelmm16/rafaelmm16.github.io/commit/a83566b11da1afbe7a4eab8286c2e7b862aaad39) — chore: sync GitHub portfolio data (2026-12-25T13:56:51Z) |
-| `23/12/2026` | 📝 Commit | [**Rocketseat Hub**](https://github.com/rafaelmm16/Rocketseat) | [`9d935e3`](https://github.com/rafaelmm16/Rocketseat/commit/9d935e35faa1a9491830c3803d55b777ff261e81) — docs: add project preview image and format site link in README |
-| `23/12/2026` | 📝 Commit | [**InfraDesk**](https://github.com/rafaelmm16/InfraDesk) | [`d7bf011`](https://github.com/rafaelmm16/InfraDesk/commit/d7bf011153fbfbb68268508d3f09ad5a11a7d188) — docs: add live preview screenshot and demo link to README |
-| `23/12/2026` | 📝 Commit | [**College**](https://github.com/rafaelmm16/College) | [`f2a226a`](https://github.com/rafaelmm16/College/commit/f2a226a2fc005a2864677ec7c69021dd09f5917f) — docs: add site preview image and update README with screenshot badge |
-| `23/12/2026` | 📝 Commit | [**Nightfall Survivors**](https://github.com/rafaelmm16/Nightfall-Survivors) | [`4a27514`](https://github.com/rafaelmm16/Nightfall-Survivors/commit/4a27514c4005fbee0ac85340f27c926c1f3074b8) — docs: add game preview image to README |
 <!-- ACTIVITY:END -->
 
 ---
@@ -184,6 +184,6 @@ Seja para trocar ideias sobre desenvolvimento, infraestrutura, discutir novos pr
 
 <!-- LAST_UPDATED:START -->
 <p align="center">
-  <sub>🤖 Atualizado automaticamente via GitHub Actions &bull; Última sincronização: <strong>26/12/2026 às 07:11 BRT</strong></sub>
+  <sub>🤖 Atualizado automaticamente via GitHub Actions &bull; Última sincronização: <strong>26/12/2026 às 14:42 BRT</strong></sub>
 </p>
 <!-- LAST_UPDATED:END -->

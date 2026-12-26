@@ -152,8 +152,8 @@ Sou **Técnico em Informática** e formando em **Sistemas de Informação (FAESA
 <!-- ACTIVITY:START -->
 | Data | Ação | Repositório | Detalhes |
 | :---: | :--- | :--- | :--- |
+| `25/12/2026` | 📝 Commit | [**Portfólio Pessoal**](https://github.com/rafaelmm16/rafaelmm16.github.io) | [`fad2bee`](https://github.com/rafaelmm16/rafaelmm16.github.io/commit/fad2bee28ee936a901b4fa02ef8084f298553bb5) — chore: sync GitHub portfolio data (2026-12-25T23:00:29Z) |
 | `25/12/2026` | 📝 Commit | [**Portfólio Pessoal**](https://github.com/rafaelmm16/rafaelmm16.github.io) | [`a83566b`](https://github.com/rafaelmm16/rafaelmm16.github.io/commit/a83566b11da1afbe7a4eab8286c2e7b862aaad39) — chore: sync GitHub portfolio data (2026-12-25T13:56:51Z) |
-| `24/12/2026` | 📝 Commit | [**Portfólio Pessoal**](https://github.com/rafaelmm16/rafaelmm16.github.io) | [`0efca4b`](https://github.com/rafaelmm16/rafaelmm16.github.io/commit/0efca4b056aaa4b41268f72f494eab522a5378e9) — chore: sync GitHub portfolio data (2026-12-24T23:00:34Z) |
 | `23/12/2026` | 📝 Commit | [**Rocketseat Hub**](https://github.com/rafaelmm16/Rocketseat) | [`9d935e3`](https://github.com/rafaelmm16/Rocketseat/commit/9d935e35faa1a9491830c3803d55b777ff261e81) — docs: add project preview image and format site link in README |
 | `23/12/2026` | 📝 Commit | [**InfraDesk**](https://github.com/rafaelmm16/InfraDesk) | [`d7bf011`](https://github.com/rafaelmm16/InfraDesk/commit/d7bf011153fbfbb68268508d3f09ad5a11a7d188) — docs: add live preview screenshot and demo link to README |
 | `23/12/2026` | 📝 Commit | [**College**](https://github.com/rafaelmm16/College) | [`f2a226a`](https://github.com/rafaelmm16/College/commit/f2a226a2fc005a2864677ec7c69021dd09f5917f) — docs: add site preview image and update README with screenshot badge |
@@ -184,6 +184,6 @@ Seja para trocar ideias sobre desenvolvimento, infraestrutura, discutir novos pr
 
 <!-- LAST_UPDATED:START -->
 <p align="center">
-  <sub>🤖 Atualizado automaticamente via GitHub Actions &bull; Última sincronização: <strong>25/12/2026 às 15:46 BRT</strong></sub>
+  <sub>🤖 Atualizado automaticamente via GitHub Actions &bull; Última sincronização: <strong>25/12/2026 às 22:16 BRT</strong></sub>
 </p>
 <!-- LAST_UPDATED:END -->

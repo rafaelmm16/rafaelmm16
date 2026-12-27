@@ -5,6 +5,8 @@ import {
   escapeXml,
   formatDateRangeBR,
   formatShortIsoDateBR,
+  getRepoShortTitle,
+  isLowSignalCommitMessage,
   normalizeTechLabel,
   normalizeTechs,
   truncateText,
@@ -12,6 +14,7 @@ import {
 import {
   computeCodingRhythm,
   computeStreakMetrics,
+  selectDiverseActivity,
 } from "../scripts/lib/github.mjs";
 import { buildPortfolioData } from "../scripts/lib/portfolio-data.mjs";
 import {
@@ -189,7 +192,8 @@ test("README builders and portfolio JSON exporter stay consistent", () => {
   ]);
 
   const table = buildProjectsTable(featured, statusMap);
-  assert.match(table, /🟢 \[Deploy\]\(https:\/\/rafaelmm16\.github\.io\/\)/);
+  assert.match(table, /\[Deploy\]\(https:\/\/rafaelmm16\.github\.io\/\)/);
+  assert.doesNotMatch(table, /🟢|🔴/);
 
   const commits = [
     {
@@ -230,6 +234,47 @@ test("README builders and portfolio JSON exporter stay consistent", () => {
   assert.equal(portfolio.schemaVersion, 1);
   assert.equal(portfolio.featuredProjects.length, 2);
   assert.equal(portfolio.currentFocus.repoName, "Finance-OS");
+});
+
+test("activity helpers filter low-signal commits, label repos and deduplicate releases", () => {
+  assert.equal(isLowSignalCommitMessage("docs: auto-update README"), true);
+  assert.equal(isLowSignalCommitMessage("Update README.md"), true);
+  assert.equal(
+    isLowSignalCommitMessage("chore: update repo metadata sync state [skip ci]"),
+    true
+  );
+  assert.equal(
+    isLowSignalCommitMessage("chore: sync GitHub portfolio data (2026-12-27T13:28:09Z)"),
+    true
+  );
+  assert.equal(isLowSignalCommitMessage("feat: add Android APK build"), false);
+
+  assert.equal(getRepoShortTitle("Finance-OS-Releases"), "Finance OS Releases");
+  assert.equal(getRepoShortTitle("Finance-OS-Docs"), "Finance OS Docs");
+  assert.equal(getRepoShortTitle("InfraDesk"), "InfraDesk");
+
+  const selected = selectDiverseActivity(
+    [
+      { key: "release:Finance-OS-Releases:v3.0.5", repoName: "Finance-OS-Releases", timestamp: 500 },
+      { key: "release:Finance-OS-Releases:v3.0.4", repoName: "Finance-OS-Releases", timestamp: 400 },
+      { key: "commit:1", repoName: "Finance-OS", timestamp: 450 },
+      { key: "commit:2", repoName: "Finance-OS", timestamp: 350 },
+      { key: "commit:3", repoName: "Finance-OS", timestamp: 250 },
+      { key: "commit:4", repoName: "InfraDesk", timestamp: 300 },
+    ],
+    4,
+    2
+  );
+
+  assert.deepEqual(
+    selected.map((i) => i.key),
+    [
+      "release:Finance-OS-Releases:v3.0.5",
+      "commit:1",
+      "commit:2",
+      "commit:4",
+    ]
+  );
 });
 
 test("buildNotifyWorkflowYaml generates valid reusable workflow call", () => {

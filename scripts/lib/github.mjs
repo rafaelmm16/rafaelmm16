@@ -16,6 +16,7 @@ import {
   formatDateBR,
   formatDateRangeBR,
   formatShortIsoDateBR,
+  isLowSignalCommitMessage,
   truncateText,
 } from "./format.mjs";
 
@@ -137,6 +138,7 @@ export async function fetchRecentCommits(perPage = 100) {
       if (
         !repoName ||
         repo?.private ||
+        repoName.startsWith(".") ||
         IGNORED_REPOS.has(repoName.toLowerCase())
       ) {
         continue;
@@ -152,11 +154,7 @@ export async function fetchRecentCommits(perPage = 100) {
       }
 
       const firstLine = (entry.commit?.message || "").split(/\r?\n/)[0].trim();
-      if (
-        !firstLine ||
-        /^docs:\s*(daily\s+)?auto-update/i.test(firstLine) ||
-        /^merge\s+(branch|pull request|remote-tracking)/i.test(firstLine)
-      ) {
+      if (isLowSignalCommitMessage(firstLine)) {
         continue;
       }
 
@@ -219,7 +217,11 @@ export async function fetchPublicEvents() {
       const repoName = fullRepo.includes("/")
         ? fullRepo.split("/")[1]
         : fullRepo;
-      if (!repoName || IGNORED_REPOS.has(repoName.toLowerCase())) {
+      if (
+        !repoName ||
+        repoName.startsWith(".") ||
+        IGNORED_REPOS.has(repoName.toLowerCase())
+      ) {
         continue;
       }
 
@@ -343,11 +345,7 @@ export async function fetchPublicEvents() {
           .split(/\r?\n/)[0]
           .trim();
 
-        if (
-          latestCommit &&
-          firstLine &&
-          !/^docs:\s*(daily\s+)?auto-update/i.test(firstLine)
-        ) {
+        if (latestCommit && !isLowSignalCommitMessage(firstLine)) {
           const shortSha = (latestCommit.sha || "").slice(0, 7);
           fallbackPushItems.push({
             key: `commit:${latestCommit.sha}`,
@@ -384,6 +382,53 @@ export async function fetchPublicEvents() {
   }
 }
 
+export function selectDiverseActivity(
+  items,
+  maxItems = MAX_ACTIVITY,
+  maxPerRepo = MAX_ACTIVITY_PER_REPO
+) {
+  const sorted = [...items].sort((a, b) => b.timestamp - a.timestamp);
+
+  // Remove duplicatas por chave e mantém apenas a release mais recente por repositório
+  const seen = new Set();
+  const seenReleaseRepos = new Set();
+  const deduped = [];
+  for (const item of sorted) {
+    if (seen.has(item.key)) continue;
+    const repoKey = String(item.repoName || "").toLowerCase();
+    if (String(item.key || "").startsWith("release:")) {
+      if (seenReleaseRepos.has(repoKey)) continue;
+      seenReleaseRepos.add(repoKey);
+    }
+    seen.add(item.key);
+    deduped.push(item);
+  }
+
+  // Diversifica a lista limitando a maxPerRepo itens por repositório
+  const selected = [];
+  const overflow = [];
+  const perRepoCount = new Map();
+
+  for (const item of deduped) {
+    const repoKey = String(item.repoName || "").toLowerCase();
+    const count = perRepoCount.get(repoKey) || 0;
+    if (count < maxPerRepo && selected.length < maxItems) {
+      perRepoCount.set(repoKey, count + 1);
+      selected.push(item);
+    } else {
+      overflow.push(item);
+    }
+  }
+
+  for (const item of overflow) {
+    if (selected.length >= maxItems) break;
+    selected.push(item);
+  }
+
+  selected.sort((a, b) => b.timestamp - a.timestamp);
+  return selected;
+}
+
 export async function collectRecentActivity() {
   const [commitsResult, eventsResult] = await Promise.all([
     fetchRecentCommits(),
@@ -397,39 +442,7 @@ export async function collectRecentActivity() {
     combined.push(...eventsResult.fallbackPushItems);
   }
 
-  combined.sort((a, b) => b.timestamp - a.timestamp);
-
-  // Remove duplicatas por chave
-  const seen = new Set();
-  const deduped = [];
-  for (const item of combined) {
-    if (seen.has(item.key)) continue;
-    seen.add(item.key);
-    deduped.push(item);
-  }
-
-  // Diversifica a lista limitando a MAX_ACTIVITY_PER_REPO itens por repositório
-  const selected = [];
-  const overflow = [];
-  const perRepoCount = new Map();
-
-  for (const item of deduped) {
-    const repoKey = item.repoName.toLowerCase();
-    const count = perRepoCount.get(repoKey) || 0;
-    if (count < MAX_ACTIVITY_PER_REPO && selected.length < MAX_ACTIVITY) {
-      perRepoCount.set(repoKey, count + 1);
-      selected.push(item);
-    } else {
-      overflow.push(item);
-    }
-  }
-
-  for (const item of overflow) {
-    if (selected.length >= MAX_ACTIVITY) break;
-    selected.push(item);
-  }
-
-  selected.sort((a, b) => b.timestamp - a.timestamp);
+  const selected = selectDiverseActivity(combined);
 
   return {
     ok: commitsResult.ok || eventsResult.ok,

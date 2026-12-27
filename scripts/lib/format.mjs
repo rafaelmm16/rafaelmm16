@@ -1,4 +1,9 @@
-import { CURATED_PROJECTS, TIME_ZONE, TOPIC_LABELS } from "./config.mjs";
+import {
+  ACTIVITY_REPO_LABELS,
+  CURATED_PROJECTS,
+  TIME_ZONE,
+  TOPIC_LABELS,
+} from "./config.mjs";
 
 export function escapeXml(text) {
   return String(text ?? "")
@@ -84,11 +89,30 @@ export function formatDateRangeBR(startIso, endIso) {
 }
 
 export function getRepoShortTitle(repoName) {
-  const curated = CURATED_PROJECTS[String(repoName || "").toLowerCase()];
+  const key = String(repoName || "").toLowerCase();
+  if (ACTIVITY_REPO_LABELS[key]) {
+    return ACTIVITY_REPO_LABELS[key];
+  }
+  const curated = CURATED_PROJECTS[key];
   if (curated?.title) {
     return curated.title.split(" — ")[0].trim();
   }
   return repoName;
+}
+
+export function isLowSignalCommitMessage(message) {
+  const firstLine = String(message || "").split(/\r?\n/)[0].trim();
+  if (!firstLine) return true;
+  return (
+    /^docs:\s*(daily\s+)?auto-update/i.test(firstLine) ||
+    /^chore:\s*(update repo metadata sync state|sync github portfolio data)/i.test(
+      firstLine
+    ) ||
+    /^merge\s+(branch|pull request|remote-tracking)/i.test(firstLine) ||
+    /^update\s+(readme|contributing|license|changelog)(\.md)?$/i.test(
+      firstLine
+    )
+  );
 }
 
 export function formatNumber(value) {

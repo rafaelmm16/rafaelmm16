@@ -3,6 +3,7 @@ import {
   CURRENT_FOCUS_WINDOW_DAYS,
   IGNORED_REPOS,
   MAX_PROJECTS,
+  USERNAME,
 } from "./config.mjs";
 import {
   escapeMarkdownCell,
@@ -12,15 +13,12 @@ import {
   normalizeTechs,
 } from "./format.mjs";
 
-export function buildLinks(repo, deployStatusMap = null) {
+export function buildLinks(repo) {
   const links = [];
   const homepage = repo.homepage?.trim();
 
   if (homepage && /^https?:\/\//i.test(homepage)) {
-    const status = deployStatusMap?.get(repo.name.toLowerCase());
-    const indicator =
-      status === "online" ? "🟢 " : status === "offline" ? "🔴 " : "";
-    links.push(`${indicator}[Deploy](${homepage})`);
+    links.push(`[Deploy](${homepage})`);
   }
 
   links.push(`[Código](${repo.html_url})`);
@@ -154,16 +152,9 @@ export function buildCurrentFocusSection(
       ? ` _(${focus.commitCountInWindow} commits nos últimos ${focus.windowDays} dias)_`
       : "";
 
-  let deploySegment = "";
-  if (focus.homepage) {
-    const dot =
-      focus.deployStatus === "online"
-        ? "🟢 "
-        : focus.deployStatus === "offline"
-          ? "🔴 "
-          : "";
-    deploySegment = ` &bull; ${dot}[Ver Deploy](${focus.homepage})`;
-  }
+  const deploySegment = focus.homepage
+    ? ` &bull; [Ver Deploy](${focus.homepage})`
+    : "";
 
   return [
     `> **🎯 Foco Atual:** ${focus.icon} [**${escapeMarkdownCell(focus.title)}**](${focus.repoUrl})${countSuffix}${techBadges ? ` — ${techBadges}` : ""}`,
@@ -196,7 +187,7 @@ export function buildLastUpdatedFooter(date = new Date()) {
   const formattedDateTime = formatDateTimeBR(date);
   return [
     `<p align="center">`,
-    `  <sub>🤖 Atualizado automaticamente via GitHub Actions &bull; Última sincronização: <strong>${formattedDateTime}</strong></sub>`,
+    `  <sub>🤖 Atualizado automaticamente via <a href="https://github.com/${USERNAME}/${USERNAME}/actions/workflows/update-readme.yml">GitHub Actions</a> &bull; Dark &amp; Light Mode nativo &bull; Última sincronização: <strong>${formattedDateTime}</strong></sub>`,
     `</p>`,
   ].join("\n");
 }

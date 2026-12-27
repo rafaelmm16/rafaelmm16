@@ -37,7 +37,14 @@ export const README_MARKERS = [
   [LAST_UPDATED_START_MARKER, LAST_UPDATED_END_MARKER],
 ];
 
-export const IGNORED_REPOS = new Set([USERNAME.toLowerCase()]);
+export const IGNORED_REPOS = new Set([USERNAME.toLowerCase(), ".github"]);
+
+// Rótulos amigáveis para repositórios auxiliares que aparecem na Atividade Recente
+export const ACTIVITY_REPO_LABELS = {
+  "finance-os-docs": "Finance OS Docs",
+  "finance-os-releases": "Finance OS Releases",
+  "finance-os-status": "Finance OS Status",
+};
 
 // Cores oficiais do GitHub Linguist (com variantes otimizadas para dark e light)
 export const LANGUAGE_COLORS = {

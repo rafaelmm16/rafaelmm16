@@ -11,58 +11,54 @@
     "createdAt": "2018-06-02T16:50:44Z"
   },
   "stats": {
-    "totalCommits": 708,
+    "totalCommits": 728,
     "publicRepos": 12,
     "ownRepos": 11,
-    "totalPRs": 6,
+    "totalPRs": 7,
     "totalStars": 0,
     "followers": 17,
     "topLanguages": [
       {
         "name": "TypeScript",
-        "percent": 29.24,
+        "percent": 29.01,
         "reposCount": 8
       },
       {
         "name": "Python",
-        "percent": 20.08,
+        "percent": 19.92,
         "reposCount": 2
       },
       {
         "name": "C",
-        "percent": 17.25,
+        "percent": 17.11,
         "reposCount": 2
       },
       {
         "name": "JavaScript",
-        "percent": 12.59,
+        "percent": 13.27,
         "reposCount": 9
       },
       {
         "name": "C++",
-        "percent": 10.61,
+        "percent": 10.53,
         "reposCount": 1
       },
       {
         "name": "CSS",
-        "percent": 10.23,
+        "percent": 10.15,
         "reposCount": 7
       }
     ]
   },
   "streak": {
-    "totalContributions": 886,
+    "totalContributions": 907,
     "totalRange": "2 jun. 2018 – Presente",
-    "currentStreak": 7,
-    "currentRange": "20 dez. – 26 dez. 2026",
+    "currentStreak": 8,
+    "currentRange": "20 dez. – 27 dez. 2026",
     "longestStreak": 28,
     "longestRange": "21 nov. – 18 dez. 2026",
     "exactDailyCounts": true,
     "recentDays": [
-      {
-        "date": "2026-11-27",
-        "count": 15
-      },
       {
         "date": "2026-11-28",
         "count": 12
@@ -177,36 +173,40 @@
       },
       {
         "date": "2026-12-26",
-        "count": 9
+        "count": 29
+      },
+      {
+        "date": "2026-12-27",
+        "count": 1
       }
     ]
   },
   "codingRhythm": {
-    "sampleSize": 93,
+    "sampleSize": 94,
     "peakPeriod": "afternoon",
     "persona": "Ritmo Vespertino",
-    "peakWeekday": "Segunda",
+    "peakWeekday": "Sábado",
     "periods": [
       {
         "id": "morning",
         "label": "Manhã",
         "range": "06h–11h",
-        "count": 34,
-        "percent": 36.6
+        "count": 27,
+        "percent": 28.7
       },
       {
         "id": "afternoon",
         "label": "Tarde",
         "range": "12h–17h",
-        "count": 54,
-        "percent": 58.1
+        "count": 45,
+        "percent": 47.9
       },
       {
         "id": "evening",
         "label": "Noite",
         "range": "18h–23h",
-        "count": 5,
-        "percent": 5.4
+        "count": 22,
+        "percent": 23.4
       },
       {
         "id": "lateNight",
@@ -222,49 +222,49 @@
         "short": "Dom",
         "label": "Domingo",
         "count": 2,
-        "percent": 2.2
+        "percent": 2.1
       },
       {
         "id": "mon",
         "short": "Seg",
         "label": "Segunda",
-        "count": 26,
-        "percent": 28
+        "count": 22,
+        "percent": 23.4
       },
       {
         "id": "tue",
         "short": "Ter",
         "label": "Terça",
-        "count": 14,
-        "percent": 15.1
+        "count": 12,
+        "percent": 12.8
       },
       {
         "id": "wed",
         "short": "Qua",
         "label": "Quarta",
-        "count": 21,
-        "percent": 22.6
+        "count": 15,
+        "percent": 16
       },
       {
         "id": "thu",
         "short": "Qui",
         "label": "Quinta",
-        "count": 13,
-        "percent": 14
+        "count": 9,
+        "percent": 9.6
       },
       {
         "id": "fri",
         "short": "Sex",
         "label": "Sexta",
         "count": 11,
-        "percent": 11.8
+        "percent": 11.7
       },
       {
         "id": "sat",
         "short": "Sáb",
         "label": "Sábado",
-        "count": 6,
-        "percent": 6.5
+        "count": 23,
+        "percent": 24.5
       }
     ]
   },
@@ -280,15 +280,15 @@
       "Express",
       "MongoDB"
     ],
-    "commitCountInWindow": 32,
+    "commitCountInWindow": 35,
     "windowDays": 14,
     "homepage": "https://www.osfinance.com.br/",
     "deployStatus": "online",
     "latestCommit": {
-      "sha": "306089d",
-      "message": "feat: add GitHub Actions workflow for building Android APKs",
+      "sha": "3f9f68e",
+      "message": "feat: add GitHub Actions workflow to build and release Android APK",
       "date": "26/12/2026",
-      "url": "https://github.com/Finance-SOS/Finance-OS/commit/306089ddc8ab3165ab449a10913bcc348c3516a3"
+      "url": "https://github.com/Finance-SOS/Finance-OS/commit/3f9f68eac668e667ed9ff0b6c28bac9f624b681d"
     }
   },
   "featuredProjects": [
@@ -334,7 +334,7 @@
       "repoUrl": "https://github.com/Finance-SOS/Finance-OS",
       "homepage": "https://www.osfinance.com.br/",
       "deployStatus": "online",
-      "pushedAt": "2026-12-26T16:47:29Z"
+      "pushedAt": "2026-12-27T00:56:12Z"
     },
     {
       "slug": "nightfall-survivors",
@@ -455,45 +455,45 @@
   "recentActivity": [
     {
       "date": "26/12/2026",
-      "timestamp": 1798303524000,
+      "timestamp": 1798332979000,
+      "action": "🏷️ Release",
+      "repoName": "Finance-OS-Releases",
+      "repoUrl": "https://github.com/Finance-SOS/Finance-OS-Releases"
+    },
+    {
+      "date": "26/12/2026",
+      "timestamp": 1798332957000,
       "action": "📝 Commit",
       "repoName": "Finance-OS",
       "repoUrl": "https://github.com/Finance-SOS/Finance-OS"
     },
     {
       "date": "26/12/2026",
-      "timestamp": 1798303094000,
+      "timestamp": 1798332824000,
+      "action": "🏷️ Release",
+      "repoName": "Finance-OS-Releases",
+      "repoUrl": "https://github.com/Finance-SOS/Finance-OS-Releases"
+    },
+    {
+      "date": "26/12/2026",
+      "timestamp": 1798332705000,
       "action": "📝 Commit",
       "repoName": "Finance-OS",
       "repoUrl": "https://github.com/Finance-SOS/Finance-OS"
     },
     {
       "date": "26/12/2026",
-      "timestamp": 1798292116000,
+      "timestamp": 1798332642000,
       "action": "📝 Commit",
-      "repoName": "Nightfall-Survivors",
-      "repoUrl": "https://github.com/rafaelmm16/Nightfall-Survivors"
+      "repoName": ".github",
+      "repoUrl": "https://github.com/Finance-SOS/.github"
     },
     {
       "date": "26/12/2026",
-      "timestamp": 1798291007000,
+      "timestamp": 1798332024000,
       "action": "📝 Commit",
-      "repoName": "rafaelmm16.github.io",
-      "repoUrl": "https://github.com/rafaelmm16/rafaelmm16.github.io"
-    },
-    {
-      "date": "26/12/2026",
-      "timestamp": 1798290296000,
-      "action": "📝 Commit",
-      "repoName": "Nightfall-Survivors",
-      "repoUrl": "https://github.com/rafaelmm16/Nightfall-Survivors"
-    },
-    {
-      "date": "25/12/2026",
-      "timestamp": 1798239629000,
-      "action": "📝 Commit",
-      "repoName": "rafaelmm16.github.io",
-      "repoUrl": "https://github.com/rafaelmm16/rafaelmm16.github.io"
+      "repoName": "Finance-OS-Docs",
+      "repoUrl": "https://github.com/Finance-SOS/Finance-OS-Docs"
     }
   ]
 }

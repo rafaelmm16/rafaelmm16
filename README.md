@@ -44,9 +44,9 @@ Sou **Técnico em Informática** e formando em **Sistemas de Informação (FAESA
 - 🌐 Explore meu portfólio completo, currículo e projetos em [**rafaelmm16.github.io**](https://rafaelmm16.github.io/)
 
 <!-- CURRENT_FOCUS:START -->
-> **🎯 Foco Atual:** 💰 [**Finance OS**](https://github.com/Finance-SOS/Finance-OS) _(32 commits nos últimos 14 dias)_ — `React` `TypeScript` `Tailwind CSS` `Express` `MongoDB`
+> **🎯 Foco Atual:** 💰 [**Finance OS**](https://github.com/Finance-SOS/Finance-OS) _(35 commits nos últimos 14 dias)_ — `React` `TypeScript` `Tailwind CSS` `Express` `MongoDB`
 >
-> Último commit em `26/12/2026`: [`306089d`](https://github.com/Finance-SOS/Finance-OS/commit/306089ddc8ab3165ab449a10913bcc348c3516a3) — feat: add GitHub Actions workflow for building Android APKs &bull; 🟢 [Ver Deploy](https://www.osfinance.com.br/)
+> Último commit em `26/12/2026`: [`3f9f68e`](https://github.com/Finance-SOS/Finance-OS/commit/3f9f68eac668e667ed9ff0b6c28bac9f624b681d) — feat: add GitHub Actions workflow to build and release Android APK &bull; 🟢 [Ver Deploy](https://www.osfinance.com.br/)
 <!-- CURRENT_FOCUS:END -->
 
 ---
@@ -152,12 +152,12 @@ Sou **Técnico em Informática** e formando em **Sistemas de Informação (FAESA
 <!-- ACTIVITY:START -->
 | Data | Ação | Repositório | Detalhes |
 | :---: | :--- | :--- | :--- |
-| `26/12/2026` | 📝 Commit | [**Finance OS**](https://github.com/Finance-SOS/Finance-OS) | [`306089d`](https://github.com/Finance-SOS/Finance-OS/commit/306089ddc8ab3165ab449a10913bcc348c3516a3) — feat: add GitHub Actions workflow for building Android APKs |
-| `26/12/2026` | 📝 Commit | [**Finance OS**](https://github.com/Finance-SOS/Finance-OS) | [`7e2aa72`](https://github.com/Finance-SOS/Finance-OS/commit/7e2aa72b8998e587978995028a21a72d55e5d904) — chore: add es-toolkit override in package.json |
-| `26/12/2026` | 📝 Commit | [**Nightfall Survivors**](https://github.com/rafaelmm16/Nightfall-Survivors) | [`98483cf`](https://github.com/rafaelmm16/Nightfall-Survivors/commit/98483cfddd6f67ee32934acbd7431d7aa77c077e) — feat: expand gameplay systems, maps, weapons, and mobile interface in N… |
-| `26/12/2026` | 📝 Commit | [**Portfólio Pessoal**](https://github.com/rafaelmm16/rafaelmm16.github.io) | [`f01c5e8`](https://github.com/rafaelmm16/rafaelmm16.github.io/commit/f01c5e8507547c111b7de59dbd2ce724a9bb1ba1) — chore: sync GitHub portfolio data (2026-12-26T13:16:47Z) |
-| `26/12/2026` | 📝 Commit | [**Nightfall Survivors**](https://github.com/rafaelmm16/Nightfall-Survivors) | [`e8e8616`](https://github.com/rafaelmm16/Nightfall-Survivors/commit/e8e8616c53fcf71604254fceb7332bc0dddf094b) — feat: add game HUD and core survivors engine components |
-| `25/12/2026` | 📝 Commit | [**Portfólio Pessoal**](https://github.com/rafaelmm16/rafaelmm16.github.io) | [`fad2bee`](https://github.com/rafaelmm16/rafaelmm16.github.io/commit/fad2bee28ee936a901b4fa02ef8084f298553bb5) — chore: sync GitHub portfolio data (2026-12-25T23:00:29Z) |
+| `26/12/2026` | 🏷️ Release | [**Finance-OS-Releases**](https://github.com/Finance-SOS/Finance-OS-Releases) | [v3.0.5](https://github.com/Finance-SOS/Finance-OS-Releases/releases/tag/v3.0.5) — Finanças Android v3.0.5 |
+| `26/12/2026` | 📝 Commit | [**Finance OS**](https://github.com/Finance-SOS/Finance-OS) | [`3f9f68e`](https://github.com/Finance-SOS/Finance-OS/commit/3f9f68eac668e667ed9ff0b6c28bac9f624b681d) — feat: add GitHub Actions workflow to build and release Android APK |
+| `26/12/2026` | 🏷️ Release | [**Finance-OS-Releases**](https://github.com/Finance-SOS/Finance-OS-Releases) | [v3.0.4](https://github.com/Finance-SOS/Finance-OS-Releases/releases/tag/v3.0.4) — Finanças Android v3.0.4 |
+| `26/12/2026` | 📝 Commit | [**Finance OS**](https://github.com/Finance-SOS/Finance-OS) | [`350b18d`](https://github.com/Finance-SOS/Finance-OS/commit/350b18d2b93d7e8bd107d63a68870b11aea2cec2) — Update README.md |
+| `26/12/2026` | 📝 Commit | [**.github**](https://github.com/Finance-SOS/.github) | [`370aa7b`](https://github.com/Finance-SOS/.github/commit/370aa7b40ae5bf1da8a0074c7de5e5979002ac33) — Update CONTRIBUTING.md |
+| `26/12/2026` | 📝 Commit | [**Finance-OS-Docs**](https://github.com/Finance-SOS/Finance-OS-Docs) | [`189511a`](https://github.com/Finance-SOS/Finance-OS-Docs/commit/189511a342f715cc79c963a6aefd8b612a4984ab) — feat: add custom theme, layout, and home sections for Vitepress documen… |
 <!-- ACTIVITY:END -->
 
 ---
@@ -184,6 +184,6 @@ Seja para trocar ideias sobre desenvolvimento, infraestrutura, discutir novos pr
 
 <!-- LAST_UPDATED:START -->
 <p align="center">
-  <sub>🤖 Atualizado automaticamente via GitHub Actions &bull; Última sincronização: <strong>26/12/2026 às 18:57 BRT</strong></sub>
+  <sub>🤖 Atualizado automaticamente via GitHub Actions &bull; Última sincronização: <strong>27/12/2026 às 02:54 BRT</strong></sub>
 </p>
 <!-- LAST_UPDATED:END -->

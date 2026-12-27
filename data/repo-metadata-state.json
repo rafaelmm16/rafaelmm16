@@ -1,0 +1,179 @@
+{
+  "schemaVersion": 1,
+  "username": "rafaelmm16",
+  "repos": {
+    "rafaelmm16/clicker-project": {
+      "fullName": "rafaelmm16/Clicker-Project",
+      "pushedAt": "2026-12-11T12:54:54Z",
+      "description": "Jogo incremental/clicker desenvolvido em duas versões: terminal em C (com save/load e loja) e Web com Next.js e TypeScript (com prestígio, ascensão, conquistas e progresso offline).",
+      "descriptionManaged": false,
+      "topics": [
+        "c",
+        "css",
+        "javascript",
+        "nextjs",
+        "tailwindcss",
+        "typescript",
+        "react"
+      ]
+    },
+    "rafaelmm16/college": {
+      "fullName": "rafaelmm16/College",
+      "pushedAt": "2026-12-23T19:17:07Z",
+      "description": "Portfólio acadêmico em Next.js e Tailwind CSS reunindo códigos e projetos de 19 disciplinas de Sistemas de Informação (C, C++, Python, Java, Assembly, Prolog e TypeScript).",
+      "descriptionManaged": false,
+      "topics": [
+        "c",
+        "cmake",
+        "python",
+        "shell",
+        "typescript",
+        "nextjs",
+        "tailwindcss",
+        "react",
+        "cpp"
+      ]
+    },
+    "rafaelmm16/florescer": {
+      "fullName": "rafaelmm16/Florescer",
+      "pushedAt": "2026-12-22T19:25:10Z",
+      "description": "Aplicativo de rastreamento de hábitos e rotinas desenvolvido em React Native, Expo e TypeScript, com controle de streaks, heatmap de consistência, conquistas, timer de foco, notificações, biometria e backup.",
+      "descriptionManaged": false,
+      "topics": [
+        "asyncstorage",
+        "expo",
+        "expo-router",
+        "express",
+        "jest",
+        "lineargradient",
+        "liquid-glass",
+        "mongodb",
+        "nodejs",
+        "react-native",
+        "typescript",
+        "zustand"
+      ]
+    },
+    "rafaelmm16/go-lang": {
+      "fullName": "rafaelmm16/Go-Lang",
+      "pushedAt": "2026-12-23T18:06:23Z",
+      "description": "Repositório de estudos de Go (Golang) com exemplos práticos — de fundamentos e ponteiros a APIs, JSON e arquitetura — acompanhado de um portal interativo em React e Vite.",
+      "descriptionManaged": false,
+      "topics": [
+        "css",
+        "golang",
+        "html",
+        "javascript",
+        "rest-api",
+        "tui"
+      ]
+    },
+    "rafaelmm16/idlewatch-agent-server": {
+      "fullName": "rafaelmm16/Idlewatch-Agent-Server",
+      "pushedAt": "2026-03-19T14:18:59Z",
+      "description": "Sistema de monitoramento de inatividade e status em tempo real com arquitetura agente-servidor desenvolvido em Python.",
+      "descriptionManaged": false,
+      "topics": [
+        "python",
+        "powershell",
+        "winrm",
+        "active-directory"
+      ]
+    },
+    "rafaelmm16/infradesk": {
+      "fullName": "rafaelmm16/InfraDesk",
+      "pushedAt": "2026-12-23T19:23:03Z",
+      "description": "Sistema de Helpdesk e inventário/telemetria de infraestrutura de TI com SLAs, agente coletor para Active Directory e painel em Next.js, TypeScript e Docker.",
+      "descriptionManaged": false,
+      "topics": [
+        "powershell",
+        "typescript",
+        "nextjs",
+        "fastify",
+        "sqlite",
+        "nodejs",
+        "zod",
+        "react",
+        "tailwindcss",
+        "docker"
+      ]
+    },
+    "rafaelmm16/nightfall-survivors": {
+      "fullName": "rafaelmm16/Nightfall-Survivors",
+      "pushedAt": "2026-12-26T13:37:10Z",
+      "description": "Roguelite bullet-heaven para Web e Android com meta-progressão, desafios diários, chefes, suporte a gamepad e áudio procedural — feito com Next.js, TypeScript e Capacitor.",
+      "descriptionManaged": false,
+      "topics": [
+        "css",
+        "nextjs",
+        "react",
+        "typescript",
+        "vite",
+        "pixijs",
+        "zustand",
+        "capacitor",
+        "android",
+        "framer-motion",
+        "zod",
+        "vitest"
+      ]
+    },
+    "rafaelmm16/rafaelmm16": {
+      "fullName": "rafaelmm16/rafaelmm16",
+      "pushedAt": "2026-12-27T01:35:18Z",
+      "description": "Perfil dinâmico do GitHub automatizado com Node.js e GitHub Actions: cards SVG customizados, métricas de atividade e sincronização com portfólio.",
+      "descriptionManaged": false,
+      "topics": [
+        "javascript",
+        "github-actions"
+      ]
+    },
+    "rafaelmm16/rafaelmm16.github.io": {
+      "fullName": "rafaelmm16/rafaelmm16.github.io",
+      "pushedAt": "2026-12-26T21:56:53Z",
+      "description": "Portfólio pessoal interativo desenvolvido com Next.js, TypeScript e Tailwind CSS, com terminal interativo, command menu, suporte bilíngue (PT/EN) e integração com dados do GitHub.",
+      "descriptionManaged": false,
+      "topics": [
+        "nextjs",
+        "react",
+        "tailwindcss",
+        "typescript",
+        "framer-motion"
+      ]
+    },
+    "rafaelmm16/rocketseat": {
+      "fullName": "rafaelmm16/Rocketseat",
+      "pushedAt": "2026-12-23T19:27:45Z",
+      "description": "Coleção de projetos full-stack e mobile (React Native, Node.js, Java/Spring Boot, React e Next.js) desenvolvidos em cursos e edições do NLW da Rocketseat.",
+      "descriptionManaged": false,
+      "topics": [
+        "css",
+        "docker",
+        "java",
+        "javascript",
+        "typescript",
+        "nextjs",
+        "react-native",
+        "nodejs",
+        "react",
+        "tailwindcss",
+        "html"
+      ]
+    },
+    "rafaelmm16/web-development": {
+      "fullName": "rafaelmm16/Web-Development",
+      "pushedAt": "2026-12-23T19:07:22Z",
+      "description": "Galeria interativa de projetos front-end: componentes de UI, landing pages, telas de login, clones de sites e ferramentas em HTML, CSS e JavaScript.",
+      "descriptionManaged": false,
+      "topics": [
+        "bootstrap",
+        "css",
+        "html",
+        "javascript",
+        "jquery",
+        "tailwindcss",
+        "typescript"
+      ]
+    }
+  }
+}

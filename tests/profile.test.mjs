@@ -390,12 +390,13 @@ test("metrics history records monthly snapshots, deltas and job summary", () => 
     stats: { totalCommits: 728, publicRepos: 12, totalPRs: 7, followers: 17 },
     streak: { ok: true, totalContributions: 907, currentStreak: 8, longestStreak: 28 },
     releasesCount: 2,
-    wakatimeEnabled: false,
+    wakatimeStatus: "Configurado (aguardando atividade nos últimos 7d)",
     delta,
     changedFiles: ["README.md"],
   });
   assert.match(summary, /\+78/);
   assert.match(summary, /README\.md/);
+  assert.match(summary, /aguardando atividade nos últimos 7d/);
 });
 
 test("WakaTime formatter and health-check issue builders render clean Markdown", () => {

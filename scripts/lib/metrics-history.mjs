@@ -155,10 +155,14 @@ export function buildJobSummaryMarkdown({
   stats,
   streak,
   releasesCount = 0,
+  wakatimeStatus = null,
   wakatimeEnabled = false,
   delta = null,
   changedFiles = [],
 }) {
+  const wakatimeLabel =
+    wakatimeStatus || (wakatimeEnabled ? "Ativo" : "Não configurado");
+
   const lines = [
     "## 🤖 Resumo da Sincronização do Perfil",
     "",
@@ -171,7 +175,7 @@ export function buildJobSummaryMarkdown({
     `| Pull Requests | **${stats?.totalPRs ?? "—"}** | ${formatSignedDelta(delta?.deltas?.totalPRs)} |`,
     `| Seguidores | **${stats?.followers ?? "—"}** | ${formatSignedDelta(delta?.deltas?.followers)} |`,
     `| Releases Recentes | **${releasesCount}** | — |`,
-    `| WakaTime | **${wakatimeEnabled ? "Ativo" : "Não configurado"}** | — |`,
+    `| WakaTime | **${wakatimeLabel}** | — |`,
     "",
   ];
 

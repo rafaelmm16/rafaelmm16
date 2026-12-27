@@ -16,7 +16,13 @@ export async function fetchWakaTimeStats(
 ) {
   const trimmedKey = String(apiKey || "").trim();
   if (!trimmedKey) {
-    return { enabled: false, ok: false, data: null };
+    return {
+      enabled: false,
+      ok: false,
+      status: "not_configured",
+      statusLabel: "Não configurado",
+      data: null,
+    };
   }
 
   const encodedKey = Buffer.from(trimmedKey).toString("base64");
@@ -31,16 +37,32 @@ export async function fetchWakaTimeStats(
       },
     });
 
+    if (response.status === 202) {
+      return {
+        enabled: true,
+        ok: false,
+        status: "pending",
+        statusLabel: "Configurado (processando estatísticas)",
+        data: null,
+      };
+    }
+
     if (!response.ok) {
       throw new Error(
-        `WakaTime API retornou HTTP ${response.status} ${response.statusText}`
+        `HTTP ${response.status} ${response.statusText}`.trim()
       );
     }
 
     const payload = await response.json();
     const raw = payload?.data;
     if (!raw || !Array.isArray(raw.languages) || raw.languages.length === 0) {
-      return { enabled: true, ok: false, data: null };
+      return {
+        enabled: true,
+        ok: false,
+        status: "no_data",
+        statusLabel: "Configurado (aguardando atividade nos últimos 7d)",
+        data: null,
+      };
     }
 
     const languages = raw.languages
@@ -52,14 +74,30 @@ export async function fetchWakaTimeStats(
         percent: Number(lang.percent || 0),
       }));
 
+    if (languages.length === 0) {
+      return {
+        enabled: true,
+        ok: false,
+        status: "no_data",
+        statusLabel: "Configurado (aguardando atividade nos últimos 7d)",
+        data: null,
+      };
+    }
+
+    const humanReadableTotal =
+      raw.human_readable_total_including_other_language ||
+      raw.human_readable_total ||
+      "";
+
     return {
       enabled: true,
-      ok: languages.length > 0,
+      ok: true,
+      status: "active",
+      statusLabel: humanReadableTotal
+        ? `Ativo (${humanReadableTotal})`
+        : "Ativo",
       data: {
-        humanReadableTotal:
-          raw.human_readable_total_including_other_language ||
-          raw.human_readable_total ||
-          "",
+        humanReadableTotal,
         dailyAverage:
           raw.human_readable_daily_average_including_other_language ||
           raw.human_readable_daily_average ||
@@ -69,7 +107,13 @@ export async function fetchWakaTimeStats(
     };
   } catch (err) {
     console.warn("Aviso: falha ao consultar WakaTime:", err.message);
-    return { enabled: true, ok: false, data: null };
+    return {
+      enabled: true,
+      ok: false,
+      status: "error",
+      statusLabel: `Erro na API (${err.message})`,
+      data: null,
+    };
   }
 }
 

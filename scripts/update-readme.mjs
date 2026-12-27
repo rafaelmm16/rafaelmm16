@@ -264,6 +264,8 @@ async function main() {
       console.log(
         "Info: WAKATIME_API_KEY não configurado — seção WakaTime opcional inativa."
       );
+    } else {
+      console.log(`Info: WakaTime — ${wakatime.statusLabel}.`);
     }
   }
 
@@ -326,6 +328,7 @@ async function main() {
       stats,
       streak,
       releasesCount: latestReleases.items.length,
+      wakatimeStatus: wakatime.statusLabel,
       wakatimeEnabled: wakatime.ok,
       delta: metricsDelta,
       changedFiles,

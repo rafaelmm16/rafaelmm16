@@ -1,0 +1,10 @@
+{
+  "includePrivate": true,
+  "ignoreForks": true,
+  "ignoreArchived": true,
+  "maxTopics": 12,
+  "ignoredRepos": [],
+  "ignoredTopics": [],
+  "extraRepos": [],
+  "overrides": {}
+}

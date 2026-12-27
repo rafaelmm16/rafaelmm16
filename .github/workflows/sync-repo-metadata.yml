@@ -1,0 +1,91 @@
+name: Sync Repository Metadata
+
+on:
+  schedule:
+    # Executa automaticamente 1x por dia às 03:17 BRT (06:17 UTC), fora de horário de pico
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Simular sem alterar repositórios (dry-run)"
+        required: false
+        default: false
+        type: boolean
+      force:
+        description: "Reanalisar todos os repositórios mesmo sem novos commits"
+        required: false
+        default: false
+        type: boolean
+      overwrite_descriptions:
+        description: "Sobrescrever descrições manuais existentes com a versão gerada"
+        required: false
+        default: false
+        type: boolean
+      repos:
+        description: "Filtrar repositórios específicos (nomes separados por vírgula)"
+        required: false
+        default: ""
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-repo-metadata
+  cancel-in-progress: false
+
+jobs:
+  sync-metadata:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Sync descriptions and topics across repositories
+        env:
+          # Recomendado: crie o secret REPO_METADATA_TOKEN (Fine-grained PAT com acesso a "All repositories",
+          # permissões Administration: Read & write + Contents: Read) para atualizar repos públicos e privados.
+          REPO_METADATA_TOKEN: ${{ secrets.REPO_METADATA_TOKEN }}
+          PROFILE_TOKEN: ${{ secrets.PROFILE_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: rafaelmm16
+          INPUT_DRY_RUN: ${{ inputs.dry_run || false }}
+          INPUT_FORCE: ${{ inputs.force || false }}
+          INPUT_OVERWRITE_DESCRIPTIONS: ${{ inputs.overwrite_descriptions || false }}
+          INPUT_REPOS: ${{ inputs.repos || '' }}
+        run: |
+          ARGS=()
+          if [ "$INPUT_DRY_RUN" != "true" ]; then
+            ARGS+=("--apply")
+          fi
+          if [ "$INPUT_FORCE" = "true" ]; then
+            ARGS+=("--force")
+          fi
+          if [ "$INPUT_OVERWRITE_DESCRIPTIONS" = "true" ]; then
+            ARGS+=("--overwrite-descriptions")
+          fi
+          if [ -n "$INPUT_REPOS" ]; then
+            ARGS+=("--repos" "$INPUT_REPOS")
+          fi
+          node scripts/sync-repo-metadata.mjs "${ARGS[@]}"
+
+      - name: Commit sync state if changed
+        if: ${{ inputs.dry_run != true }}
+        run: |
+          STATE_FILE="data/repo-metadata-state.json"
+          if [ ! -f "$STATE_FILE" ] || [ -z "$(git status --porcelain "$STATE_FILE")" ]; then
+            echo "Nenhuma alteração no estado de sincronização."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$STATE_FILE"
+          git commit -m "chore: update repo metadata sync state [skip ci]"
+          git pull --rebase
+          git push

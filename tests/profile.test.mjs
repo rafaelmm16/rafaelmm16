@@ -15,11 +15,18 @@ import {
   computeCodingRhythm,
   computeStreakMetrics,
   selectDiverseActivity,
+  selectLatestReleases,
 } from "../scripts/lib/github.mjs";
+import {
+  buildJobSummaryMarkdown,
+  computeMetricsDelta,
+  updateMetricsHistory,
+} from "../scripts/lib/metrics-history.mjs";
 import { buildPortfolioData } from "../scripts/lib/portfolio-data.mjs";
 import {
   buildCurrentFocusSection,
   buildProjectsTable,
+  buildReleasesTable,
   replaceSection,
   resolveCurrentFocus,
   selectFeaturedRepos,
@@ -31,6 +38,11 @@ import {
   buildGitHubStreakSvg,
   buildTopLangsSvg,
 } from "../scripts/lib/svg-cards.mjs";
+import { buildAsciiBar, buildWakaTimeMarkdown } from "../scripts/lib/wakatime.mjs";
+import {
+  buildHealthIssueBody,
+  buildRecoveryComment,
+} from "../scripts/health-check.mjs";
 import { buildNotifyWorkflowYaml } from "../scripts/setup-notify-workflows.mjs";
 import { validateSvgContent } from "../scripts/validate-profile.mjs";
 
@@ -275,6 +287,145 @@ test("activity helpers filter low-signal commits, label repos and deduplicate re
       "commit:4",
     ]
   );
+});
+
+test("releases selector and Markdown table handle APK assets and per-repo caps", () => {
+  const selected = selectLatestReleases(
+    [
+      {
+        repoFullName: "Finance-SOS/Finance-OS-Releases",
+        repoName: "Finance-OS-Releases",
+        repoUrl: "https://github.com/Finance-SOS/Finance-OS-Releases",
+        tag: "v3.0.5",
+        name: "Finanças Android v3.0.5",
+        url: "https://github.com/Finance-SOS/Finance-OS-Releases/releases/tag/v3.0.5",
+        timestamp: 500,
+        date: "26/12/2026",
+        downloadAsset: {
+          name: "finance-os-v3.0.5.apk",
+          url: "https://example.com/finance-os-v3.0.5.apk",
+        },
+      },
+      {
+        repoFullName: "Finance-SOS/Finance-OS-Releases",
+        repoName: "Finance-OS-Releases",
+        repoUrl: "https://github.com/Finance-SOS/Finance-OS-Releases",
+        tag: "v3.0.4",
+        name: "Finanças Android v3.0.4",
+        url: "https://github.com/Finance-SOS/Finance-OS-Releases/releases/tag/v3.0.4",
+        timestamp: 400,
+        date: "26/12/2026",
+        downloadAsset: null,
+      },
+      {
+        repoFullName: "Finance-SOS/Finance-OS-Releases",
+        repoName: "Finance-OS-Releases",
+        repoUrl: "https://github.com/Finance-SOS/Finance-OS-Releases",
+        tag: "v3.0.3",
+        name: "Finanças Android v3.0.3",
+        url: "https://github.com/Finance-SOS/Finance-OS-Releases/releases/tag/v3.0.3",
+        timestamp: 300,
+        date: "25/12/2026",
+        downloadAsset: null,
+      },
+    ],
+    5,
+    2
+  );
+
+  assert.equal(selected.length, 2);
+  const table = buildReleasesTable(selected);
+  assert.match(table, /Finance OS Releases/);
+  assert.match(table, /\[Download\]\(https:\/\/example\.com\/finance-os-v3\.0\.5\.apk\)/);
+});
+
+test("metrics history records monthly snapshots, deltas and job summary", () => {
+  const initial = {
+    schemaVersion: 1,
+    snapshots: [
+      {
+        period: "2026-11",
+        date: "2026-11-30",
+        totalCommits: 650,
+        totalContributions: 820,
+        currentStreak: 5,
+        longestStreak: 15,
+        publicRepos: 11,
+        ownRepos: 10,
+        totalPRs: 5,
+        totalStars: 0,
+        followers: 15,
+        topLanguages: [{ name: "TypeScript", percent: 28 }],
+      },
+    ],
+  };
+
+  const result = updateMetricsHistory(initial, {
+    stats: {
+      totalCommits: 728,
+      publicRepos: 12,
+      ownRepos: 11,
+      totalPRs: 7,
+      totalStars: 0,
+      followers: 17,
+      topLanguages: [{ name: "TypeScript", percent: 29.01 }],
+    },
+    streak: {
+      ok: true,
+      totalContributions: 907,
+      currentStreak: 8,
+      longestStreak: 28,
+    },
+    date: new Date("2026-12-27T15:00:00Z"),
+  });
+
+  assert.equal(result.changed, true);
+  assert.equal(result.history.snapshots.length, 2);
+
+  const delta = computeMetricsDelta(result.history);
+  assert.equal(delta.deltas.totalCommits, 78);
+  assert.equal(delta.deltas.totalContributions, 87);
+
+  const summary = buildJobSummaryMarkdown({
+    stats: { totalCommits: 728, publicRepos: 12, totalPRs: 7, followers: 17 },
+    streak: { ok: true, totalContributions: 907, currentStreak: 8, longestStreak: 28 },
+    releasesCount: 2,
+    wakatimeEnabled: false,
+    delta,
+    changedFiles: ["README.md"],
+  });
+  assert.match(summary, /\+78/);
+  assert.match(summary, /README\.md/);
+});
+
+test("WakaTime formatter and health-check issue builders render clean Markdown", () => {
+  assert.equal(buildAsciiBar(50, 10), "█████░░░░░");
+  const md = buildWakaTimeMarkdown({
+    ok: true,
+    data: {
+      humanReadableTotal: "18 hrs 20 mins",
+      dailyAverage: "2 hrs 37 mins",
+      languages: [
+        { name: "TypeScript", text: "11 hrs 10 mins", percent: 60.9 },
+        { name: "Go", text: "4 hrs 5 mins", percent: 22.3 },
+      ],
+    },
+  });
+  assert.match(md, /Tempo de Código na Semana \(WakaTime\)/);
+  assert.match(md, /TypeScript/);
+  assert.equal(buildWakaTimeMarkdown({ ok: false }), "");
+
+  const issueBody = buildHealthIssueBody({
+    errors: ["SVG inválido"],
+    warnings: ["Link inacessível (HTTP 404): https://example.com/x"],
+    offlineDeploys: [{ title: "InfraDesk", url: "https://example.com/infra" }],
+    checkedAssets: 14,
+    checkedLinks: 45,
+    checkedAt: "27/12/2026 às 11:45 BRT",
+  });
+  assert.match(issueBody, /Deploys fora do ar/);
+  assert.match(issueBody, /InfraDesk/);
+  assert.match(buildRecoveryComment("27/12/2026 às 12:00 BRT"), /Fechando esta Issue automaticamente/);
 });
 
 test("buildNotifyWorkflowYaml generates valid reusable workflow call", () => {

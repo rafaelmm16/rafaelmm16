@@ -9,6 +9,10 @@ import {
   LAST_UPDATED_START_MARKER,
   PROJECTS_END_MARKER,
   PROJECTS_START_MARKER,
+  RELEASES_END_MARKER,
+  RELEASES_START_MARKER,
+  WAKATIME_END_MARKER,
+  WAKATIME_START_MARKER,
   writeFileIfChanged,
 } from "./lib/config.mjs";
 import {
@@ -19,15 +23,23 @@ import {
   computeCodingRhythm,
   fetchExtraRepos,
   fetchGraphQLStats,
+  fetchLatestReleases,
   fetchRepos,
   fetchUserProfile,
 } from "./lib/github.mjs";
+import {
+  buildJobSummaryMarkdown,
+  computeMetricsDelta,
+  loadMetricsHistory,
+  updateMetricsHistory,
+} from "./lib/metrics-history.mjs";
 import { buildPortfolioData } from "./lib/portfolio-data.mjs";
 import {
   buildCurrentFocusSection,
   buildLastUpdatedFooter,
   buildProjectsTable,
   buildRecentActivityTable,
+  buildReleasesTable,
   replaceSection,
   resolveCurrentFocus,
   selectFeaturedRepos,
@@ -39,26 +51,29 @@ import {
   buildGitHubStreakSvg,
   buildTopLangsSvg,
 } from "./lib/svg-cards.mjs";
+import { buildWakaTimeMarkdown, fetchWakaTimeStats } from "./lib/wakatime.mjs";
 
 async function main() {
   const readmePath = path.resolve(process.cwd(), "README.md");
   const assetsDir = path.resolve(process.cwd(), "assets");
   const dataPath = path.resolve(process.cwd(), "data", "profile-data.json");
+  const historyPath = path.resolve(process.cwd(), "data", "metrics-history.json");
   const currentContent = fs.readFileSync(readmePath, "utf8");
   const eol = currentContent.includes("\r\n") ? "\r\n" : "\n";
 
-  // Fase 1: perfil, repositórios, repos extras de orgs, GraphQL base e atividade recente em paralelo
-  const [user, repos, extraRepos, graphqlData, recentActivity] =
+  // Fase 1: perfil, repositórios, repos extras de orgs, GraphQL base, atividade recente e WakaTime em paralelo
+  const [user, repos, extraRepos, graphqlData, recentActivity, wakatime] =
     await Promise.all([
       fetchUserProfile(),
       fetchRepos(),
       fetchExtraRepos(),
       fetchGraphQLStats(),
       collectRecentActivity(),
+      fetchWakaTimeStats(),
     ]);
 
-  // Fase 2: estatísticas/linguagens e streak de contribuições em paralelo
-  const [stats, streak] = await Promise.all([
+  // Fase 2: estatísticas/linguagens, streak de contribuições e últimas releases em paralelo
+  const [stats, streak, latestReleases] = await Promise.all([
     collectGitHubStats(
       user,
       repos,
@@ -69,6 +84,7 @@ async function main() {
       user,
       graphqlData?.contributionsCollection?.contributionYears || null
     ),
+    fetchLatestReleases([...repos, ...extraRepos]),
   ]);
 
   const rhythm = computeCodingRhythm(
@@ -173,6 +189,20 @@ async function main() {
     deployStatusMap
   );
 
+  // Atualiza histórico mensal de métricas somente quando os dados completos estiverem disponíveis
+  const existingHistory = loadMetricsHistory(historyPath);
+  const canPersistHistory = stats.statsComplete && (!streak.ok || streak.exactDailyCounts);
+  const historyUpdate = canPersistHistory
+    ? updateMetricsHistory(existingHistory, { stats, streak })
+    : { changed: false, history: existingHistory };
+  const historyUpdated = historyUpdate.changed
+    ? writeFileIfChanged(
+        historyPath,
+        `${JSON.stringify(historyUpdate.history, null, 2)}\n`
+      )
+    : false;
+  const metricsDelta = computeMetricsDelta(historyUpdate.history);
+
   // Exporta JSON estruturado para consumo pelo portfólio (rafaelmm16.github.io)
   const portfolioPayload = buildPortfolioData({
     user,
@@ -183,6 +213,8 @@ async function main() {
     deployStatusMap,
     recentActivity,
     currentFocus,
+    latestReleases,
+    metricsHistory: historyUpdate.history,
   });
   const portfolioDataUpdated = writeFileIfChanged(
     dataPath,
@@ -196,6 +228,44 @@ async function main() {
     buildProjectsTable(featuredRepos, deployStatusMap),
     eol
   );
+
+  if (
+    nextContent.includes(RELEASES_START_MARKER) &&
+    nextContent.includes(RELEASES_END_MARKER)
+  ) {
+    if (latestReleases.ok && latestReleases.items.length > 0) {
+      nextContent = replaceSection(
+        nextContent,
+        RELEASES_START_MARKER,
+        RELEASES_END_MARKER,
+        buildReleasesTable(latestReleases.items),
+        eol
+      );
+    } else {
+      console.warn(
+        "Aviso: mantendo bloco de releases atual por dados indisponíveis."
+      );
+    }
+  }
+
+  if (
+    nextContent.includes(WAKATIME_START_MARKER) &&
+    nextContent.includes(WAKATIME_END_MARKER)
+  ) {
+    if (wakatime.ok) {
+      nextContent = replaceSection(
+        nextContent,
+        WAKATIME_START_MARKER,
+        WAKATIME_END_MARKER,
+        buildWakaTimeMarkdown(wakatime),
+        eol
+      );
+    } else if (!wakatime.enabled) {
+      console.log(
+        "Info: WAKATIME_API_KEY não configurado — seção WakaTime opcional inativa."
+      );
+    }
+  }
 
   if (
     nextContent.includes(CURRENT_FOCUS_START_MARKER) &&
@@ -238,11 +308,34 @@ async function main() {
     streakUpdated ||
     activityGraphUpdated ||
     rhythmUpdated ||
-    portfolioDataUpdated;
+    portfolioDataUpdated ||
+    historyUpdated;
+
+  const changedFiles = [];
+  if (contentChanged) changedFiles.push("README.md");
+  if (statsUpdated) changedFiles.push("assets/github-stats*.svg");
+  if (langsUpdated) changedFiles.push("assets/top-langs*.svg");
+  if (streakUpdated) changedFiles.push("assets/github-streak*.svg");
+  if (activityGraphUpdated) changedFiles.push("assets/activity-graph*.svg");
+  if (rhythmUpdated) changedFiles.push("assets/coding-rhythm*.svg");
+  if (portfolioDataUpdated) changedFiles.push("data/profile-data.json");
+  if (historyUpdated) changedFiles.push("data/metrics-history.json");
+
+  if (process.env.GITHUB_STEP_SUMMARY) {
+    const summaryMd = buildJobSummaryMarkdown({
+      stats,
+      streak,
+      releasesCount: latestReleases.items.length,
+      wakatimeEnabled: wakatime.ok,
+      delta: metricsDelta,
+      changedFiles,
+    });
+    fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, summaryMd, "utf8");
+  }
 
   if (!contentChanged && !anyAssetUpdated) {
     console.log(
-      "Nenhuma novidade detectada — README.md, cards SVG e profile-data.json preservados."
+      "Nenhuma novidade detectada — README.md, cards SVG e JSONs preservados."
     );
     return;
   }
@@ -259,7 +352,7 @@ async function main() {
   const readmeUpdated = writeFileIfChanged(readmePath, nextContent);
 
   console.log(
-    `Atualização concluída! (README: ${readmeUpdated}, stats SVG: ${statsUpdated}, langs SVG: ${langsUpdated}, streak SVG: ${streakUpdated}, activity graph SVG: ${activityGraphUpdated}, coding rhythm SVG: ${rhythmUpdated}, profile-data.json: ${portfolioDataUpdated})`
+    `Atualização concluída! (README: ${readmeUpdated}, stats SVG: ${statsUpdated}, langs SVG: ${langsUpdated}, streak SVG: ${streakUpdated}, activity graph SVG: ${activityGraphUpdated}, coding rhythm SVG: ${rhythmUpdated}, profile-data.json: ${portfolioDataUpdated}, metrics-history.json: ${historyUpdated})`
   );
 }
 

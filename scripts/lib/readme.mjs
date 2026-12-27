@@ -11,6 +11,7 @@ import {
   formatRepoTitle,
   getRepoShortTitle,
   normalizeTechs,
+  truncateText,
 } from "./format.mjs";
 
 export function buildLinks(repo) {
@@ -161,6 +162,32 @@ export function buildCurrentFocusSection(
     `>`,
     `> Último commit em \`${focus.latestCommit.date}\`: ${focus.latestCommit.details}${deploySegment}`,
   ].join("\n");
+}
+
+export function buildReleasesTable(releases) {
+  if (!releases?.length) {
+    return "_Nenhuma release publicada recentemente._";
+  }
+
+  const lines = [
+    "| Data | Projeto | Versão | Release |",
+    "| :---: | :--- | :---: | :--- |",
+  ];
+
+  for (const rel of releases) {
+    const repoLabel = escapeMarkdownCell(getRepoShortTitle(rel.repoName));
+    const tagBadge = `[\`${escapeMarkdownCell(rel.tag)}\`](${rel.url})`;
+    const title = escapeMarkdownCell(truncateText(rel.name || rel.tag, 64));
+    const downloadLink = rel.downloadAsset?.url
+      ? ` &bull; [Download](${rel.downloadAsset.url})`
+      : "";
+
+    lines.push(
+      `| \`${rel.date}\` | [**${repoLabel}**](${rel.repoUrl}) | ${tagBadge} | ${title}${downloadLink} |`
+    );
+  }
+
+  return lines.join("\n");
 }
 
 export function buildRecentActivityTable(activityItems) {

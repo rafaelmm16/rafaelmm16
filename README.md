@@ -48,7 +48,7 @@ Sou **Técnico em Informática** e formando em **Sistemas de Informação (FAESA
 - 🌐 Explore meu portfólio completo, currículo e projetos em [**rafaelmm16.github.io**](https://rafaelmm16.github.io/)
 
 <!-- CURRENT_FOCUS:START -->
-> **🎯 Foco Atual:** 💰 [**Finance OS**](https://github.com/Finance-SOS/Finance-OS) _(33 commits nos últimos 14 dias)_ — `React` `TypeScript` `Tailwind CSS` `Express` `MongoDB`
+> **🎯 Foco Atual:** 💰 [**Finance OS**](https://github.com/Finance-SOS/Finance-OS) _(30 commits nos últimos 14 dias)_ — `React` `TypeScript` `Tailwind CSS` `Express` `MongoDB`
 >
 > Último commit em `26/12/2026`: [`3f9f68e`](https://github.com/Finance-SOS/Finance-OS/commit/3f9f68eac668e667ed9ff0b6c28bac9f624b681d) — feat: add GitHub Actions workflow to build and release Android APK &bull; [Ver Deploy](https://www.osfinance.com.br/)
 <!-- CURRENT_FOCUS:END -->
@@ -84,6 +84,19 @@ Sou **Técnico em Informática** e formando em **Sistemas de Informação (FAESA
 | **🎓 College** | Monorepositório e vitrine interativa reunindo os códigos e projetos de 19 disciplinas da graduação em Sistemas de Informação (como SGBus, Recicla Capixaba e Delivery Web App). | `Next.js` `TypeScript` `Tailwind CSS` `C` `Python` | [Deploy](https://rafaelmm16.github.io/College/) &bull; [Código](https://github.com/rafaelmm16/College) |
 | **🎨 Web Development** | Diretório interativo com 22 projetos front-end: clones de interfaces (Netflix, YouTube, Pinterest, Apple), landing pages, telas de login, componentes UI e laboratórios JS. | `HTML5` `CSS3` `JavaScript` `Tailwind CSS` `Bootstrap` | [Deploy](https://rafaelmm16.github.io/Web-Development/) &bull; [Código](https://github.com/rafaelmm16/Web-Development) |
 <!-- PROJECTS:END -->
+
+---
+
+### 📦 Últimas Releases
+
+> Versões publicadas e builds mais recentes sincronizados automaticamente via GitHub Actions.
+
+<!-- RELEASES:START -->
+| Data | Projeto | Versão | Release |
+| :---: | :--- | :---: | :--- |
+| `26/12/2026` | [**Finance OS**](https://github.com/Finance-SOS/Finance-OS) | [`v3.0.5`](https://github.com/Finance-SOS/Finance-OS/releases/tag/v3.0.5) | Finanças v3.0.5 &bull; [Download](https://github.com/Finance-SOS/Finance-OS/releases/download/v3.0.5/Financas-v3.0.5-release.apk) |
+| `22/12/2026` | [**Florescer**](https://github.com/rafaelmm16/Florescer) | [`v1.0.0`](https://github.com/rafaelmm16/Florescer/releases/tag/v1.0.0) | Florescer v1.0.0 &bull; [Download](https://github.com/rafaelmm16/Florescer/releases/download/v1.0.0/florescer-v1.0.0.apk) |
+<!-- RELEASES:END -->
 
 ---
 
@@ -151,6 +164,9 @@ Sou **Técnico em Informática** e formando em **Sistemas de Informação (FAESA
   </details>
 </div>
 
+<!-- WAKATIME:START -->
+<!-- WAKATIME:END -->
+
 ---
 
 ### ⚡ Atividade Recente
@@ -160,12 +176,12 @@ Sou **Técnico em Informática** e formando em **Sistemas de Informação (FAESA
 <!-- ACTIVITY:START -->
 | Data | Ação | Repositório | Detalhes |
 | :---: | :--- | :--- | :--- |
+| `27/12/2026` | 📝 Commit | [**Portfólio Pessoal**](https://github.com/rafaelmm16/rafaelmm16.github.io) | [`8e5adaf`](https://github.com/rafaelmm16/rafaelmm16.github.io/commit/8e5adafa90028c6b92e3c12bba7f41f61370eaf6) — feat: add home page, command menu, and finance os components and data |
+| `27/12/2026` | 📝 Commit | [**Portfólio Pessoal**](https://github.com/rafaelmm16/rafaelmm16.github.io) | [`da22469`](https://github.com/rafaelmm16/rafaelmm16.github.io/commit/da224698be7a0f8ec13d3446e415638f5545a49a) — feat: add home page content, navigation, and work experience components |
 | `27/12/2026` | 📝 Commit | [**Finance OS Releases**](https://github.com/Finance-SOS/Finance-OS-Releases) | [`c069610`](https://github.com/Finance-SOS/Finance-OS-Releases/commit/c0696102b6c7c1c59a0718c78a7ced6bbda4f752) — docs: remove line breaks and spacing from README badges |
 | `26/12/2026` | 🏷️ Release | [**Finance OS Releases**](https://github.com/Finance-SOS/Finance-OS-Releases) | [v3.0.5](https://github.com/Finance-SOS/Finance-OS-Releases/releases/tag/v3.0.5) — Finanças Android v3.0.5 |
 | `26/12/2026` | 📝 Commit | [**Finance OS**](https://github.com/Finance-SOS/Finance-OS) | [`3f9f68e`](https://github.com/Finance-SOS/Finance-OS/commit/3f9f68eac668e667ed9ff0b6c28bac9f624b681d) — feat: add GitHub Actions workflow to build and release Android APK |
 | `26/12/2026` | 📝 Commit | [**Finance OS Docs**](https://github.com/Finance-SOS/Finance-OS-Docs) | [`189511a`](https://github.com/Finance-SOS/Finance-OS-Docs/commit/189511a342f715cc79c963a6aefd8b612a4984ab) — feat: add custom theme, layout, and home sections for Vitepress documen… |
-| `26/12/2026` | 📝 Commit | [**Finance OS Docs**](https://github.com/Finance-SOS/Finance-OS-Docs) | [`ed1f944`](https://github.com/Finance-SOS/Finance-OS-Docs/commit/ed1f944b775d11f0cd533897b431fb1ab69f8e38) — feat: initialize VitePress documentation site with Ocean Teal theme and… |
-| `26/12/2026` | 📝 Commit | [**Finance OS Status**](https://github.com/Finance-SOS/Finance-OS-Status) | [`64a7e1c`](https://github.com/Finance-SOS/Finance-OS-Status/commit/64a7e1c95923b843903d96d377ecef34c0102b4a) — feat: add GitHub Actions workflows for Upptime monitoring and update co… |
 <!-- ACTIVITY:END -->
 
 ---
@@ -192,6 +208,6 @@ Seja para trocar ideias sobre desenvolvimento, infraestrutura, discutir novos pr
 
 <!-- LAST_UPDATED:START -->
 <p align="center">
-  <sub>🤖 Atualizado automaticamente via <a href="https://github.com/rafaelmm16/rafaelmm16/actions/workflows/update-readme.yml">GitHub Actions</a> &bull; Dark &amp; Light Mode nativo &bull; Última sincronização: <strong>27/12/2026 às 11:24 BRT</strong></sub>
+  <sub>🤖 Atualizado automaticamente via <a href="https://github.com/rafaelmm16/rafaelmm16/actions/workflows/update-readme.yml">GitHub Actions</a> &bull; Dark &amp; Light Mode nativo &bull; Última sincronização: <strong>27/12/2026 às 11:49 BRT</strong></sub>
 </p>
 <!-- LAST_UPDATED:END -->

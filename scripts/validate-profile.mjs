@@ -10,7 +10,11 @@
 
 import fs from "node:fs";
 import path from "node:path";
-import { README_MARKERS, USERNAME } from "./lib/config.mjs";
+import {
+  OPTIONAL_README_MARKERS,
+  README_MARKERS,
+  USERNAME,
+} from "./lib/config.mjs";
 
 const LINK_CHECK_TIMEOUT_MS = 8_000;
 const LINK_CONCURRENCY = 6;
@@ -147,6 +151,7 @@ export async function runValidation(rootDir = process.cwd(), options = {}) {
   const readmePath = path.join(rootDir, "README.md");
   const assetsDir = path.join(rootDir, "assets");
   const dataPath = path.join(rootDir, "data", "profile-data.json");
+  const historyPath = path.join(rootDir, "data", "metrics-history.json");
 
   if (!fs.existsSync(readmePath)) {
     errors.push("README.md não encontrado na raiz do repositório.");
@@ -172,6 +177,23 @@ export async function runValidation(rootDir = process.cwd(), options = {}) {
       if (!body) {
         warnings.push(`Seção vazia entre ${startMarker} e ${endMarker}.`);
       }
+    }
+  }
+
+  for (const [startMarker, endMarker] of OPTIONAL_README_MARKERS) {
+    const startIdx = readmeContent.indexOf(startMarker);
+    const endIdx = readmeContent.indexOf(endMarker);
+    if (startIdx === -1 && endIdx === -1) {
+      continue;
+    }
+    if (startIdx === -1 || endIdx === -1) {
+      errors.push(
+        `Marcadores opcionais incompletos no README.md: ${startMarker} / ${endMarker}`
+      );
+    } else if (endIdx < startIdx) {
+      errors.push(
+        `Marcadores opcionais invertidos no README.md: ${endMarker} aparece antes de ${startMarker}.`
+      );
     }
   }
 
@@ -231,6 +253,23 @@ export async function runValidation(rootDir = process.cwd(), options = {}) {
     warnings.push(
       "data/profile-data.json ainda não foi gerado (rode node scripts/update-readme.mjs ou export-portfolio-data.mjs)."
     );
+  }
+
+  // 4b) Validação do data/metrics-history.json (se existir)
+  if (fs.existsSync(historyPath)) {
+    try {
+      const parsedHistory = JSON.parse(fs.readFileSync(historyPath, "utf8"));
+      if (
+        parsedHistory.schemaVersion !== 1 ||
+        !Array.isArray(parsedHistory.snapshots)
+      ) {
+        errors.push(
+          "data/metrics-history.json: estrutura inválida (esperado schemaVersion: 1 e array snapshots)."
+        );
+      }
+    } catch (err) {
+      errors.push(`data/metrics-history.json inválido: ${err.message}`);
+    }
   }
 
   // 5) Verificação opcional de links externos

@@ -9,6 +9,8 @@ export const TOKEN =
   "";
 
 export const MAX_PROJECTS = 7;
+export const MAX_RELEASES = 5;
+export const MAX_RELEASES_PER_REPO = 1;
 export const MAX_ACTIVITY = 6;
 export const MAX_ACTIVITY_PER_REPO = 2;
 export const TOP_LANGS_COUNT = 6;
@@ -21,10 +23,17 @@ export const CURRENT_FOCUS_WINDOW_DAYS = 14;
 // Repositórios públicos de organizações onde você colabora e deseja exibir nos destaques
 export const EXTRA_REPOS = ["Finance-SOS/Finance-OS"];
 
+// Repositórios extras monitorados para o bloco de Últimas Releases (além de repos + EXTRA_REPOS)
+export const EXTRA_RELEASE_REPOS = [];
+
 export const CURRENT_FOCUS_START_MARKER = "<!-- CURRENT_FOCUS:START -->";
 export const CURRENT_FOCUS_END_MARKER = "<!-- CURRENT_FOCUS:END -->";
 export const PROJECTS_START_MARKER = "<!-- PROJECTS:START -->";
 export const PROJECTS_END_MARKER = "<!-- PROJECTS:END -->";
+export const RELEASES_START_MARKER = "<!-- RELEASES:START -->";
+export const RELEASES_END_MARKER = "<!-- RELEASES:END -->";
+export const WAKATIME_START_MARKER = "<!-- WAKATIME:START -->";
+export const WAKATIME_END_MARKER = "<!-- WAKATIME:END -->";
 export const ACTIVITY_START_MARKER = "<!-- ACTIVITY:START -->";
 export const ACTIVITY_END_MARKER = "<!-- ACTIVITY:END -->";
 export const LAST_UPDATED_START_MARKER = "<!-- LAST_UPDATED:START -->";
@@ -33,8 +42,13 @@ export const LAST_UPDATED_END_MARKER = "<!-- LAST_UPDATED:END -->";
 export const README_MARKERS = [
   [CURRENT_FOCUS_START_MARKER, CURRENT_FOCUS_END_MARKER],
   [PROJECTS_START_MARKER, PROJECTS_END_MARKER],
+  [RELEASES_START_MARKER, RELEASES_END_MARKER],
   [ACTIVITY_START_MARKER, ACTIVITY_END_MARKER],
   [LAST_UPDATED_START_MARKER, LAST_UPDATED_END_MARKER],
+];
+
+export const OPTIONAL_README_MARKERS = [
+  [WAKATIME_START_MARKER, WAKATIME_END_MARKER],
 ];
 
 export const IGNORED_REPOS = new Set([USERNAME.toLowerCase(), ".github"]);

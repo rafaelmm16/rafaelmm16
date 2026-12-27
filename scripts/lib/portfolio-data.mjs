@@ -15,6 +15,8 @@ export function buildPortfolioData({
   deployStatusMap,
   recentActivity,
   currentFocus,
+  latestReleases = null,
+  metricsHistory = null,
 }) {
   const projects = (featuredRepos || []).map((repo) => {
     const key = repo.name.toLowerCase();
@@ -134,5 +136,21 @@ export function buildPortfolioData({
       repoName: item.repoName,
       repoUrl: item.repoUrl,
     })),
+    ...(latestReleases?.items?.length
+      ? {
+          latestReleases: latestReleases.items.map((rel) => ({
+            date: rel.date,
+            repoName: rel.repoName,
+            repoUrl: rel.repoUrl,
+            tag: rel.tag,
+            name: rel.name,
+            url: rel.url,
+            downloadUrl: rel.downloadAsset?.url || null,
+          })),
+        }
+      : {}),
+    ...(metricsHistory?.snapshots?.length
+      ? { metricsHistory: metricsHistory.snapshots }
+      : {}),
   };
 }

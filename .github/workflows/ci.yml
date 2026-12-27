@@ -7,8 +7,11 @@ on:
       - "scripts/**"
       - "tests/**"
       - "README.md"
+      - ".markdownlint.json"
+      - ".github/workflows/**"
       - "assets/*.svg"
       - "data/profile-data.json"
+      - "data/metrics-history.json"
   pull_request:
 
 jobs:
@@ -27,5 +30,10 @@ jobs:
       - name: Run unit tests
         run: node --test tests/*.test.mjs
 
+      - name: Lint README with markdownlint
+        uses: DavidAnson/markdownlint-cli2-action@v19
+        with:
+          globs: README.md
+
       - name: Validate profile integrity
-        run: node scripts/validate-profile.mjs
+        run: node scripts/validate-profile.mjs --strict

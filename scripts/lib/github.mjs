@@ -1,10 +1,13 @@
 import {
   ACTIVITY_GRAPH_DAYS,
   DEPLOY_CHECK_TIMEOUT_MS,
+  EXTRA_RELEASE_REPOS,
   EXTRA_REPOS,
   IGNORED_REPOS,
   MAX_ACTIVITY,
   MAX_ACTIVITY_PER_REPO,
+  MAX_RELEASES,
+  MAX_RELEASES_PER_REPO,
   REQUEST_TIMEOUT_MS,
   TIME_ZONE,
   TOKEN,
@@ -121,6 +124,122 @@ export async function fetchExtraRepos() {
   );
 
   return results.filter(Boolean);
+}
+
+export function selectLatestReleases(
+  releases,
+  maxItems = MAX_RELEASES,
+  maxPerRepo = MAX_RELEASES_PER_REPO
+) {
+  const sorted = [...releases].sort((a, b) => b.timestamp - a.timestamp);
+  const selected = [];
+  const perRepoCount = new Map();
+
+  for (const rel of sorted) {
+    const repoKey = String(rel.repoFullName || rel.repoName || "").toLowerCase();
+    const count = perRepoCount.get(repoKey) || 0;
+    if (count >= maxPerRepo) continue;
+    perRepoCount.set(repoKey, count + 1);
+    selected.push(rel);
+    if (selected.length >= maxItems) break;
+  }
+
+  return selected;
+}
+
+export async function fetchLatestReleases(repos = []) {
+  const targetMap = new Map();
+
+  for (const repo of repos) {
+    if (
+      !repo?.full_name ||
+      repo.fork ||
+      repo.archived ||
+      repo.private ||
+      IGNORED_REPOS.has(String(repo.name || "").toLowerCase())
+    ) {
+      continue;
+    }
+    targetMap.set(repo.full_name.toLowerCase(), {
+      fullName: repo.full_name,
+      name: repo.name,
+      htmlUrl: repo.html_url || `https://github.com/${repo.full_name}`,
+    });
+  }
+
+  for (const fullName of EXTRA_RELEASE_REPOS) {
+    const key = fullName.toLowerCase();
+    if (!targetMap.has(key)) {
+      const name = fullName.includes("/") ? fullName.split("/")[1] : fullName;
+      targetMap.set(key, {
+        fullName,
+        name,
+        htmlUrl: `https://github.com/${fullName}`,
+      });
+    }
+  }
+
+  const targets = Array.from(targetMap.values());
+  let succeededCount = 0;
+
+  const perRepoReleases = await Promise.all(
+    targets.map(async (target) => {
+      try {
+        const list = await fetchJson(
+          `https://api.github.com/repos/${target.fullName}/releases?per_page=3`
+        );
+        succeededCount += 1;
+        if (!Array.isArray(list)) return [];
+
+        return list
+          .filter((rel) => rel && !rel.draft)
+          .map((rel) => {
+            const rawDate = rel.published_at || rel.created_at;
+            const timestamp = new Date(rawDate).getTime();
+            const assets = Array.isArray(rel.assets) ? rel.assets : [];
+            const preferredAsset =
+              assets.find((a) => /\.apk$/i.test(a.name || "")) ||
+              assets.find((a) => /\.(exe|msi|dmg|AppImage|deb|zip)$/i.test(a.name || "")) ||
+              null;
+
+            return {
+              repoFullName: target.fullName,
+              repoName: target.name,
+              repoUrl: target.htmlUrl,
+              tag: rel.tag_name || rel.name || "release",
+              name: rel.name || rel.tag_name || "Release",
+              url:
+                rel.html_url ||
+                `${target.htmlUrl}/releases/tag/${encodeURIComponent(
+                  rel.tag_name || ""
+                )}`,
+              prerelease: Boolean(rel.prerelease),
+              timestamp: Number.isNaN(timestamp) ? 0 : timestamp,
+              date: formatDateBR(timestamp),
+              downloadAsset: preferredAsset
+                ? {
+                    name: preferredAsset.name,
+                    url: preferredAsset.browser_download_url,
+                    downloads: Number(preferredAsset.download_count) || 0,
+                  }
+                : null,
+            };
+          });
+      } catch (err) {
+        console.warn(
+          `Aviso: falha ao buscar releases de ${target.fullName}:`,
+          err.message
+        );
+        return [];
+      }
+    })
+  );
+
+  const flat = perRepoReleases.flat().filter((r) => r.timestamp > 0);
+  return {
+    ok: succeededCount > 0,
+    items: selectLatestReleases(flat),
+  };
 }
 
 export async function fetchRecentCommits(perPage = 100) {

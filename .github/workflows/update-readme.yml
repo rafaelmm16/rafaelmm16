@@ -32,6 +32,8 @@ jobs:
         env:
           # Opcional: crie o secret PROFILE_TOKEN (PAT com escopo read:user) para incluir contribuições privadas
           GITHUB_TOKEN: ${{ secrets.PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
+          # Opcional: crie o secret WAKATIME_API_KEY para exibir horas de código da semana
+          WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
           GITHUB_USERNAME: rafaelmm16
         run: node scripts/update-readme.mjs
 
@@ -50,11 +52,18 @@ jobs:
         run: node scripts/validate-profile.mjs
 
       - name: Commit and push if changed
+        id: commit
         run: |
-          TRACKED_FILES="README.md data/profile-data.json assets/github-stats.svg assets/github-stats-light.svg assets/top-langs.svg assets/top-langs-light.svg assets/github-streak.svg assets/github-streak-light.svg assets/activity-graph.svg assets/activity-graph-light.svg assets/coding-rhythm.svg assets/coding-rhythm-light.svg assets/github-snake.svg assets/github-snake-light.svg"
+          TRACKED_FILES="README.md data/profile-data.json data/metrics-history.json assets/github-stats.svg assets/github-stats-light.svg assets/top-langs.svg assets/top-langs-light.svg assets/github-streak.svg assets/github-streak-light.svg assets/activity-graph.svg assets/activity-graph-light.svg assets/coding-rhythm.svg assets/coding-rhythm-light.svg assets/github-snake.svg assets/github-snake-light.svg"
           if [ -z "$(git status --porcelain $TRACKED_FILES)" ]; then
-            echo "Nenhuma alteração detectada no README.md, nos cards SVG ou no profile-data.json."
+            echo "portfolio_changed=false" >> "$GITHUB_OUTPUT"
+            echo "Nenhuma alteração detectada no README.md, nos cards SVG ou nos JSONs."
             exit 0
+          fi
+          if [ -n "$(git status --porcelain data/profile-data.json)" ]; then
+            echo "portfolio_changed=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "portfolio_changed=false" >> "$GITHUB_OUTPUT"
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -62,3 +71,22 @@ jobs:
           git commit -m "docs: auto-update README activity, projects and GitHub stats"
           git pull --rebase
           git push
+
+      - name: Notify portfolio repository (rafaelmm16.github.io)
+        if: steps.commit.outputs.portfolio_changed == 'true'
+        continue-on-error: true
+        env:
+          # Opcional: configure PORTFOLIO_DISPATCH_TOKEN ou PROFILE_DISPATCH_TOKEN (PAT com contents:write em rafaelmm16.github.io)
+          DISPATCH_TOKEN: ${{ secrets.PORTFOLIO_DISPATCH_TOKEN || secrets.PROFILE_DISPATCH_TOKEN || secrets.PROFILE_TOKEN }}
+        run: |
+          if [ -z "$DISPATCH_TOKEN" ]; then
+            echo "Info: nenhum PAT de dispatch configurado para notificar rafaelmm16.github.io."
+            exit 0
+          fi
+          curl -fsSL -X POST \
+            -H "Accept: application/vnd.github+json" \
+            -H "Authorization: Bearer $DISPATCH_TOKEN" \
+            -H "X-GitHub-Api-Version: 2022-11-28" \
+            https://api.github.com/repos/rafaelmm16/rafaelmm16.github.io/dispatches \
+            -d '{"event_type":"profile-data-updated","client_payload":{"source":"rafaelmm16/rafaelmm16"}}'
+          echo "Notificação enviada para rafaelmm16/rafaelmm16.github.io."

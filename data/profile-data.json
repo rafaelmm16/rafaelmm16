@@ -11,7 +11,7 @@
     "createdAt": "2018-06-02T16:50:44Z"
   },
   "stats": {
-    "totalCommits": 728,
+    "totalCommits": 735,
     "publicRepos": 12,
     "ownRepos": 11,
     "totalPRs": 7,
@@ -51,7 +51,7 @@
     ]
   },
   "streak": {
-    "totalContributions": 907,
+    "totalContributions": 914,
     "totalRange": "2 jun. 2018 – Presente",
     "currentStreak": 8,
     "currentRange": "20 dez. – 27 dez. 2026",
@@ -177,36 +177,36 @@
       },
       {
         "date": "2026-12-27",
-        "count": 1
+        "count": 8
       }
     ]
   },
   "codingRhythm": {
-    "sampleSize": 94,
+    "sampleSize": 73,
     "peakPeriod": "afternoon",
     "persona": "Ritmo Vespertino",
-    "peakWeekday": "Sábado",
+    "peakWeekday": "Segunda",
     "periods": [
       {
         "id": "morning",
         "label": "Manhã",
         "range": "06h–11h",
-        "count": 27,
-        "percent": 28.7
+        "count": 19,
+        "percent": 26
       },
       {
         "id": "afternoon",
         "label": "Tarde",
         "range": "12h–17h",
-        "count": 45,
-        "percent": 47.9
+        "count": 41,
+        "percent": 56.2
       },
       {
         "id": "evening",
         "label": "Noite",
         "range": "18h–23h",
-        "count": 22,
-        "percent": 23.4
+        "count": 13,
+        "percent": 17.8
       },
       {
         "id": "lateNight",
@@ -221,50 +221,50 @@
         "id": "sun",
         "short": "Dom",
         "label": "Domingo",
-        "count": 2,
-        "percent": 2.1
+        "count": 5,
+        "percent": 6.8
       },
       {
         "id": "mon",
         "short": "Seg",
         "label": "Segunda",
-        "count": 22,
-        "percent": 23.4
+        "count": 19,
+        "percent": 26
       },
       {
         "id": "tue",
         "short": "Ter",
         "label": "Terça",
-        "count": 12,
-        "percent": 12.8
+        "count": 10,
+        "percent": 13.7
       },
       {
         "id": "wed",
         "short": "Qua",
         "label": "Quarta",
-        "count": 15,
-        "percent": 16
+        "count": 12,
+        "percent": 16.4
       },
       {
         "id": "thu",
         "short": "Qui",
         "label": "Quinta",
-        "count": 9,
-        "percent": 9.6
+        "count": 0,
+        "percent": 0
       },
       {
         "id": "fri",
         "short": "Sex",
         "label": "Sexta",
-        "count": 11,
-        "percent": 11.7
+        "count": 9,
+        "percent": 12.3
       },
       {
         "id": "sat",
         "short": "Sáb",
         "label": "Sábado",
-        "count": 23,
-        "percent": 24.5
+        "count": 18,
+        "percent": 24.7
       }
     ]
   },
@@ -280,7 +280,7 @@
       "Express",
       "MongoDB"
     ],
-    "commitCountInWindow": 35,
+    "commitCountInWindow": 29,
     "windowDays": 14,
     "homepage": "https://www.osfinance.com.br/",
     "deployStatus": "online",
@@ -311,7 +311,7 @@
       "repoUrl": "https://github.com/rafaelmm16/rafaelmm16.github.io",
       "homepage": "https://rafaelmm16.github.io/",
       "deployStatus": "online",
-      "pushedAt": "2026-12-26T21:56:53Z"
+      "pushedAt": "2026-12-27T14:41:14Z"
     },
     {
       "slug": "finance-os",
@@ -454,6 +454,27 @@
   ],
   "recentActivity": [
     {
+      "date": "27/12/2026",
+      "timestamp": 1798382473000,
+      "action": "📝 Commit",
+      "repoName": "rafaelmm16.github.io",
+      "repoUrl": "https://github.com/rafaelmm16/rafaelmm16.github.io"
+    },
+    {
+      "date": "27/12/2026",
+      "timestamp": 1798382058000,
+      "action": "📝 Commit",
+      "repoName": "rafaelmm16.github.io",
+      "repoUrl": "https://github.com/rafaelmm16/rafaelmm16.github.io"
+    },
+    {
+      "date": "27/12/2026",
+      "timestamp": 1798373904000,
+      "action": "📝 Commit",
+      "repoName": "Finance-OS-Releases",
+      "repoUrl": "https://github.com/Finance-SOS/Finance-OS-Releases"
+    },
+    {
       "date": "26/12/2026",
       "timestamp": 1798332979000,
       "action": "🏷️ Release",
@@ -469,31 +490,76 @@
     },
     {
       "date": "26/12/2026",
-      "timestamp": 1798332824000,
-      "action": "🏷️ Release",
-      "repoName": "Finance-OS-Releases",
-      "repoUrl": "https://github.com/Finance-SOS/Finance-OS-Releases"
-    },
-    {
-      "date": "26/12/2026",
-      "timestamp": 1798332705000,
-      "action": "📝 Commit",
-      "repoName": "Finance-OS",
-      "repoUrl": "https://github.com/Finance-SOS/Finance-OS"
-    },
-    {
-      "date": "26/12/2026",
-      "timestamp": 1798332642000,
-      "action": "📝 Commit",
-      "repoName": ".github",
-      "repoUrl": "https://github.com/Finance-SOS/.github"
-    },
-    {
-      "date": "26/12/2026",
       "timestamp": 1798332024000,
       "action": "📝 Commit",
       "repoName": "Finance-OS-Docs",
       "repoUrl": "https://github.com/Finance-SOS/Finance-OS-Docs"
+    }
+  ],
+  "latestReleases": [
+    {
+      "date": "26/12/2026",
+      "repoName": "Finance-OS",
+      "repoUrl": "https://github.com/Finance-SOS/Finance-OS",
+      "tag": "v3.0.5",
+      "name": "Finanças v3.0.5",
+      "url": "https://github.com/Finance-SOS/Finance-OS/releases/tag/v3.0.5",
+      "downloadUrl": "https://github.com/Finance-SOS/Finance-OS/releases/download/v3.0.5/Financas-v3.0.5-release.apk"
+    },
+    {
+      "date": "22/12/2026",
+      "repoName": "Florescer",
+      "repoUrl": "https://github.com/rafaelmm16/Florescer",
+      "tag": "v1.0.0",
+      "name": "Florescer v1.0.0",
+      "url": "https://github.com/rafaelmm16/Florescer/releases/tag/v1.0.0",
+      "downloadUrl": "https://github.com/rafaelmm16/Florescer/releases/download/v1.0.0/florescer-v1.0.0.apk"
+    },
+    {
+      "date": "05/12/2026",
+      "repoName": "Nightfall-Survivors",
+      "repoUrl": "https://github.com/rafaelmm16/Nightfall-Survivors",
+      "tag": "android-latest",
+      "name": "Nightfall Survivors — Android APK (Latest)",
+      "url": "https://github.com/rafaelmm16/Nightfall-Survivors/releases/tag/android-latest",
+      "downloadUrl": "https://github.com/rafaelmm16/Nightfall-Survivors/releases/download/android-latest/nightfall-survivors.apk"
+    }
+  ],
+  "metricsHistory": [
+    {
+      "period": "2026-12",
+      "date": "2026-12-27",
+      "totalCommits": 735,
+      "totalContributions": 914,
+      "currentStreak": 8,
+      "longestStreak": 28,
+      "publicRepos": 12,
+      "ownRepos": 11,
+      "totalPRs": 7,
+      "totalStars": 0,
+      "followers": 17,
+      "topLanguages": [
+        {
+          "name": "TypeScript",
+          "percent": 29
+        },
+        {
+          "name": "Python",
+          "percent": 19.9
+        },
+        {
+          "name": "C",
+          "percent": 17.1
+        },
+        {
+          "name": "JavaScript",
+          "percent": 13.3
+        },
+        {
+          "name": "C++",
+          "percent": 10.5
+        }
+      ]
     }
   ]
 }

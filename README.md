@@ -48,7 +48,7 @@ Sou **Técnico em Informática** e formando em **Sistemas de Informação (FAESA
 - 🌐 Explore meu portfólio completo, currículo e projetos em [**rafaelmm16.github.io**](https://rafaelmm16.github.io/)
 
 <!-- CURRENT_FOCUS:START -->
-> **🎯 Foco Atual:** 💰 [**Finance OS**](https://github.com/Finance-SOS/Finance-OS) _(30 commits nos últimos 14 dias)_ — `React` `TypeScript` `Tailwind CSS` `Express` `MongoDB`
+> **🎯 Foco Atual:** 💰 [**Finance OS**](https://github.com/Finance-SOS/Finance-OS) _(29 commits nos últimos 14 dias)_ — `React` `TypeScript` `Tailwind CSS` `Express` `MongoDB`
 >
 > Último commit em `26/12/2026`: [`3f9f68e`](https://github.com/Finance-SOS/Finance-OS/commit/3f9f68eac668e667ed9ff0b6c28bac9f624b681d) — feat: add GitHub Actions workflow to build and release Android APK &bull; [Ver Deploy](https://www.osfinance.com.br/)
 <!-- CURRENT_FOCUS:END -->
@@ -96,6 +96,7 @@ Sou **Técnico em Informática** e formando em **Sistemas de Informação (FAESA
 | :---: | :--- | :---: | :--- |
 | `26/12/2026` | [**Finance OS**](https://github.com/Finance-SOS/Finance-OS) | [`v3.0.5`](https://github.com/Finance-SOS/Finance-OS/releases/tag/v3.0.5) | Finanças v3.0.5 &bull; [Download](https://github.com/Finance-SOS/Finance-OS/releases/download/v3.0.5/Financas-v3.0.5-release.apk) |
 | `22/12/2026` | [**Florescer**](https://github.com/rafaelmm16/Florescer) | [`v1.0.0`](https://github.com/rafaelmm16/Florescer/releases/tag/v1.0.0) | Florescer v1.0.0 &bull; [Download](https://github.com/rafaelmm16/Florescer/releases/download/v1.0.0/florescer-v1.0.0.apk) |
+| `05/12/2026` | [**Nightfall Survivors**](https://github.com/rafaelmm16/Nightfall-Survivors) | [`android-latest`](https://github.com/rafaelmm16/Nightfall-Survivors/releases/tag/android-latest) | Nightfall Survivors — Android APK (Latest) &bull; [Download](https://github.com/rafaelmm16/Nightfall-Survivors/releases/download/android-latest/nightfall-survivors.apk) |
 <!-- RELEASES:END -->
 
 ---
@@ -208,6 +209,6 @@ Seja para trocar ideias sobre desenvolvimento, infraestrutura, discutir novos pr
 
 <!-- LAST_UPDATED:START -->
 <p align="center">
-  <sub>🤖 Atualizado automaticamente via <a href="https://github.com/rafaelmm16/rafaelmm16/actions/workflows/update-readme.yml">GitHub Actions</a> &bull; Dark &amp; Light Mode nativo &bull; Última sincronização: <strong>27/12/2026 às 11:49 BRT</strong></sub>
+  <sub>🤖 Atualizado automaticamente via <a href="https://github.com/rafaelmm16/rafaelmm16/actions/workflows/update-readme.yml">GitHub Actions</a> &bull; Dark &amp; Light Mode nativo &bull; Última sincronização: <strong>27/12/2026 às 12:13 BRT</strong></sub>
 </p>
 <!-- LAST_UPDATED:END -->

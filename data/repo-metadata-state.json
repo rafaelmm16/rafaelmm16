@@ -36,7 +36,7 @@
     },
     "rafaelmm16/florescer": {
       "fullName": "rafaelmm16/Florescer",
-      "pushedAt": "2026-12-22T19:25:10Z",
+      "pushedAt": "2026-12-28T16:09:58Z",
       "description": "Aplicativo de rastreamento de hábitos e rotinas desenvolvido em React Native, Expo e TypeScript, com controle de streaks, heatmap de consistência, conquistas, timer de foco, notificações, biometria e backup.",
       "descriptionManaged": false,
       "topics": [
@@ -82,20 +82,20 @@
     },
     "rafaelmm16/infradesk": {
       "fullName": "rafaelmm16/InfraDesk",
-      "pushedAt": "2026-12-23T19:23:03Z",
+      "pushedAt": "2026-12-28T13:05:45Z",
       "description": "Sistema de Helpdesk e inventário/telemetria de infraestrutura de TI com SLAs, agente coletor para Active Directory e painel em Next.js, TypeScript e Docker.",
       "descriptionManaged": false,
       "topics": [
-        "powershell",
-        "typescript",
-        "nextjs",
+        "docker",
         "fastify",
-        "sqlite",
+        "nextjs",
         "nodejs",
-        "zod",
+        "powershell",
         "react",
+        "sqlite",
         "tailwindcss",
-        "docker"
+        "typescript",
+        "zod"
       ]
     },
     "rafaelmm16/nightfall-survivors": {
@@ -118,9 +118,20 @@
         "vitest"
       ]
     },
+    "rafaelmm16/pet-virtual-go": {
+      "fullName": "rafaelmm16/Pet-Virtual-Go",
+      "pushedAt": "2026-12-28T16:11:21Z",
+      "description": "Um Tamagotchi de terminal feito em Go com Bubble Tea e Lipgloss que reage em tempo real às métricas reais do seu PC — ou de um servidor remoto via agente HTTP leve.",
+      "descriptionManaged": true,
+      "topics": [
+        "golang",
+        "tui",
+        "cli"
+      ]
+    },
     "rafaelmm16/rafaelmm16": {
       "fullName": "rafaelmm16/rafaelmm16",
-      "pushedAt": "2026-12-27T05:54:21Z",
+      "pushedAt": "2026-12-28T06:49:33Z",
       "description": "Perfil dinâmico do GitHub automatizado com Node.js e GitHub Actions: cards SVG customizados, métricas de atividade e sincronização com portfólio.",
       "descriptionManaged": false,
       "topics": [
@@ -130,15 +141,15 @@
     },
     "rafaelmm16/rafaelmm16.github.io": {
       "fullName": "rafaelmm16/rafaelmm16.github.io",
-      "pushedAt": "2026-12-26T21:56:53Z",
+      "pushedAt": "2026-12-27T22:22:47Z",
       "description": "Portfólio pessoal interativo desenvolvido com Next.js, TypeScript e Tailwind CSS, com terminal interativo, command menu, suporte bilíngue (PT/EN) e integração com dados do GitHub.",
       "descriptionManaged": false,
       "topics": [
+        "framer-motion",
         "nextjs",
         "react",
         "tailwindcss",
-        "typescript",
-        "framer-motion"
+        "typescript"
       ]
     },
     "rafaelmm16/rocketseat": {

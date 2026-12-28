@@ -48,7 +48,7 @@ Sou **Técnico em Informática** e formando em **Sistemas de Informação (FAESA
 - 🌐 Explore meu portfólio completo, currículo e projetos em [**rafaelmm16.github.io**](https://rafaelmm16.github.io/)
 
 <!-- CURRENT_FOCUS:START -->
-> **🎯 Foco Atual:** 💰 [**Finance OS**](https://github.com/Finance-SOS/Finance-OS) _(26 commits nos últimos 14 dias)_ — `React` `TypeScript` `Tailwind CSS` `Express` `MongoDB`
+> **🎯 Foco Atual:** 💰 [**Finance OS**](https://github.com/Finance-SOS/Finance-OS) _(16 commits nos últimos 14 dias)_ — `React` `TypeScript` `Tailwind CSS` `Express` `MongoDB`
 >
 > Último commit em `26/12/2026`: [`3f9f68e`](https://github.com/Finance-SOS/Finance-OS/commit/3f9f68eac668e667ed9ff0b6c28bac9f624b681d) — feat: add GitHub Actions workflow to build and release Android APK &bull; [Ver Deploy](https://www.osfinance.com.br/)
 <!-- CURRENT_FOCUS:END -->
@@ -77,12 +77,12 @@ Sou **Técnico em Informática** e formando em **Sistemas de Informação (FAESA
 | Projeto | Descrição | Tecnologias | Links |
 | :--- | :--- | :--- | :---: |
 | **🌐 Portfólio Pessoal** | Portfólio interativo apresentando minha trajetória profissional, formação, certificações e vitrine integrada ao GitHub. | `Next.js` `TypeScript` `Tailwind CSS` | [Deploy](https://rafaelmm16.github.io/) &bull; [Código](https://github.com/rafaelmm16/rafaelmm16.github.io) |
+| **📦 TCG do GitHub** | Projeto desenvolvido e disponível no GitHub. | `TypeScript` | [Deploy](https://rafaelmm16.github.io/TCG-do-GitHub/) &bull; [Código](https://github.com/rafaelmm16/TCG-do-GitHub) |
+| **📱 Florescer** | Aplicativo mobile offline-first para controle de hábitos diários com streaks, heatmap de constância estilo GitHub, notificações locais e sincronização em nuvem. | `React Native` `Expo` `TypeScript` `Zustand` `Node.js` `MongoDB` | [Código](https://github.com/rafaelmm16/Florescer) |
+| **🛠️ InfraDesk** | Plataforma full-stack de inventário integrado ao Active Directory (CMDB), telemetria/ociosidade de estações e gestão de chamados com SLA, JWT, RBAC e auditoria. | `Next.js` `TypeScript` `Fastify` `SQLite` `PowerShell` | [Deploy](https://rafaelmm16.github.io/InfraDesk/) &bull; [Código](https://github.com/rafaelmm16/InfraDesk) |
 | **💰 Finance OS** | Plataforma full-stack de gestão financeira pessoal com dashboard de receitas e despesas, metas, relatórios e empacotamento Android. | `React` `TypeScript` `Tailwind CSS` `Express` `MongoDB` | [Deploy](https://www.osfinance.com.br/) &bull; [Código](https://github.com/Finance-SOS/Finance-OS) |
 | **🌙 Nightfall Survivors** | Jogo roguelite de sobrevivência gótica (estilo Vampire Survivors) com 12 caçadores, 6 mapas procedurais, co-op local, gamepad/APK Android e trilha multi-camada. | `Next.js` `React` `TypeScript` `PixiJS` `Zustand` | [Deploy](https://rafaelmm16.github.io/Nightfall-Survivors/) &bull; [Código](https://github.com/rafaelmm16/Nightfall-Survivors) |
 | **🚀 Rocketseat Hub** | Monorepositório e portal unificado reunindo 8 projetos de cursos e eventos da Rocketseat (pass.in, Cook App, My Goals, nivo.video, Orders, To-Do List API, Proffy e Ecoleta). | `Next.js` `TypeScript` `React Native` `Node.js` `Java` | [Deploy](https://rafaelmm16.github.io/Rocketseat/) &bull; [Código](https://github.com/rafaelmm16/Rocketseat) |
-| **🛠️ InfraDesk** | Plataforma full-stack de inventário integrado ao Active Directory (CMDB), telemetria/ociosidade de estações e gestão de chamados com SLA, JWT, RBAC e auditoria. | `Next.js` `TypeScript` `Fastify` `SQLite` `PowerShell` | [Deploy](https://rafaelmm16.github.io/InfraDesk/) &bull; [Código](https://github.com/rafaelmm16/InfraDesk) |
-| **🎓 College** | Monorepositório e vitrine interativa reunindo os códigos e projetos de 19 disciplinas da graduação em Sistemas de Informação (como SGBus, Recicla Capixaba e Delivery Web App). | `Next.js` `TypeScript` `Tailwind CSS` `C` `Python` | [Deploy](https://rafaelmm16.github.io/College/) &bull; [Código](https://github.com/rafaelmm16/College) |
-| **🎨 Web Development** | Diretório interativo com 22 projetos front-end: clones de interfaces (Netflix, YouTube, Pinterest, Apple), landing pages, telas de login, componentes UI e laboratórios JS. | `HTML5` `CSS3` `JavaScript` `Tailwind CSS` `Bootstrap` | [Deploy](https://rafaelmm16.github.io/Web-Development/) &bull; [Código](https://github.com/rafaelmm16/Web-Development) |
 <!-- PROJECTS:END -->
 
 ---
@@ -94,8 +94,8 @@ Sou **Técnico em Informática** e formando em **Sistemas de Informação (FAESA
 <!-- RELEASES:START -->
 | Data | Projeto | Versão | Release |
 | :---: | :--- | :---: | :--- |
+| `28/12/2026` | [**Florescer**](https://github.com/rafaelmm16/Florescer) | [`v1.0.0-build.8`](https://github.com/rafaelmm16/Florescer/releases/tag/v1.0.0-build.8) | Florescer v1.0.0-build.8 &bull; [Download](https://github.com/rafaelmm16/Florescer/releases/download/v1.0.0-build.8/florescer-v1.0.0-build.8.apk) |
 | `26/12/2026` | [**Finance OS**](https://github.com/Finance-SOS/Finance-OS) | [`v3.0.5`](https://github.com/Finance-SOS/Finance-OS/releases/tag/v3.0.5) | Finanças v3.0.5 &bull; [Download](https://github.com/Finance-SOS/Finance-OS/releases/download/v3.0.5/Financas-v3.0.5-release.apk) |
-| `22/12/2026` | [**Florescer**](https://github.com/rafaelmm16/Florescer) | [`v1.0.0`](https://github.com/rafaelmm16/Florescer/releases/tag/v1.0.0) | Florescer v1.0.0 &bull; [Download](https://github.com/rafaelmm16/Florescer/releases/download/v1.0.0/florescer-v1.0.0.apk) |
 | `05/12/2026` | [**Nightfall Survivors**](https://github.com/rafaelmm16/Nightfall-Survivors) | [`android-latest`](https://github.com/rafaelmm16/Nightfall-Survivors/releases/tag/android-latest) | Nightfall Survivors — Android APK (Latest) &bull; [Download](https://github.com/rafaelmm16/Nightfall-Survivors/releases/download/android-latest/nightfall-survivors.apk) |
 <!-- RELEASES:END -->
 
@@ -177,12 +177,12 @@ Sou **Técnico em Informática** e formando em **Sistemas de Informação (FAESA
 <!-- ACTIVITY:START -->
 | Data | Ação | Repositório | Detalhes |
 | :---: | :--- | :--- | :--- |
-| `27/12/2026` | 📝 Commit | [**Portfólio Pessoal**](https://github.com/rafaelmm16/rafaelmm16.github.io) | [`8e5adaf`](https://github.com/rafaelmm16/rafaelmm16.github.io/commit/8e5adafa90028c6b92e3c12bba7f41f61370eaf6) — feat: add home page, command menu, and finance os components and data |
-| `27/12/2026` | 📝 Commit | [**Portfólio Pessoal**](https://github.com/rafaelmm16/rafaelmm16.github.io) | [`da22469`](https://github.com/rafaelmm16/rafaelmm16.github.io/commit/da224698be7a0f8ec13d3446e415638f5545a49a) — feat: add home page content, navigation, and work experience components |
-| `27/12/2026` | 📝 Commit | [**Finance OS Releases**](https://github.com/Finance-SOS/Finance-OS-Releases) | [`c069610`](https://github.com/Finance-SOS/Finance-OS-Releases/commit/c0696102b6c7c1c59a0718c78a7ced6bbda4f752) — docs: remove line breaks and spacing from README badges |
-| `26/12/2026` | 🏷️ Release | [**Finance OS Releases**](https://github.com/Finance-SOS/Finance-OS-Releases) | [v3.0.5](https://github.com/Finance-SOS/Finance-OS-Releases/releases/tag/v3.0.5) — Finanças Android v3.0.5 |
-| `26/12/2026` | 📝 Commit | [**Finance OS**](https://github.com/Finance-SOS/Finance-OS) | [`3f9f68e`](https://github.com/Finance-SOS/Finance-OS/commit/3f9f68eac668e667ed9ff0b6c28bac9f624b681d) — feat: add GitHub Actions workflow to build and release Android APK |
-| `26/12/2026` | 📝 Commit | [**Finance OS Docs**](https://github.com/Finance-SOS/Finance-OS-Docs) | [`189511a`](https://github.com/Finance-SOS/Finance-OS-Docs/commit/189511a342f715cc79c963a6aefd8b612a4984ab) — feat: add custom theme, layout, and home sections for Vitepress documen… |
+| `28/12/2026` | 📝 Commit | [**TCG-do-GitHub**](https://github.com/rafaelmm16/TCG-do-GitHub) | [`4f0c177`](https://github.com/rafaelmm16/TCG-do-GitHub/commit/4f0c177b5f8da5b39fa27452148222af2d50b90c) — docs: add preview image and update README with new features and stack d… |
+| `28/12/2026` | 📝 Commit | [**TCG-do-GitHub**](https://github.com/rafaelmm16/TCG-do-GitHub) | [`958b033`](https://github.com/rafaelmm16/TCG-do-GitHub/commit/958b033ba83e52c211accdd84758743efffdfee5) — feat: add TCG studio and holographic card components with 3D shaders an… |
+| `28/12/2026` | 📝 Commit | [**Florescer**](https://github.com/rafaelmm16/Florescer) | [`2059b43`](https://github.com/rafaelmm16/Florescer/commit/2059b438ce04f8a2fcc8f5f7a468e3275073c98e) — feat: add GitHub Actions workflow for building and releasing Android APK |
+| `28/12/2026` | 📝 Commit | [**Florescer**](https://github.com/rafaelmm16/Florescer) | [`0796191`](https://github.com/rafaelmm16/Florescer/commit/07961918bb33dad1b2636b40c307b88fce4c254f) — docs: add screenshots and update README with feature details |
+| `28/12/2026` | 📝 Commit | [**InfraDesk**](https://github.com/rafaelmm16/InfraDesk) | [`e3a5ced`](https://github.com/rafaelmm16/InfraDesk/commit/e3a5ced73e0626f86958cca8e3f3333170ea812d) — feat: implement frontend dashboard and management views for InfraDesk |
+| `28/12/2026` | 📝 Commit | [**InfraDesk**](https://github.com/rafaelmm16/InfraDesk) | [`344ed07`](https://github.com/rafaelmm16/InfraDesk/commit/344ed07aab7a68ba2357b462b6508a37a3027efd) — feat: initialize workspace with agent, backend, and frontend packages |
 <!-- ACTIVITY:END -->
 
 ---
@@ -209,6 +209,6 @@ Seja para trocar ideias sobre desenvolvimento, infraestrutura, discutir novos pr
 
 <!-- LAST_UPDATED:START -->
 <p align="center">
-  <sub>🤖 Atualizado automaticamente via <a href="https://github.com/rafaelmm16/rafaelmm16/actions/workflows/update-readme.yml">GitHub Actions</a> &bull; Dark &amp; Light Mode nativo &bull; Última sincronização: <strong>28/12/2026 às 03:49 BRT</strong></sub>
+  <sub>🤖 Atualizado automaticamente via <a href="https://github.com/rafaelmm16/rafaelmm16/actions/workflows/update-readme.yml">GitHub Actions</a> &bull; Dark &amp; Light Mode nativo &bull; Última sincronização: <strong>28/12/2026 às 19:35 BRT</strong></sub>
 </p>
 <!-- LAST_UPDATED:END -->

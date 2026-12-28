@@ -11,50 +11,50 @@
     "createdAt": "2018-06-02T16:50:44Z"
   },
   "stats": {
-    "totalCommits": 738,
-    "publicRepos": 12,
-    "ownRepos": 11,
+    "totalCommits": 752,
+    "publicRepos": 13,
+    "ownRepos": 12,
     "totalPRs": 7,
     "totalStars": 0,
     "followers": 17,
     "topLanguages": [
       {
         "name": "TypeScript",
-        "percent": 28.99,
-        "reposCount": 8
+        "percent": 30.61,
+        "reposCount": 9
       },
       {
         "name": "Python",
-        "percent": 19.81,
+        "percent": 18.91,
         "reposCount": 2
       },
       {
         "name": "C",
-        "percent": 17.02,
+        "percent": 16.25,
         "reposCount": 2
       },
       {
         "name": "JavaScript",
-        "percent": 13.61,
-        "reposCount": 9
-      },
-      {
-        "name": "C++",
-        "percent": 10.47,
-        "reposCount": 1
+        "percent": 13.78,
+        "reposCount": 10
       },
       {
         "name": "CSS",
-        "percent": 10.1,
-        "reposCount": 7
+        "percent": 10.45,
+        "reposCount": 8
+      },
+      {
+        "name": "C++",
+        "percent": 10,
+        "reposCount": 1
       }
     ]
   },
   "streak": {
-    "totalContributions": 917,
+    "totalContributions": 941,
     "totalRange": "2 jun. 2018 – Presente",
-    "currentStreak": 8,
-    "currentRange": "20 dez. – 27 dez. 2026",
+    "currentStreak": 9,
+    "currentRange": "20 dez. – 28 dez. 2026",
     "longestStreak": 28,
     "longestRange": "21 nov. – 18 dez. 2026",
     "exactDailyCounts": true,
@@ -177,12 +177,12 @@
       },
       {
         "date": "2026-12-28",
-        "count": 0
+        "count": 24
       }
     ]
   },
   "codingRhythm": {
-    "sampleSize": 70,
+    "sampleSize": 71,
     "peakPeriod": "afternoon",
     "persona": "Ritmo Vespertino",
     "peakWeekday": "Segunda",
@@ -192,21 +192,21 @@
         "label": "Manhã",
         "range": "06h–11h",
         "count": 17,
-        "percent": 24.3
+        "percent": 23.9
       },
       {
         "id": "afternoon",
         "label": "Tarde",
         "range": "12h–17h",
-        "count": 40,
-        "percent": 57.1
+        "count": 41,
+        "percent": 57.7
       },
       {
         "id": "evening",
         "label": "Noite",
         "range": "18h–23h",
         "count": 13,
-        "percent": 18.6
+        "percent": 18.3
       },
       {
         "id": "lateNight",
@@ -221,29 +221,29 @@
         "id": "sun",
         "short": "Dom",
         "label": "Domingo",
-        "count": 5,
-        "percent": 7.1
+        "count": 3,
+        "percent": 4.2
       },
       {
         "id": "mon",
         "short": "Seg",
         "label": "Segunda",
-        "count": 19,
-        "percent": 27.1
+        "count": 28,
+        "percent": 39.4
       },
       {
         "id": "tue",
         "short": "Ter",
         "label": "Terça",
         "count": 10,
-        "percent": 14.3
+        "percent": 14.1
       },
       {
         "id": "wed",
         "short": "Qua",
         "label": "Quarta",
         "count": 12,
-        "percent": 17.1
+        "percent": 16.9
       },
       {
         "id": "thu",
@@ -256,15 +256,15 @@
         "id": "fri",
         "short": "Sex",
         "label": "Sexta",
-        "count": 6,
-        "percent": 8.6
+        "count": 0,
+        "percent": 0
       },
       {
         "id": "sat",
         "short": "Sáb",
         "label": "Sábado",
         "count": 18,
-        "percent": 25.7
+        "percent": 25.4
       }
     ]
   },
@@ -280,7 +280,7 @@
       "Express",
       "MongoDB"
     ],
-    "commitCountInWindow": 26,
+    "commitCountInWindow": 16,
     "windowDays": 14,
     "homepage": "https://www.osfinance.com.br/",
     "deployStatus": "online",
@@ -311,7 +311,73 @@
       "repoUrl": "https://github.com/rafaelmm16/rafaelmm16.github.io",
       "homepage": "https://rafaelmm16.github.io/",
       "deployStatus": "online",
-      "pushedAt": "2026-12-27T22:22:47Z"
+      "pushedAt": "2026-12-28T16:50:29Z"
+    },
+    {
+      "slug": "tcg-do-github",
+      "name": "TCG-do-GitHub",
+      "fullName": "rafaelmm16/TCG-do-GitHub",
+      "icon": "📦",
+      "title": "TCG do GitHub",
+      "pinned": false,
+      "description": "Projeto desenvolvido e disponível no GitHub.",
+      "technologies": [
+        "TypeScript"
+      ],
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "repoUrl": "https://github.com/rafaelmm16/TCG-do-GitHub",
+      "homepage": "https://rafaelmm16.github.io/TCG-do-GitHub/",
+      "deployStatus": "online",
+      "pushedAt": "2026-12-28T20:27:31Z"
+    },
+    {
+      "slug": "florescer",
+      "name": "Florescer",
+      "fullName": "rafaelmm16/Florescer",
+      "icon": "📱",
+      "title": "Florescer",
+      "pinned": false,
+      "description": "Aplicativo mobile offline-first para controle de hábitos diários com streaks, heatmap de constância estilo GitHub, notificações locais e sincronização em nuvem.",
+      "technologies": [
+        "React Native",
+        "Expo",
+        "TypeScript",
+        "Zustand",
+        "Node.js",
+        "MongoDB"
+      ],
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "repoUrl": "https://github.com/rafaelmm16/Florescer",
+      "homepage": null,
+      "deployStatus": null,
+      "pushedAt": "2026-12-28T16:09:58Z"
+    },
+    {
+      "slug": "infradesk",
+      "name": "InfraDesk",
+      "fullName": "rafaelmm16/InfraDesk",
+      "icon": "🛠️",
+      "title": "InfraDesk",
+      "pinned": false,
+      "description": "Plataforma full-stack de inventário integrado ao Active Directory (CMDB), telemetria/ociosidade de estações e gestão de chamados com SLA, JWT, RBAC e auditoria.",
+      "technologies": [
+        "Next.js",
+        "TypeScript",
+        "Fastify",
+        "SQLite",
+        "PowerShell"
+      ],
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "repoUrl": "https://github.com/rafaelmm16/InfraDesk",
+      "homepage": "https://rafaelmm16.github.io/InfraDesk/",
+      "deployStatus": "online",
+      "pushedAt": "2026-12-28T13:05:45Z"
     },
     {
       "slug": "finance-os",
@@ -381,122 +447,62 @@
       "homepage": "https://rafaelmm16.github.io/Rocketseat/",
       "deployStatus": "online",
       "pushedAt": "2026-12-23T19:27:45Z"
-    },
-    {
-      "slug": "infradesk",
-      "name": "InfraDesk",
-      "fullName": "rafaelmm16/InfraDesk",
-      "icon": "🛠️",
-      "title": "InfraDesk",
-      "pinned": false,
-      "description": "Plataforma full-stack de inventário integrado ao Active Directory (CMDB), telemetria/ociosidade de estações e gestão de chamados com SLA, JWT, RBAC e auditoria.",
-      "technologies": [
-        "Next.js",
-        "TypeScript",
-        "Fastify",
-        "SQLite",
-        "PowerShell"
-      ],
-      "language": "TypeScript",
-      "stars": 0,
-      "forks": 0,
-      "repoUrl": "https://github.com/rafaelmm16/InfraDesk",
-      "homepage": "https://rafaelmm16.github.io/InfraDesk/",
-      "deployStatus": "online",
-      "pushedAt": "2026-12-23T19:23:03Z"
-    },
-    {
-      "slug": "college",
-      "name": "College",
-      "fullName": "rafaelmm16/College",
-      "icon": "🎓",
-      "title": "College",
-      "pinned": false,
-      "description": "Monorepositório e vitrine interativa reunindo os códigos e projetos de 19 disciplinas da graduação em Sistemas de Informação (como SGBus, Recicla Capixaba e Delivery Web App).",
-      "technologies": [
-        "Next.js",
-        "TypeScript",
-        "Tailwind CSS",
-        "C",
-        "Python"
-      ],
-      "language": "C",
-      "stars": 0,
-      "forks": 0,
-      "repoUrl": "https://github.com/rafaelmm16/College",
-      "homepage": "https://rafaelmm16.github.io/College/",
-      "deployStatus": "online",
-      "pushedAt": "2026-12-23T19:17:07Z"
-    },
-    {
-      "slug": "web-development",
-      "name": "Web-Development",
-      "fullName": "rafaelmm16/Web-Development",
-      "icon": "🎨",
-      "title": "Web Development",
-      "pinned": false,
-      "description": "Diretório interativo com 22 projetos front-end: clones de interfaces (Netflix, YouTube, Pinterest, Apple), landing pages, telas de login, componentes UI e laboratórios JS.",
-      "technologies": [
-        "HTML5",
-        "CSS3",
-        "JavaScript",
-        "Tailwind CSS",
-        "Bootstrap"
-      ],
-      "language": "HTML",
-      "stars": 0,
-      "forks": 0,
-      "repoUrl": "https://github.com/rafaelmm16/Web-Development",
-      "homepage": "https://rafaelmm16.github.io/Web-Development/",
-      "deployStatus": "online",
-      "pushedAt": "2026-12-23T19:07:22Z"
     }
   ],
   "recentActivity": [
     {
-      "date": "27/12/2026",
-      "timestamp": 1798382473000,
+      "date": "28/12/2026",
+      "timestamp": 1798489647000,
       "action": "📝 Commit",
-      "repoName": "rafaelmm16.github.io",
-      "repoUrl": "https://github.com/rafaelmm16/rafaelmm16.github.io"
+      "repoName": "TCG-do-GitHub",
+      "repoUrl": "https://github.com/rafaelmm16/TCG-do-GitHub"
     },
     {
-      "date": "27/12/2026",
-      "timestamp": 1798382058000,
+      "date": "28/12/2026",
+      "timestamp": 1798489326000,
       "action": "📝 Commit",
-      "repoName": "rafaelmm16.github.io",
-      "repoUrl": "https://github.com/rafaelmm16/rafaelmm16.github.io"
+      "repoName": "TCG-do-GitHub",
+      "repoUrl": "https://github.com/rafaelmm16/TCG-do-GitHub"
     },
     {
-      "date": "27/12/2026",
-      "timestamp": 1798373904000,
+      "date": "28/12/2026",
+      "timestamp": 1798472723000,
       "action": "📝 Commit",
-      "repoName": "Finance-OS-Releases",
-      "repoUrl": "https://github.com/Finance-SOS/Finance-OS-Releases"
+      "repoName": "Florescer",
+      "repoUrl": "https://github.com/rafaelmm16/Florescer"
     },
     {
-      "date": "26/12/2026",
-      "timestamp": 1798332979000,
-      "action": "🏷️ Release",
-      "repoName": "Finance-OS-Releases",
-      "repoUrl": "https://github.com/Finance-SOS/Finance-OS-Releases"
+      "date": "28/12/2026",
+      "timestamp": 1798472441000,
+      "action": "📝 Commit",
+      "repoName": "Florescer",
+      "repoUrl": "https://github.com/rafaelmm16/Florescer"
     },
     {
-      "date": "26/12/2026",
-      "timestamp": 1798332957000,
+      "date": "28/12/2026",
+      "timestamp": 1798463135000,
       "action": "📝 Commit",
-      "repoName": "Finance-OS",
-      "repoUrl": "https://github.com/Finance-SOS/Finance-OS"
+      "repoName": "InfraDesk",
+      "repoUrl": "https://github.com/rafaelmm16/InfraDesk"
     },
     {
-      "date": "26/12/2026",
-      "timestamp": 1798332024000,
+      "date": "28/12/2026",
+      "timestamp": 1798462780000,
       "action": "📝 Commit",
-      "repoName": "Finance-OS-Docs",
-      "repoUrl": "https://github.com/Finance-SOS/Finance-OS-Docs"
+      "repoName": "InfraDesk",
+      "repoUrl": "https://github.com/rafaelmm16/InfraDesk"
     }
   ],
   "latestReleases": [
+    {
+      "date": "28/12/2026",
+      "repoName": "Florescer",
+      "repoUrl": "https://github.com/rafaelmm16/Florescer",
+      "tag": "v1.0.0-build.8",
+      "name": "Florescer v1.0.0-build.8",
+      "url": "https://github.com/rafaelmm16/Florescer/releases/tag/v1.0.0-build.8",
+      "downloadUrl": "https://github.com/rafaelmm16/Florescer/releases/download/v1.0.0-build.8/florescer-v1.0.0-build.8.apk"
+    },
     {
       "date": "26/12/2026",
       "repoName": "Finance-OS",
@@ -505,15 +511,6 @@
       "name": "Finanças v3.0.5",
       "url": "https://github.com/Finance-SOS/Finance-OS/releases/tag/v3.0.5",
       "downloadUrl": "https://github.com/Finance-SOS/Finance-OS/releases/download/v3.0.5/Financas-v3.0.5-release.apk"
-    },
-    {
-      "date": "22/12/2026",
-      "repoName": "Florescer",
-      "repoUrl": "https://github.com/rafaelmm16/Florescer",
-      "tag": "v1.0.0",
-      "name": "Florescer v1.0.0",
-      "url": "https://github.com/rafaelmm16/Florescer/releases/tag/v1.0.0",
-      "downloadUrl": "https://github.com/rafaelmm16/Florescer/releases/download/v1.0.0/florescer-v1.0.0.apk"
     },
     {
       "date": "05/12/2026",
@@ -528,36 +525,36 @@
   "metricsHistory": [
     {
       "period": "2026-12",
-      "date": "2026-12-27",
-      "totalCommits": 738,
-      "totalContributions": 917,
-      "currentStreak": 8,
+      "date": "2026-12-28",
+      "totalCommits": 752,
+      "totalContributions": 941,
+      "currentStreak": 9,
       "longestStreak": 28,
-      "publicRepos": 12,
-      "ownRepos": 11,
+      "publicRepos": 13,
+      "ownRepos": 12,
       "totalPRs": 7,
       "totalStars": 0,
       "followers": 17,
       "topLanguages": [
         {
           "name": "TypeScript",
-          "percent": 29
+          "percent": 30.6
         },
         {
           "name": "Python",
-          "percent": 19.8
+          "percent": 18.9
         },
         {
           "name": "C",
-          "percent": 17
+          "percent": 16.2
         },
         {
           "name": "JavaScript",
-          "percent": 13.6
+          "percent": 13.8
         },
         {
-          "name": "C++",
-          "percent": 10.5
+          "name": "CSS",
+          "percent": 10.4
         }
       ]
     }

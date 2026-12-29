@@ -2,8 +2,16 @@ name: Sync Repository Metadata
 
 on:
   schedule:
-    # Executa automaticamente 1x por dia às 03:17 BRT (06:17 UTC), fora de horário de pico
-    - cron: "17 6 * * *"
+    # Verifica automaticamente a cada 30 min (minutos :17 e :47, fora de pico)
+    # para detectar novos repositórios ou commits em repos sem notify-profile.yml.
+    # O script é incremental: pula em segundos repos sem novos commits.
+    - cron: "17,47 * * * *"
+  push:
+    branches: [main]
+    paths-ignore:
+      - "data/repo-metadata-state.json"
+  repository_dispatch:
+    types: [update-readme, sync-repo-metadata]
   workflow_dispatch:
     inputs:
       dry_run:

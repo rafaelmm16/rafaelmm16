@@ -152,7 +152,6 @@ Sou **Técnico em Informática** e formando em **Sistemas de Informação (FAESA
         </picture>
       </a>
     </p>
-
     <p>
       <a href="https://github.com/rafaelmm16">
         <picture>

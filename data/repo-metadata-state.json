@@ -132,7 +132,7 @@
     },
     "rafaelmm16/rafaelmm16": {
       "fullName": "rafaelmm16/rafaelmm16",
-      "pushedAt": "2026-12-29T11:11:29Z",
+      "pushedAt": "2026-12-29T12:11:24Z",
       "description": "Perfil dinâmico do GitHub automatizado com Node.js e GitHub Actions: cards SVG customizados, métricas de atividade e sincronização com portfólio.",
       "descriptionManaged": false,
       "topics": [
@@ -174,15 +174,15 @@
     },
     "rafaelmm16/tcg-do-github": {
       "fullName": "rafaelmm16/TCG-do-GitHub",
-      "pushedAt": "2026-12-28T20:27:31Z",
+      "pushedAt": "2026-12-29T12:06:19Z",
       "description": "Transforme qualquer perfil público do GitHub em uma carta colecionável holográfica 3D estilo RPG/TCG gerada dinamicamente com base nas linguagens, repositórios, estrelas, seguidores e commits recentes da conta.",
       "descriptionManaged": true,
       "topics": [
+        "css",
         "nextjs",
         "react",
         "tailwindcss",
-        "typescript",
-        "css"
+        "typescript"
       ]
     },
     "rafaelmm16/web-development": {

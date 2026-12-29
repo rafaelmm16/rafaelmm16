@@ -4,31 +4,31 @@
     {
       "period": "2026-12",
       "date": "2026-12-29",
-      "totalCommits": 753,
-      "totalContributions": 942,
+      "totalCommits": 766,
+      "totalContributions": 958,
       "currentStreak": 10,
       "longestStreak": 28,
-      "publicRepos": 13,
-      "ownRepos": 12,
+      "publicRepos": 14,
+      "ownRepos": 13,
       "totalPRs": 7,
       "totalStars": 0,
       "followers": 17,
       "topLanguages": [
         {
           "name": "TypeScript",
-          "percent": 30.6
+          "percent": 30.2
         },
         {
           "name": "Python",
-          "percent": 18.9
+          "percent": 18.6
         },
         {
           "name": "C",
-          "percent": 16.2
+          "percent": 16
         },
         {
           "name": "JavaScript",
-          "percent": 13.8
+          "percent": 15
         },
         {
           "name": "CSS",

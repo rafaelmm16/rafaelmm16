@@ -2,6 +2,16 @@
   "schemaVersion": 1,
   "username": "rafaelmm16",
   "repos": {
+    "rafaelmm16/artificial-life": {
+      "fullName": "rafaelmm16/Artificial-Life",
+      "pushedAt": "2026-12-29T17:39:55Z",
+      "description": "Um simulador 2D de Vida Artificial feito em Rust com macroquad e rand. Criaturas digitais de múltiplas espécies nascem com genes aleatórios, evoluem conforme se alimentam e através de seleção natural em tempo real.",
+      "descriptionManaged": true,
+      "topics": [
+        "rust",
+        "javascript"
+      ]
+    },
     "rafaelmm16/clicker-project": {
       "fullName": "rafaelmm16/Clicker-Project",
       "pushedAt": "2026-12-11T12:54:54Z",
@@ -132,7 +142,7 @@
     },
     "rafaelmm16/rafaelmm16": {
       "fullName": "rafaelmm16/rafaelmm16",
-      "pushedAt": "2026-12-29T12:11:24Z",
+      "pushedAt": "2026-12-29T12:11:54Z",
       "description": "Perfil dinâmico do GitHub automatizado com Node.js e GitHub Actions: cards SVG customizados, métricas de atividade e sincronização com portfólio.",
       "descriptionManaged": false,
       "topics": [
@@ -142,7 +152,7 @@
     },
     "rafaelmm16/rafaelmm16.github.io": {
       "fullName": "rafaelmm16/rafaelmm16.github.io",
-      "pushedAt": "2026-12-29T01:58:12Z",
+      "pushedAt": "2026-12-29T15:07:50Z",
       "description": "Portfólio pessoal interativo desenvolvido com Next.js, TypeScript e Tailwind CSS, com terminal interativo, command menu, suporte bilíngue (PT/EN) e integração com dados do GitHub.",
       "descriptionManaged": false,
       "topics": [

@@ -11,129 +11,129 @@
     "createdAt": "2018-06-02T16:50:44Z"
   },
   "stats": {
-    "totalCommits": 753,
-    "publicRepos": 13,
-    "ownRepos": 12,
-    "totalPRs": 7,
+    "totalCommits": 764,
+    "publicRepos": 14,
+    "ownRepos": 13,
+    "totalPRs": 9,
     "totalStars": 0,
     "followers": 17,
     "topLanguages": [
       {
         "name": "TypeScript",
-        "percent": 30.61,
+        "percent": 29.6,
         "reposCount": 9
       },
       {
         "name": "Python",
-        "percent": 18.91,
+        "percent": 18.27,
         "reposCount": 2
       },
       {
         "name": "C",
-        "percent": 16.25,
+        "percent": 15.7,
         "reposCount": 2
       },
       {
         "name": "JavaScript",
-        "percent": 13.78,
-        "reposCount": 10
+        "percent": 15.41,
+        "reposCount": 12
       },
       {
         "name": "CSS",
-        "percent": 10.45,
-        "reposCount": 8
+        "percent": 11.37,
+        "reposCount": 9
       },
       {
         "name": "C++",
-        "percent": 10,
+        "percent": 9.66,
         "reposCount": 1
       }
     ]
   },
   "streak": {
-    "totalContributions": 942,
+    "totalContributions": 954,
     "totalRange": "2 jun. 2018 – Presente",
     "currentStreak": 10,
     "currentRange": "20 dez. – 29 dez. 2026",
     "longestStreak": 28,
     "longestRange": "21 nov. – 18 dez. 2026",
-    "exactDailyCounts": true,
+    "exactDailyCounts": false,
     "recentDays": [
       {
         "date": "2026-11-30",
-        "count": 9
-      },
-      {
-        "date": "2026-12-01",
-        "count": 10
-      },
-      {
-        "date": "2026-12-02",
-        "count": 5
-      },
-      {
-        "date": "2026-12-03",
-        "count": 5
-      },
-      {
-        "date": "2026-12-04",
-        "count": 5
-      },
-      {
-        "date": "2026-12-05",
-        "count": 8
-      },
-      {
-        "date": "2026-12-06",
         "count": 2
       },
       {
+        "date": "2026-12-01",
+        "count": 2
+      },
+      {
+        "date": "2026-12-02",
+        "count": 1
+      },
+      {
+        "date": "2026-12-03",
+        "count": 1
+      },
+      {
+        "date": "2026-12-04",
+        "count": 1
+      },
+      {
+        "date": "2026-12-05",
+        "count": 2
+      },
+      {
+        "date": "2026-12-06",
+        "count": 1
+      },
+      {
         "date": "2026-12-07",
-        "count": 13
+        "count": 2
       },
       {
         "date": "2026-12-08",
-        "count": 17
-      },
-      {
-        "date": "2026-12-09",
-        "count": 7
-      },
-      {
-        "date": "2026-12-10",
-        "count": 6
-      },
-      {
-        "date": "2026-12-11",
-        "count": 12
-      },
-      {
-        "date": "2026-12-12",
-        "count": 6
-      },
-      {
-        "date": "2026-12-13",
-        "count": 7
-      },
-      {
-        "date": "2026-12-14",
-        "count": 10
-      },
-      {
-        "date": "2026-12-15",
         "count": 3
       },
       {
+        "date": "2026-12-09",
+        "count": 1
+      },
+      {
+        "date": "2026-12-10",
+        "count": 1
+      },
+      {
+        "date": "2026-12-11",
+        "count": 2
+      },
+      {
+        "date": "2026-12-12",
+        "count": 1
+      },
+      {
+        "date": "2026-12-13",
+        "count": 1
+      },
+      {
+        "date": "2026-12-14",
+        "count": 2
+      },
+      {
+        "date": "2026-12-15",
+        "count": 1
+      },
+      {
         "date": "2026-12-16",
-        "count": 11
+        "count": 2
       },
       {
         "date": "2026-12-17",
-        "count": 14
+        "count": 2
       },
       {
         "date": "2026-12-18",
-        "count": 9
+        "count": 2
       },
       {
         "date": "2026-12-19",
@@ -141,72 +141,72 @@
       },
       {
         "date": "2026-12-20",
-        "count": 2
+        "count": 1
       },
       {
         "date": "2026-12-21",
-        "count": 22
+        "count": 4
       },
       {
         "date": "2026-12-22",
-        "count": 13
+        "count": 2
       },
       {
         "date": "2026-12-23",
-        "count": 15
+        "count": 3
       },
       {
         "date": "2026-12-24",
-        "count": 2
+        "count": 1
       },
       {
         "date": "2026-12-25",
-        "count": 2
+        "count": 1
       },
       {
         "date": "2026-12-26",
-        "count": 29
+        "count": 4
       },
       {
         "date": "2026-12-27",
-        "count": 11
+        "count": 2
       },
       {
         "date": "2026-12-28",
-        "count": 24
+        "count": 4
       },
       {
         "date": "2026-12-29",
-        "count": 1
+        "count": 2
       }
     ]
   },
   "codingRhythm": {
-    "sampleSize": 70,
+    "sampleSize": 67,
     "peakPeriod": "afternoon",
     "persona": "Ritmo Vespertino",
-    "peakWeekday": "Segunda",
+    "peakWeekday": "Sábado",
     "periods": [
       {
         "id": "morning",
         "label": "Manhã",
         "range": "06h–11h",
-        "count": 17,
-        "percent": 24.3
+        "count": 19,
+        "percent": 28.4
       },
       {
         "id": "afternoon",
         "label": "Tarde",
         "range": "12h–17h",
-        "count": 40,
-        "percent": 57.1
+        "count": 35,
+        "percent": 52.2
       },
       {
         "id": "evening",
         "label": "Noite",
         "range": "18h–23h",
         "count": 13,
-        "percent": 18.6
+        "percent": 19.4
       },
       {
         "id": "lateNight",
@@ -222,28 +222,28 @@
         "short": "Dom",
         "label": "Domingo",
         "count": 3,
-        "percent": 4.3
+        "percent": 4.5
       },
       {
         "id": "mon",
         "short": "Seg",
         "label": "Segunda",
-        "count": 27,
-        "percent": 38.6
+        "count": 17,
+        "percent": 25.4
       },
       {
         "id": "tue",
         "short": "Ter",
         "label": "Terça",
-        "count": 10,
-        "percent": 14.3
+        "count": 17,
+        "percent": 25.4
       },
       {
         "id": "wed",
         "short": "Qua",
         "label": "Quarta",
         "count": 12,
-        "percent": 17.1
+        "percent": 17.9
       },
       {
         "id": "thu",
@@ -264,31 +264,31 @@
         "short": "Sáb",
         "label": "Sábado",
         "count": 18,
-        "percent": 25.7
+        "percent": 26.9
       }
     ]
   },
   "currentFocus": {
-    "repoName": "Finance-OS",
-    "title": "Finance OS",
-    "icon": "💰",
-    "repoUrl": "https://github.com/Finance-SOS/Finance-OS",
+    "repoName": "Florescer",
+    "title": "Florescer",
+    "icon": "📱",
+    "repoUrl": "https://github.com/rafaelmm16/Florescer",
     "technologies": [
-      "React",
+      "React Native",
+      "Expo",
       "TypeScript",
-      "Tailwind CSS",
-      "Express",
-      "MongoDB"
+      "Zustand",
+      "Node.js"
     ],
-    "commitCountInWindow": 15,
+    "commitCountInWindow": 13,
     "windowDays": 14,
-    "homepage": "https://www.osfinance.com.br/",
-    "deployStatus": "online",
+    "homepage": null,
+    "deployStatus": null,
     "latestCommit": {
-      "sha": "3f9f68e",
-      "message": "feat: add GitHub Actions workflow to build and release Android APK",
-      "date": "26/12/2026",
-      "url": "https://github.com/Finance-SOS/Finance-OS/commit/3f9f68eac668e667ed9ff0b6c28bac9f624b681d"
+      "sha": "2059b43",
+      "message": "feat: add GitHub Actions workflow for building and releasing Android APK",
+      "date": "28/12/2026",
+      "url": "https://github.com/rafaelmm16/Florescer/commit/2059b438ce04f8a2fcc8f5f7a468e3275073c98e"
     }
   },
   "featuredProjects": [
@@ -311,7 +311,27 @@
       "repoUrl": "https://github.com/rafaelmm16/rafaelmm16.github.io",
       "homepage": "https://rafaelmm16.github.io/",
       "deployStatus": "online",
-      "pushedAt": "2026-12-29T01:58:12Z"
+      "pushedAt": "2026-12-29T15:07:50Z"
+    },
+    {
+      "slug": "artificial-life",
+      "name": "Artificial-Life",
+      "fullName": "rafaelmm16/Artificial-Life",
+      "icon": "📦",
+      "title": "Artificial Life",
+      "pinned": false,
+      "description": "Um simulador 2D de Vida Artificial feito em Rust com macroquad e rand. Criaturas digitais de múltiplas espécies nascem com genes aleatórios, evoluem conforme se alimentam e através de seleção natural em tempo real.",
+      "technologies": [
+        "Rust",
+        "JavaScript"
+      ],
+      "language": "Rust",
+      "stars": 0,
+      "forks": 0,
+      "repoUrl": "https://github.com/rafaelmm16/Artificial-Life",
+      "homepage": "https://rafaelmm16.github.io/Artificial-Life/",
+      "deployStatus": "online",
+      "pushedAt": "2026-12-29T17:39:55Z"
     },
     {
       "slug": "tcg-do-github",
@@ -320,9 +340,13 @@
       "icon": "📦",
       "title": "TCG do GitHub",
       "pinned": false,
-      "description": "Projeto desenvolvido e disponível no GitHub.",
+      "description": "Transforme qualquer perfil público do GitHub em uma carta colecionável holográfica 3D estilo RPG/TCG gerada dinamicamente com base nas linguagens, repositórios, estrelas, seguidores e commits recentes da conta.",
       "technologies": [
-        "TypeScript"
+        "TypeScript",
+        "CSS",
+        "Next.js",
+        "React",
+        "Tailwind CSS"
       ],
       "language": "TypeScript",
       "stars": 0,
@@ -330,7 +354,7 @@
       "repoUrl": "https://github.com/rafaelmm16/TCG-do-GitHub",
       "homepage": "https://rafaelmm16.github.io/TCG-do-GitHub/",
       "deployStatus": "online",
-      "pushedAt": "2026-12-28T20:27:31Z"
+      "pushedAt": "2026-12-29T12:06:19Z"
     },
     {
       "slug": "florescer",
@@ -424,42 +448,33 @@
       "homepage": "https://rafaelmm16.github.io/Nightfall-Survivors/",
       "deployStatus": "online",
       "pushedAt": "2026-12-26T13:37:10Z"
-    },
-    {
-      "slug": "rocketseat",
-      "name": "Rocketseat",
-      "fullName": "rafaelmm16/Rocketseat",
-      "icon": "🚀",
-      "title": "Rocketseat Hub",
-      "pinned": false,
-      "description": "Monorepositório e portal unificado reunindo 8 projetos de cursos e eventos da Rocketseat (pass.in, Cook App, My Goals, nivo.video, Orders, To-Do List API, Proffy e Ecoleta).",
-      "technologies": [
-        "Next.js",
-        "TypeScript",
-        "React Native",
-        "Node.js",
-        "Java"
-      ],
-      "language": "TypeScript",
-      "stars": 0,
-      "forks": 0,
-      "repoUrl": "https://github.com/rafaelmm16/Rocketseat",
-      "homepage": "https://rafaelmm16.github.io/Rocketseat/",
-      "deployStatus": "online",
-      "pushedAt": "2026-12-23T19:27:45Z"
     }
   ],
   "recentActivity": [
     {
-      "date": "28/12/2026",
-      "timestamp": 1798489647000,
+      "date": "29/12/2026",
+      "timestamp": 1798565990000,
+      "action": "📝 Commit",
+      "repoName": "Artificial-Life",
+      "repoUrl": "https://github.com/rafaelmm16/Artificial-Life"
+    },
+    {
+      "date": "29/12/2026",
+      "timestamp": 1798561871000,
+      "action": "📝 Commit",
+      "repoName": "Artificial-Life",
+      "repoUrl": "https://github.com/rafaelmm16/Artificial-Life"
+    },
+    {
+      "date": "29/12/2026",
+      "timestamp": 1798545974000,
       "action": "📝 Commit",
       "repoName": "TCG-do-GitHub",
       "repoUrl": "https://github.com/rafaelmm16/TCG-do-GitHub"
     },
     {
       "date": "28/12/2026",
-      "timestamp": 1798489326000,
+      "timestamp": 1798489647000,
       "action": "📝 Commit",
       "repoName": "TCG-do-GitHub",
       "repoUrl": "https://github.com/rafaelmm16/TCG-do-GitHub"
@@ -477,20 +492,6 @@
       "action": "📝 Commit",
       "repoName": "Florescer",
       "repoUrl": "https://github.com/rafaelmm16/Florescer"
-    },
-    {
-      "date": "28/12/2026",
-      "timestamp": 1798463135000,
-      "action": "📝 Commit",
-      "repoName": "InfraDesk",
-      "repoUrl": "https://github.com/rafaelmm16/InfraDesk"
-    },
-    {
-      "date": "28/12/2026",
-      "timestamp": 1798462780000,
-      "action": "📝 Commit",
-      "repoName": "InfraDesk",
-      "repoUrl": "https://github.com/rafaelmm16/InfraDesk"
     }
   ],
   "latestReleases": [

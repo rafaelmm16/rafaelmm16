@@ -35,7 +35,7 @@
     Ritmo de Codificação
   </text>
   <text x="832" y="34" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#94A3B8">
-    Ritmo Vespertino • pico: Segunda
+    Ritmo Vespertino • pico: Sábado
   </text>
 
   <!-- Subheaders -->
@@ -59,9 +59,9 @@
         06h–11h
       </text>
       <rect x="142" y="-8.5" width="196" height="9" rx="4.5" fill="#1E293B" />
-      <rect x="142" y="-8.5" width="47.6" height="9" rx="4.5" fill="#38BDF8" opacity="0.72" />
+      <rect x="142" y="-8.5" width="55.6" height="9" rx="4.5" fill="#38BDF8" opacity="0.72" />
       <text x="386" y="0" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#94A3B8">
-        24%
+        28%
       </text>
     </g>
     <g transform="translate(24, 107)">
@@ -72,9 +72,9 @@
         12h–17h
       </text>
       <rect x="142" y="-8.5" width="196" height="9" rx="4.5" fill="#1E293B" />
-      <rect x="142" y="-8.5" width="112.0" height="9" rx="4.5" fill="url(#rhythmAccent)" opacity="1" />
+      <rect x="142" y="-8.5" width="102.4" height="9" rx="4.5" fill="url(#rhythmAccent)" opacity="1" />
       <text x="386" y="0" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#38BDF8">
-        57%
+        52%
       </text>
     </g>
     <g transform="translate(24, 136)">
@@ -85,7 +85,7 @@
         18h–23h
       </text>
       <rect x="142" y="-8.5" width="196" height="9" rx="4.5" fill="#1E293B" />
-      <rect x="142" y="-8.5" width="36.4" height="9" rx="4.5" fill="#38BDF8" opacity="0.72" />
+      <rect x="142" y="-8.5" width="38.0" height="9" rx="4.5" fill="#38BDF8" opacity="0.72" />
       <text x="386" y="0" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#94A3B8">
         19%
       </text>
@@ -108,32 +108,32 @@
   
     <g>
       <rect x="466" y="76" width="24" height="82" rx="6" fill="#1E293B" opacity="0.45" />
-      <rect x="466" y="148.9" width="24" height="9.1" rx="6" fill="#38BDF8" opacity="0.75" />
-      <text x="478" y="142.9" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#94A3B8">3</text>
+      <rect x="466" y="144.3" width="24" height="13.7" rx="6" fill="#38BDF8" opacity="0.75" />
+      <text x="478" y="138.3" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#94A3B8">3</text>
       <text x="478" y="174" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#64748B">
         Dom
       </text>
     </g>
     <g>
       <rect x="518" y="76" width="24" height="82" rx="6" fill="#1E293B" opacity="0.45" />
-      <rect x="518" y="76.0" width="24" height="82.0" rx="6" fill="url(#rhythmBarPeak)" opacity="1" />
-      <text x="530" y="70.0" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#38BDF8">27</text>
-      <text x="530" y="174" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#F8FAFC">
+      <rect x="518" y="80.6" width="24" height="77.4" rx="6" fill="#38BDF8" opacity="0.75" />
+      <text x="530" y="74.6" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#94A3B8">17</text>
+      <text x="530" y="174" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#64748B">
         Seg
       </text>
     </g>
     <g>
       <rect x="570" y="76" width="24" height="82" rx="6" fill="#1E293B" opacity="0.45" />
-      <rect x="570" y="127.6" width="24" height="30.4" rx="6" fill="#38BDF8" opacity="0.75" />
-      <text x="582" y="121.6" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#94A3B8">10</text>
+      <rect x="570" y="80.6" width="24" height="77.4" rx="6" fill="#38BDF8" opacity="0.75" />
+      <text x="582" y="74.6" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#94A3B8">17</text>
       <text x="582" y="174" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#64748B">
         Ter
       </text>
     </g>
     <g>
       <rect x="622" y="76" width="24" height="82" rx="6" fill="#1E293B" opacity="0.45" />
-      <rect x="622" y="121.6" width="24" height="36.4" rx="6" fill="#38BDF8" opacity="0.75" />
-      <text x="634" y="115.6" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#94A3B8">12</text>
+      <rect x="622" y="103.3" width="24" height="54.7" rx="6" fill="#38BDF8" opacity="0.75" />
+      <text x="634" y="97.3" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#94A3B8">12</text>
       <text x="634" y="174" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#64748B">
         Qua
       </text>
@@ -156,14 +156,14 @@
     </g>
     <g>
       <rect x="778" y="76" width="24" height="82" rx="6" fill="#1E293B" opacity="0.45" />
-      <rect x="778" y="103.3" width="24" height="54.7" rx="6" fill="#38BDF8" opacity="0.75" />
-      <text x="790" y="97.3" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#94A3B8">18</text>
-      <text x="790" y="174" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#64748B">
+      <rect x="778" y="76.0" width="24" height="82.0" rx="6" fill="url(#rhythmBarPeak)" opacity="1" />
+      <text x="790" y="70.0" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#38BDF8">18</text>
+      <text x="790" y="174" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#F8FAFC">
         Sáb
       </text>
     </g>
 
   <text x="24" y="200" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#64748B">
-    Baseado nos últimos 70 commits públicos (horário de Brasília)
+    Baseado nos últimos 67 commits públicos (horário de Brasília)
   </text>
 </svg>

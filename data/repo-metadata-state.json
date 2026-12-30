@@ -130,19 +130,19 @@
     },
     "rafaelmm16/pet-virtual-go": {
       "fullName": "rafaelmm16/Pet-Virtual-Go",
-      "pushedAt": "2026-12-28T17:38:54Z",
+      "pushedAt": "2026-12-29T20:18:57Z",
       "description": "Um Tamagotchi de terminal feito em Go com Bubble Tea e Lipgloss que reage em tempo real às métricas reais do seu PC — ou de múltiplos servidores remotos via agente HTTP leve.",
       "descriptionManaged": true,
       "topics": [
         "cli",
+        "github-actions",
         "golang",
-        "tui",
-        "github-actions"
+        "tui"
       ]
     },
     "rafaelmm16/rafaelmm16": {
       "fullName": "rafaelmm16/rafaelmm16",
-      "pushedAt": "2026-12-29T19:08:44Z",
+      "pushedAt": "2026-12-29T20:04:04Z",
       "description": "Perfil dinâmico do GitHub automatizado com Node.js e GitHub Actions: cards SVG customizados, métricas de atividade e sincronização com portfólio.",
       "descriptionManaged": false,
       "topics": [
@@ -152,7 +152,7 @@
     },
     "rafaelmm16/rafaelmm16.github.io": {
       "fullName": "rafaelmm16/rafaelmm16.github.io",
-      "pushedAt": "2026-12-29T15:07:50Z",
+      "pushedAt": "2026-12-29T23:44:44Z",
       "description": "Portfólio pessoal interativo desenvolvido com Next.js, TypeScript e Tailwind CSS, com terminal interativo, command menu, suporte bilíngue (PT/EN) e integração com dados do GitHub.",
       "descriptionManaged": false,
       "topics": [

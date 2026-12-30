@@ -94,8 +94,8 @@ Sou **Técnico em Informática** e formando em **Sistemas de Informação (FAESA
 <!-- RELEASES:START -->
 | Data | Projeto | Versão | Release |
 | :---: | :--- | :---: | :--- |
+| `30/12/2026` | [**Finance OS**](https://github.com/Finance-SOS/Finance-OS) | [`v3.0.7`](https://github.com/Finance-SOS/Finance-OS/releases/tag/v3.0.7) | Finanças v3.0.7 &bull; [Download](https://github.com/Finance-SOS/Finance-OS/releases/download/v3.0.7/Financas-v3.0.7-release.apk) |
 | `28/12/2026` | [**Florescer**](https://github.com/rafaelmm16/Florescer) | [`v1.0.0-build.8`](https://github.com/rafaelmm16/Florescer/releases/tag/v1.0.0-build.8) | Florescer v1.0.0-build.8 &bull; [Download](https://github.com/rafaelmm16/Florescer/releases/download/v1.0.0-build.8/florescer-v1.0.0-build.8.apk) |
-| `26/12/2026` | [**Finance OS**](https://github.com/Finance-SOS/Finance-OS) | [`v3.0.5`](https://github.com/Finance-SOS/Finance-OS/releases/tag/v3.0.5) | Finanças v3.0.5 &bull; [Download](https://github.com/Finance-SOS/Finance-OS/releases/download/v3.0.5/Financas-v3.0.5-release.apk) |
 | `05/12/2026` | [**Nightfall Survivors**](https://github.com/rafaelmm16/Nightfall-Survivors) | [`android-latest`](https://github.com/rafaelmm16/Nightfall-Survivors/releases/tag/android-latest) | Nightfall Survivors — Android APK (Latest) &bull; [Download](https://github.com/rafaelmm16/Nightfall-Survivors/releases/download/android-latest/nightfall-survivors.apk) |
 <!-- RELEASES:END -->
 
@@ -176,12 +176,12 @@ Sou **Técnico em Informática** e formando em **Sistemas de Informação (FAESA
 <!-- ACTIVITY:START -->
 | Data | Ação | Repositório | Detalhes |
 | :---: | :--- | :--- | :--- |
+| `30/12/2026` | 🏷️ Release | [**Finance OS Releases**](https://github.com/Finance-SOS/Finance-OS-Releases) | [v3.0.7](https://github.com/Finance-SOS/Finance-OS-Releases/releases/tag/v3.0.7) — Finanças Android v3.0.7 |
+| `30/12/2026` | 📝 Commit | [**Finance OS**](https://github.com/Finance-SOS/Finance-OS) | [`6c7db35`](https://github.com/Finance-SOS/Finance-OS/commit/6c7db35798aa453a6d201d86eb7705b8349c233e) — feat: add Google site verification HTML file |
+| `30/12/2026` | 📝 Commit | [**Finance OS**](https://github.com/Finance-SOS/Finance-OS) | [`dbd6643`](https://github.com/Finance-SOS/Finance-OS/commit/dbd6643f9160a514e294d0fa6976b8532ea32677) — feat: add prerendered static pages and sitemap for public SEO routes |
+| `30/12/2026` | 📝 Commit | [**Artificial-Life**](https://github.com/rafaelmm16/Artificial-Life) | [`6982984`](https://github.com/rafaelmm16/Artificial-Life/commit/6982984286d4ea893a499ac8ecffb3d2fba66ca0) — feat: implement artificial life simulation with creatures, genomes, wor… |
 | `29/12/2026` | 📝 Commit | [**Artificial-Life**](https://github.com/rafaelmm16/Artificial-Life) | [`df7a64b`](https://github.com/rafaelmm16/Artificial-Life/commit/df7a64bc1296ddb68eff63c9fd54108b2ed53b3d) — feat: add core simulation engine and rendering systems |
-| `29/12/2026` | 📝 Commit | [**Artificial-Life**](https://github.com/rafaelmm16/Artificial-Life) | [`5046c66`](https://github.com/rafaelmm16/Artificial-Life/commit/5046c6632f0098630f2f3f404bea055577c3e073) — feat: add web interface and miniquery js bundle for simulator |
 | `29/12/2026` | 📝 Commit | [**TCG-do-GitHub**](https://github.com/rafaelmm16/TCG-do-GitHub) | [`0cea168`](https://github.com/rafaelmm16/TCG-do-GitHub/commit/0cea168898012865bb2f245ab634460676f71058) — feat: add TCG card studio and 3D holographic rendering components |
-| `28/12/2026` | 📝 Commit | [**TCG-do-GitHub**](https://github.com/rafaelmm16/TCG-do-GitHub) | [`4f0c177`](https://github.com/rafaelmm16/TCG-do-GitHub/commit/4f0c177b5f8da5b39fa27452148222af2d50b90c) — docs: add preview image and update README with new features and stack d… |
-| `28/12/2026` | 📝 Commit | [**Florescer**](https://github.com/rafaelmm16/Florescer) | [`2059b43`](https://github.com/rafaelmm16/Florescer/commit/2059b438ce04f8a2fcc8f5f7a468e3275073c98e) — feat: add GitHub Actions workflow for building and releasing Android APK |
-| `28/12/2026` | 📝 Commit | [**Florescer**](https://github.com/rafaelmm16/Florescer) | [`0796191`](https://github.com/rafaelmm16/Florescer/commit/07961918bb33dad1b2636b40c307b88fce4c254f) — docs: add screenshots and update README with feature details |
 <!-- ACTIVITY:END -->
 
 ---
@@ -208,6 +208,6 @@ Seja para trocar ideias sobre desenvolvimento, infraestrutura, discutir novos pr
 
 <!-- LAST_UPDATED:START -->
 <p align="center">
-  <sub>🤖 Atualizado automaticamente via <a href="https://github.com/rafaelmm16/rafaelmm16/actions/workflows/update-readme.yml">GitHub Actions</a> &bull; Dark &amp; Light Mode nativo &bull; Última sincronização: <strong>30/12/2026 às 07:52 BRT</strong></sub>
+  <sub>🤖 Atualizado automaticamente via <a href="https://github.com/rafaelmm16/rafaelmm16/actions/workflows/update-readme.yml">GitHub Actions</a> &bull; Dark &amp; Light Mode nativo &bull; Última sincronização: <strong>30/12/2026 às 16:38 BRT</strong></sub>
 </p>
 <!-- LAST_UPDATED:END -->

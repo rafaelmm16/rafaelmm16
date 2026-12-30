@@ -4,12 +4,12 @@
   "repos": {
     "rafaelmm16/artificial-life": {
       "fullName": "rafaelmm16/Artificial-Life",
-      "pushedAt": "2026-12-29T17:39:55Z",
+      "pushedAt": "2026-12-30T11:51:28Z",
       "description": "Um simulador 2D de Vida Artificial feito em Rust com macroquad e rand. Criaturas digitais de múltiplas espécies nascem com genes aleatórios, evoluem conforme se alimentam e através de seleção natural em tempo real.",
       "descriptionManaged": true,
       "topics": [
-        "rust",
-        "javascript"
+        "javascript",
+        "rust"
       ]
     },
     "rafaelmm16/clicker-project": {
@@ -130,7 +130,7 @@
     },
     "rafaelmm16/pet-virtual-go": {
       "fullName": "rafaelmm16/Pet-Virtual-Go",
-      "pushedAt": "2026-12-29T20:18:57Z",
+      "pushedAt": "2026-12-30T12:16:14Z",
       "description": "Um Tamagotchi de terminal feito em Go com Bubble Tea e Lipgloss que reage em tempo real às métricas reais do seu PC — ou de múltiplos servidores remotos via agente HTTP leve.",
       "descriptionManaged": true,
       "topics": [
@@ -142,7 +142,7 @@
     },
     "rafaelmm16/rafaelmm16": {
       "fullName": "rafaelmm16/rafaelmm16",
-      "pushedAt": "2026-12-30T01:54:38Z",
+      "pushedAt": "2026-12-30T10:52:13Z",
       "description": "Perfil dinâmico do GitHub automatizado com Node.js e GitHub Actions: cards SVG customizados, métricas de atividade e sincronização com portfólio.",
       "descriptionManaged": false,
       "topics": [
@@ -152,7 +152,7 @@
     },
     "rafaelmm16/rafaelmm16.github.io": {
       "fullName": "rafaelmm16/rafaelmm16.github.io",
-      "pushedAt": "2026-12-29T23:44:44Z",
+      "pushedAt": "2026-12-30T14:27:30Z",
       "description": "Portfólio pessoal interativo desenvolvido com Next.js, TypeScript e Tailwind CSS, com terminal interativo, command menu, suporte bilíngue (PT/EN) e integração com dados do GitHub.",
       "descriptionManaged": false,
       "topics": [

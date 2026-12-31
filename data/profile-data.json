@@ -11,7 +11,7 @@
     "createdAt": "2018-06-02T16:50:44Z"
   },
   "stats": {
-    "totalCommits": 772,
+    "totalCommits": 775,
     "publicRepos": 14,
     "ownRepos": 13,
     "totalPRs": 7,
@@ -51,7 +51,7 @@
     ]
   },
   "streak": {
-    "totalContributions": 966,
+    "totalContributions": 969,
     "totalRange": "2 jun. 2018 – Presente",
     "currentStreak": 11,
     "currentRange": "20 dez. – 30 dez. 2026",
@@ -177,12 +177,12 @@
       },
       {
         "date": "2026-12-30",
-        "count": 6
+        "count": 9
       }
     ]
   },
   "codingRhythm": {
-    "sampleSize": 64,
+    "sampleSize": 62,
     "peakPeriod": "afternoon",
     "persona": "Ritmo Vespertino",
     "peakWeekday": "Sábado",
@@ -192,21 +192,21 @@
         "label": "Manhã",
         "range": "06h–11h",
         "count": 18,
-        "percent": 28.1
+        "percent": 29
       },
       {
         "id": "afternoon",
         "label": "Tarde",
         "range": "12h–17h",
-        "count": 33,
-        "percent": 51.6
+        "count": 31,
+        "percent": 50
       },
       {
         "id": "evening",
         "label": "Noite",
         "range": "18h–23h",
         "count": 13,
-        "percent": 20.3
+        "percent": 21
       },
       {
         "id": "lateNight",
@@ -222,28 +222,28 @@
         "short": "Dom",
         "label": "Domingo",
         "count": 3,
-        "percent": 4.7
+        "percent": 4.8
       },
       {
         "id": "mon",
         "short": "Seg",
         "label": "Segunda",
         "count": 13,
-        "percent": 20.3
+        "percent": 21
       },
       {
         "id": "tue",
         "short": "Ter",
         "label": "Terça",
-        "count": 15,
-        "percent": 23.4
+        "count": 12,
+        "percent": 19.4
       },
       {
         "id": "wed",
         "short": "Qua",
         "label": "Quarta",
-        "count": 15,
-        "percent": 23.4
+        "count": 16,
+        "percent": 25.8
       },
       {
         "id": "thu",
@@ -264,31 +264,31 @@
         "short": "Sáb",
         "label": "Sábado",
         "count": 18,
-        "percent": 28.1
+        "percent": 29
       }
     ]
   },
   "currentFocus": {
-    "repoName": "Florescer",
-    "title": "Florescer",
-    "icon": "📱",
-    "repoUrl": "https://github.com/rafaelmm16/Florescer",
+    "repoName": "Finance-OS",
+    "title": "Finance OS",
+    "icon": "💰",
+    "repoUrl": "https://github.com/Finance-SOS/Finance-OS",
     "technologies": [
-      "React Native",
-      "Expo",
+      "React",
       "TypeScript",
-      "Zustand",
-      "Node.js"
+      "Tailwind CSS",
+      "Express",
+      "MongoDB"
     ],
-    "commitCountInWindow": 13,
+    "commitCountInWindow": 11,
     "windowDays": 14,
-    "homepage": null,
-    "deployStatus": null,
+    "homepage": "https://www.osfinance.com.br/",
+    "deployStatus": "online",
     "latestCommit": {
-      "sha": "2059b43",
-      "message": "feat: add GitHub Actions workflow for building and releasing Android APK",
-      "date": "28/12/2026",
-      "url": "https://github.com/rafaelmm16/Florescer/commit/2059b438ce04f8a2fcc8f5f7a468e3275073c98e"
+      "sha": "db096c8",
+      "message": "feat: implement root App component with lazy loading and screen transitions",
+      "date": "30/12/2026",
+      "url": "https://github.com/Finance-SOS/Finance-OS/commit/db096c8f0f6d7d4a6704cebe4e2611cf4bb754ab"
     }
   },
   "featuredProjects": [
@@ -311,7 +311,7 @@
       "repoUrl": "https://github.com/rafaelmm16/rafaelmm16.github.io",
       "homepage": "https://rafaelmm16.github.io/",
       "deployStatus": "online",
-      "pushedAt": "2026-12-30T14:27:30Z"
+      "pushedAt": "2026-12-30T23:41:15Z"
     },
     {
       "slug": "finance-os",
@@ -334,7 +334,7 @@
       "repoUrl": "https://github.com/Finance-SOS/Finance-OS",
       "homepage": "https://www.osfinance.com.br/",
       "deployStatus": "online",
-      "pushedAt": "2026-12-30T16:22:38Z"
+      "pushedAt": "2026-12-30T19:44:52Z"
     },
     {
       "slug": "artificial-life",
@@ -453,21 +453,21 @@
   "recentActivity": [
     {
       "date": "30/12/2026",
-      "timestamp": 1798647765000,
+      "timestamp": 1798659900000,
       "action": "🏷️ Release",
       "repoName": "Finance-OS-Releases",
       "repoUrl": "https://github.com/Finance-SOS/Finance-OS-Releases"
     },
     {
       "date": "30/12/2026",
-      "timestamp": 1798647712000,
+      "timestamp": 1798659835000,
       "action": "📝 Commit",
       "repoName": "Finance-OS",
       "repoUrl": "https://github.com/Finance-SOS/Finance-OS"
     },
     {
       "date": "30/12/2026",
-      "timestamp": 1798647260000,
+      "timestamp": 1798647712000,
       "action": "📝 Commit",
       "repoName": "Finance-OS",
       "repoUrl": "https://github.com/Finance-SOS/Finance-OS"
@@ -499,10 +499,10 @@
       "date": "30/12/2026",
       "repoName": "Finance-OS",
       "repoUrl": "https://github.com/Finance-SOS/Finance-OS",
-      "tag": "v3.0.7",
-      "name": "Finanças v3.0.7",
-      "url": "https://github.com/Finance-SOS/Finance-OS/releases/tag/v3.0.7",
-      "downloadUrl": "https://github.com/Finance-SOS/Finance-OS/releases/download/v3.0.7/Financas-v3.0.7-release.apk"
+      "tag": "v3.0.8",
+      "name": "Finanças v3.0.8",
+      "url": "https://github.com/Finance-SOS/Finance-OS/releases/tag/v3.0.8",
+      "downloadUrl": "https://github.com/Finance-SOS/Finance-OS/releases/download/v3.0.8/Financas-v3.0.8-release.apk"
     },
     {
       "date": "28/12/2026",
@@ -527,8 +527,8 @@
     {
       "period": "2026-12",
       "date": "2026-12-30",
-      "totalCommits": 772,
-      "totalContributions": 966,
+      "totalCommits": 775,
+      "totalContributions": 969,
       "currentStreak": 11,
       "longestStreak": 28,
       "publicRepos": 14,

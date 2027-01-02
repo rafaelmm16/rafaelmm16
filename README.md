@@ -16,7 +16,7 @@
       <img src="https://img.shields.io/badge/Portfólio-rafaelmm16.github.io-38BDF8?style=flat-square&logo=google-chrome&logoColor=38BDF8&labelColor=0D1117" alt="Portfólio" />
     </a>
     &nbsp;
-    <a href="https://www.linkedin.com/in/rafael-merlo-mendes-b0427a142/" target="_blank">
+    <a href="https://www.linkedin.com/in/rafael-merlo-mendes/" target="_blank">
       <img src="https://img.shields.io/badge/LinkedIn-Rafael%20Merlo-0A66C2?style=flat-square&logo=linkedin&logoColor=white&labelColor=0D1117" alt="LinkedIn" />
     </a>
     &nbsp;
@@ -192,7 +192,7 @@ Seja para trocar ideias sobre desenvolvimento, infraestrutura, discutir novos pr
 
 <div align="center">
   <br/>
-  <a href="https://www.linkedin.com/in/rafael-merlo-mendes-b0427a142/" target="_blank">
+  <a href="https://www.linkedin.com/in/rafael-merlo-mendes/" target="_blank">
     <img src="https://img.shields.io/badge/Conectar%20no%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   &nbsp;&nbsp;

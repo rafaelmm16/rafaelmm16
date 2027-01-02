@@ -60,10 +60,6 @@
     "exactDailyCounts": true,
     "recentDays": [
       {
-        "date": "2026-12-03",
-        "count": 5
-      },
-      {
         "date": "2026-12-04",
         "count": 5
       },
@@ -178,6 +174,10 @@
       {
         "date": "2027-01-01",
         "count": 11
+      },
+      {
+        "date": "2027-01-02",
+        "count": 0
       }
     ]
   },

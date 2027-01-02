@@ -48,9 +48,9 @@ Sou **Técnico em Informática** e formando em **Sistemas de Informação (FAESA
 - 🌐 Explore meu portfólio completo, currículo e projetos em [**rafaelmm16.github.io**](https://rafaelmm16.github.io/)
 
 <!-- CURRENT_FOCUS:START -->
-> **🎯 Foco Atual:** 💰 [**Finance OS**](https://github.com/Finance-SOS/Finance-OS) _(11 commits nos últimos 14 dias)_ — `React` `TypeScript` `Tailwind CSS` `Express` `MongoDB`
+> **🎯 Foco Atual:** 💰 [**Finance OS**](https://github.com/Finance-SOS/Finance-OS) _(16 commits nos últimos 14 dias)_ — `React` `TypeScript` `Tailwind CSS` `Express` `MongoDB`
 >
-> Último commit em `30/12/2026`: [`db096c8`](https://github.com/Finance-SOS/Finance-OS/commit/db096c8f0f6d7d4a6704cebe4e2611cf4bb754ab) — feat: implement root App component with lazy loading and screen transit… &bull; [Ver Deploy](https://www.osfinance.com.br/)
+> Último commit em `01/01/2027`: [`5297429`](https://github.com/Finance-SOS/Finance-OS/commit/529742994b01129038380ffc89d554e133cf243c) — feat: add savings goal forecasting and smart pacing features &bull; [Ver Deploy](https://www.osfinance.com.br/)
 <!-- CURRENT_FOCUS:END -->
 
 ---
@@ -94,7 +94,7 @@ Sou **Técnico em Informática** e formando em **Sistemas de Informação (FAESA
 <!-- RELEASES:START -->
 | Data | Projeto | Versão | Release |
 | :---: | :--- | :---: | :--- |
-| `30/12/2026` | [**Finance OS**](https://github.com/Finance-SOS/Finance-OS) | [`v3.0.8`](https://github.com/Finance-SOS/Finance-OS/releases/tag/v3.0.8) | Finanças v3.0.8 &bull; [Download](https://github.com/Finance-SOS/Finance-OS/releases/download/v3.0.8/Financas-v3.0.8-release.apk) |
+| `01/01/2027` | [**Finance OS**](https://github.com/Finance-SOS/Finance-OS) | [`v3.0.13`](https://github.com/Finance-SOS/Finance-OS/releases/tag/v3.0.13) | Finanças v3.0.13 &bull; [Download](https://github.com/Finance-SOS/Finance-OS/releases/download/v3.0.13/Financas-v3.0.13-release.apk) |
 | `28/12/2026` | [**Florescer**](https://github.com/rafaelmm16/Florescer) | [`v1.0.0-build.8`](https://github.com/rafaelmm16/Florescer/releases/tag/v1.0.0-build.8) | Florescer v1.0.0-build.8 &bull; [Download](https://github.com/rafaelmm16/Florescer/releases/download/v1.0.0-build.8/florescer-v1.0.0-build.8.apk) |
 | `05/12/2026` | [**Nightfall Survivors**](https://github.com/rafaelmm16/Nightfall-Survivors) | [`android-latest`](https://github.com/rafaelmm16/Nightfall-Survivors/releases/tag/android-latest) | Nightfall Survivors — Android APK (Latest) &bull; [Download](https://github.com/rafaelmm16/Nightfall-Survivors/releases/download/android-latest/nightfall-survivors.apk) |
 <!-- RELEASES:END -->
@@ -176,12 +176,12 @@ Sou **Técnico em Informática** e formando em **Sistemas de Informação (FAESA
 <!-- ACTIVITY:START -->
 | Data | Ação | Repositório | Detalhes |
 | :---: | :--- | :--- | :--- |
-| `30/12/2026` | 🏷️ Release | [**Finance OS Releases**](https://github.com/Finance-SOS/Finance-OS-Releases) | [v3.0.8](https://github.com/Finance-SOS/Finance-OS-Releases/releases/tag/v3.0.8) — Finanças Android v3.0.8 |
-| `30/12/2026` | 📝 Commit | [**Finance OS**](https://github.com/Finance-SOS/Finance-OS) | [`db096c8`](https://github.com/Finance-SOS/Finance-OS/commit/db096c8f0f6d7d4a6704cebe4e2611cf4bb754ab) — feat: implement root App component with lazy loading and screen transit… |
-| `30/12/2026` | 📝 Commit | [**Finance OS**](https://github.com/Finance-SOS/Finance-OS) | [`6c7db35`](https://github.com/Finance-SOS/Finance-OS/commit/6c7db35798aa453a6d201d86eb7705b8349c233e) — feat: add Google site verification HTML file |
-| `30/12/2026` | 📝 Commit | [**Artificial-Life**](https://github.com/rafaelmm16/Artificial-Life) | [`6982984`](https://github.com/rafaelmm16/Artificial-Life/commit/6982984286d4ea893a499ac8ecffb3d2fba66ca0) — feat: implement artificial life simulation with creatures, genomes, wor… |
-| `29/12/2026` | 📝 Commit | [**Artificial-Life**](https://github.com/rafaelmm16/Artificial-Life) | [`df7a64b`](https://github.com/rafaelmm16/Artificial-Life/commit/df7a64bc1296ddb68eff63c9fd54108b2ed53b3d) — feat: add core simulation engine and rendering systems |
-| `29/12/2026` | 📝 Commit | [**TCG-do-GitHub**](https://github.com/rafaelmm16/TCG-do-GitHub) | [`0cea168`](https://github.com/rafaelmm16/TCG-do-GitHub/commit/0cea168898012865bb2f245ab634460676f71058) — feat: add TCG card studio and 3D holographic rendering components |
+| `01/01/2027` | 🏷️ Release | [**Finance OS Releases**](https://github.com/Finance-SOS/Finance-OS-Releases) | [v3.0.13](https://github.com/Finance-SOS/Finance-OS-Releases/releases/tag/v3.0.13) — Finanças Android v3.0.13 |
+| `01/01/2027` | 📝 Commit | [**Finance OS Releases**](https://github.com/Finance-SOS/Finance-OS-Releases) | [`4f424e6`](https://github.com/Finance-SOS/Finance-OS-Releases/commit/4f424e6ea1e094d7b213b879cf91d0da2962a382) — docs: update ROADMAP with v3.0.x delivery status and public ecosystem d… |
+| `01/01/2027` | 📝 Commit | [**Finance-OS-LP**](https://github.com/Finance-SOS/Finance-OS-LP) | [`4d30666`](https://github.com/Finance-SOS/Finance-OS-LP/commit/4d30666eb051bfdc181ff0f69b5b37efe5d73699) — feat: add theme initialization script and tailwind css styling setup |
+| `01/01/2027` | 📝 Commit | [**Finance OS Docs**](https://github.com/Finance-SOS/Finance-OS-Docs) | [`c37ac98`](https://github.com/Finance-SOS/Finance-OS-Docs/commit/c37ac98eb19bd30cff23d2f55355a80bd781547c) — docs: add changelog and shopping/goals guide, and update esbuild overri… |
+| `01/01/2027` | 📝 Commit | [**Finance OS**](https://github.com/Finance-SOS/Finance-OS) | [`5297429`](https://github.com/Finance-SOS/Finance-OS/commit/529742994b01129038380ffc89d554e133cf243c) — feat: add savings goal forecasting and smart pacing features |
+| `01/01/2027` | 📝 Commit | [**Finance OS**](https://github.com/Finance-SOS/Finance-OS) | [`a489a57`](https://github.com/Finance-SOS/Finance-OS/commit/a489a57b3f0eb4ee9047e47c6dc4d5481acd5d78) — feat: add savings goal forecasting components, settings appearance tab,… |
 <!-- ACTIVITY:END -->
 
 ---
@@ -208,6 +208,6 @@ Seja para trocar ideias sobre desenvolvimento, infraestrutura, discutir novos pr
 
 <!-- LAST_UPDATED:START -->
 <p align="center">
-  <sub>🤖 Atualizado automaticamente via <a href="https://github.com/rafaelmm16/rafaelmm16/actions/workflows/update-readme.yml">GitHub Actions</a> &bull; Dark &amp; Light Mode nativo &bull; Última sincronização: <strong>01/01/2027 às 16:56 BRT</strong></sub>
+  <sub>🤖 Atualizado automaticamente via <a href="https://github.com/rafaelmm16/rafaelmm16/actions/workflows/update-readme.yml">GitHub Actions</a> &bull; Dark &amp; Light Mode nativo &bull; Última sincronização: <strong>01/01/2027 às 23:00 BRT</strong></sub>
 </p>
 <!-- LAST_UPDATED:END -->

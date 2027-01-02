@@ -176,12 +176,12 @@ Sou **Técnico em Informática** e formando em **Sistemas de Informação (FAESA
 <!-- ACTIVITY:START -->
 | Data | Ação | Repositório | Detalhes |
 | :---: | :--- | :--- | :--- |
+| `02/01/2027` | 📝 Commit | [**Portfólio Pessoal**](https://github.com/rafaelmm16/rafaelmm16.github.io) | [`55f4ea6`](https://github.com/rafaelmm16/rafaelmm16.github.io/commit/55f4ea69285aba434cb9df70dd6b1c17aa980d36) — feat: add personal resume data file |
 | `01/01/2027` | 🏷️ Release | [**Finance OS Releases**](https://github.com/Finance-SOS/Finance-OS-Releases) | [v3.0.13](https://github.com/Finance-SOS/Finance-OS-Releases/releases/tag/v3.0.13) — Finanças Android v3.0.13 |
 | `01/01/2027` | 📝 Commit | [**Finance OS Releases**](https://github.com/Finance-SOS/Finance-OS-Releases) | [`4f424e6`](https://github.com/Finance-SOS/Finance-OS-Releases/commit/4f424e6ea1e094d7b213b879cf91d0da2962a382) — docs: update ROADMAP with v3.0.x delivery status and public ecosystem d… |
 | `01/01/2027` | 📝 Commit | [**Finance-OS-LP**](https://github.com/Finance-SOS/Finance-OS-LP) | [`4d30666`](https://github.com/Finance-SOS/Finance-OS-LP/commit/4d30666eb051bfdc181ff0f69b5b37efe5d73699) — feat: add theme initialization script and tailwind css styling setup |
 | `01/01/2027` | 📝 Commit | [**Finance OS Docs**](https://github.com/Finance-SOS/Finance-OS-Docs) | [`c37ac98`](https://github.com/Finance-SOS/Finance-OS-Docs/commit/c37ac98eb19bd30cff23d2f55355a80bd781547c) — docs: add changelog and shopping/goals guide, and update esbuild overri… |
 | `01/01/2027` | 📝 Commit | [**Finance OS**](https://github.com/Finance-SOS/Finance-OS) | [`5297429`](https://github.com/Finance-SOS/Finance-OS/commit/529742994b01129038380ffc89d554e133cf243c) — feat: add savings goal forecasting and smart pacing features |
-| `01/01/2027` | 📝 Commit | [**Finance OS**](https://github.com/Finance-SOS/Finance-OS) | [`a489a57`](https://github.com/Finance-SOS/Finance-OS/commit/a489a57b3f0eb4ee9047e47c6dc4d5481acd5d78) — feat: add savings goal forecasting components, settings appearance tab,… |
 <!-- ACTIVITY:END -->
 
 ---
@@ -208,6 +208,6 @@ Seja para trocar ideias sobre desenvolvimento, infraestrutura, discutir novos pr
 
 <!-- LAST_UPDATED:START -->
 <p align="center">
-  <sub>🤖 Atualizado automaticamente via <a href="https://github.com/rafaelmm16/rafaelmm16/actions/workflows/update-readme.yml">GitHub Actions</a> &bull; Dark &amp; Light Mode nativo &bull; Última sincronização: <strong>02/01/2027 às 07:30 BRT</strong></sub>
+  <sub>🤖 Atualizado automaticamente via <a href="https://github.com/rafaelmm16/rafaelmm16/actions/workflows/update-readme.yml">GitHub Actions</a> &bull; Dark &amp; Light Mode nativo &bull; Última sincronização: <strong>02/01/2027 às 15:30 BRT</strong></sub>
 </p>
 <!-- LAST_UPDATED:END -->
